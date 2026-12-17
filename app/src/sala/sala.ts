@@ -27,6 +27,7 @@ export class Sala {
   private cola: Promise<void> = Promise.resolve();
   conectado = false;
   ultimoEstado = 0;
+  readonly abiertaEn = Date.now();
 
   private constructor(readonly rol: "anfitrion" | "invitado", readonly codigo: string) {}
 

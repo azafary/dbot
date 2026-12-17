@@ -50,21 +50,36 @@ Un celular para todos. Los votos y el confesionario se hacen pasando el teléfon
 tapa entre jugador y jugador para que nadie vea lo que votó el otro.
 
 ### 3.2 Modo sala (cada uno con su celular)
-1. El anfitrión crea una **sala**: sale un **código de 4 letras** y un **QR**.
-2. Los demás entran desde su celular con el código o el QR. **No hay que instalar nada.**
-3. La carta sale en todos los celulares a la vez. Las preguntas secretas, los votos y los retos
-   privados salen **solo en el celular de quien corresponde**.
+1. El anfitrión toca **En sala → Crear una sala** (Fiesta o Parejas): sale un **código de 5 letras**,
+   un **QR** y un link para compartir.
+2. Los demás entran con el código, escaneando el QR o abriendo el link. **No hay que instalar nada.**
+   Cada uno pone su nombre y sus **límites secretos en su propio celular**.
+3. El anfitrión ordena los asientos (botón «Subir») y toca **Empezar** cuando todo el mundo tiene ✓.
+4. La carta sale en todos los celulares a la vez. Manda el celular de **quien tiene el turno**
+   (o el del anfitrión): ese marca si respondió, si cumplió o quién toma.
+5. En **Yo Nunca**, **¿Quién es más probable?** y **Confesionario** cada quien responde desde su
+   celular. Los votos y el confesionario son secretos: solo se ve el resultado. Si alguien se
+   duerme, el anfitrión puede cerrar la votación con los que respondieron.
+6. Desde el marcador, el anfitrión puede terminar, volver a la sala de espera para que entre más
+   gente, o cerrar la sala.
 
 ### 3.3 Sala híbrida: jugadores sin celular
 Si alguien **no llevó celular o lo tiene descargado**:
-- Desde **cualquier celular ya conectado** se toca **"Agregar jugador aquí"** y se pone su nombre,
-  sus datos y sus límites.
-- Ese jugador queda **"hospedado"** en ese celular: cuando le toca votar o responder en secreto,
-  el celular muestra **"Pásale el celular a Ana 🤫"** y tapa la pantalla hasta que Ana confirme
-  que es ella.
-- Un mismo celular puede hospedar a varios jugadores.
-- Si después la persona consigue cargar su celular, entra a la sala con el código y escoge
-  **"Soy Ana"** para pasar a su propio teléfono sin perder sus tragos ni sus comodines.
+- Desde **cualquier celular de la sala** se toca **«Agregar a alguien sin celular»** y se pone su
+  nombre. Ese jugador queda **en ese celular**, que puede manejar a varios.
+- Cuando le toca poner límites o votar en secreto, el celular muestra **«Pásale el celular a Ana»**
+  y tapa la pantalla hasta que Ana toca «Soy Ana».
+- Si después Ana consigue un celular, entra a la sala con el código y toca **«Soy Ana»**: pasa a su
+  propio celular, también a mitad de partida, sin perder sus tragos ni sus comodines.
+
+### 3.4 Cómo funciona por dentro (y la privacidad)
+- El celular del **anfitrión manda**: ahí corre el juego y se guarda la partida. Los demás reciben
+  el estado por **Supabase Realtime** (un canal por sala, sin tablas ni cuentas).
+- Lo que se envía a todos **no incluye** los límites de nadie, ni qué votó cada quien, ni las
+  respuestas del confesionario.
+- Los límites y las respuestas secretas viajan **cifrados** (ECDH P-256 + AES-GCM) con una llave que
+  solo tiene el celular del anfitrión.
+- Si el anfitrión cierra la app, la sala se pausa; al volver a abrirla sigue donde iba.
 
 ## 4. Al final
 

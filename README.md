@@ -6,7 +6,8 @@ y **Parejas** (solo cartas para parejas).
 
 | Carpeta | Qué hay |
 |---|---|
-| `app/` | La app web (PWA): Vite + React + TypeScript. Funciona sin internet una vez abierta. |
+| `app/` | La app web (PWA): Vite + React + TypeScript. El modo de un celular funciona sin internet una vez abierta. |
+| `app/src/sala/` | Modo sala: lógica del anfitrión, cifrado, canal de Supabase Realtime. |
 | `content/` | Banco de cartas (`cartas.csv`), penitencias y reglas de los modos. |
 | `docs/` | Investigación, guía de estilo de las cartas y reglas del juego. |
 | `scripts/` | Validador del banco de cartas. |
@@ -25,7 +26,7 @@ npm run build      # valida las cartas, revisa tipos y genera dist/
 ## Estado
 - [x] Banco de 311 cartas + 20 penitencias (50 de parejas, ~60 retos con otros jugadores)
 - [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
-- [ ] Modo sala (cada uno con su celular + jugadores sin celular), con Supabase
+- [x] Modo sala: cada uno con su celular (Supabase Realtime), jugadores sin celular, votos secretos cifrados
 - [ ] Publicar en la web con dominio propio (Vercel)
 
 Documentos: [investigación](docs/00-investigacion.md) · [guía de estilo](docs/01-guia-de-estilo.md) · [reglas](docs/02-reglas-del-juego.md)

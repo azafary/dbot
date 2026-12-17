@@ -73,6 +73,7 @@ function Buscando({ sala, onSalir }: { sala: Sala; onSalir: () => void }) {
     <main className="pantalla centro portada">
       <p className="tapa-sup">Sala</p>
       <p className="tapa-nombre">{sala.codigo}</p>
+      <SinAnfitrion sala={sala} />
       {tarde ? (
         <>
           <p className="aviso">No encontramos esa sala. Revisa el código, o pídele al anfitrión que tenga el juego abierto en su celular.</p>
@@ -86,8 +87,11 @@ function Buscando({ sala, onSalir }: { sala: Sala; onSalir: () => void }) {
   );
 }
 
-/** Aviso cuando el anfitrión lleva rato sin dar señales. */
+/** Aviso cuando no hay conexión con el servidor de salas, o el anfitrión lleva rato sin dar señales. */
 export function SinAnfitrion({ sala }: { sala: Sala }) {
+  if (!sala.conectado && Date.now() - sala.abiertaEn > 8000) {
+    return <p className="banner">No hay conexión con el servidor de salas. Revisa tu internet. (En la vista previa dentro de Claude las salas no funcionan: abre el juego en su página web.)</p>;
+  }
   if (sala.rol === "anfitrion" || Date.now() - sala.ultimoEstado < SIN_ANFITRION_MS) return null;
   return <p className="banner">Sin conexión con el anfitrión. Que abra el juego en su celular; esto sigue solo cuando vuelva.</p>;
 }
