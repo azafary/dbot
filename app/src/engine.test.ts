@@ -4,6 +4,7 @@ import {
   AJUSTES_INICIALES, armarTurno, asientos, asignar, cartaValida, cobrar, emparejar, nuevaPartida,
   nuevoJugador, penitenciaPara, sacarCarta, siguienteTurno, todosEmparejados,
 } from "./engine";
+import { aCartas, esPropia, prepararPreguntas } from "./preguntas";
 import type { Ajustes, Carta, Jugador, Partida } from "./tipos";
 
 // Azar con semilla para que las pruebas sean repetibles.
@@ -228,5 +229,41 @@ describe("turnos y tragos", () => {
     js[1].toma = false;
     const r = cobrar(js, ["j0", "j1"], 2);
     expect([r[0].tragos, r[1].tragos, r[1].penitencias]).toEqual([2, 0, 1]);
+  });
+});
+
+describe("preguntas propias en el modo de un celular", () => {
+  const propias = (autor: string) => aCartas({ [autor]: prepararPreguntas([
+    { modo: "verdad", texto: "¿Qué harías con {derecha} a solas?", etiquetas: [] },
+    { modo: "reto", texto: "Dale un abrazo a {izquierda}", etiquetas: ["contacto"] },
+  ], semilla(3)) }, [{ id: autor }]);
+
+  it("salen durante la partida, seguido, y nunca a quien las escribió", () => {
+    const js = grupo(["Ana", "Luis", "Mía"]);
+    let p = nuevaPartida(js, AJUSTES_INICIALES, propias("j0"));
+    const azar = semilla(21);
+    const vistas = new Set<string>();
+    for (let i = 0; i < 30; i++) {
+      const r = sacarCarta(p, [...CARTAS, ...(p.propias ?? [])], azar, [], esPropia);
+      const t = r.turno!;
+      if (t.carta.autor) {
+        vistas.add(t.carta.id);
+        expect(t.jugadorId).not.toBe("j0");
+        expect(t.texto).not.toMatch(/\{\w+\}/);
+      }
+      p = { ...siguienteTurno({ ...p, actual: t, usadas: r.usadas }).partida };
+    }
+    expect(vistas.size).toBe(2);
+  });
+
+  it("también salen en el modo Parejas", () => {
+    const js = emparejar(grupo(["Ana", "Luis"]), "j0", "j1");
+    const p = nuevaPartida(js, { ...AJUSTES_INICIALES, tipo: "parejas" }, propias("j0"));
+    const t = sacarCarta({ ...p, turno: 1 }, [...CARTAS, ...(p.propias ?? [])], () => 0.01, [], esPropia).turno!;
+    expect(t.carta.autor).toBe("j0");
+  });
+
+  it("si quien la escribió ya no juega, sus preguntas no salen", () => {
+    expect(aCartas({ fulano: prepararPreguntas([{ modo: "verdad", texto: "¿Algo?", etiquetas: [] }]) }, [{ id: "j0" }])).toEqual([]);
   });
 });

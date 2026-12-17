@@ -1,4 +1,5 @@
 import { nuevaPartida } from "./engine";
+import { aCartas } from "./preguntas";
 import { useEstado } from "./estado";
 import { linkDeSala } from "./estado";
 import type { Pantalla } from "./estado";
@@ -24,7 +25,7 @@ function quitarSalaDelLink() {
 export default function App() {
   const [e, set] = useEstado();
   const ir = (pantalla: Pantalla) => set((x) => ({ ...x, pantalla }));
-  const empezar = () => set((x) => ({ ...x, pantalla: "juego", partida: nuevaPartida(x.jugadores, x.ajustes) }));
+  const empezar = () => set((x) => ({ ...x, pantalla: "juego", partida: nuevaPartida(x.jugadores, x.ajustes, aCartas(x.preguntas, x.jugadores)) }));
 
   const pantalla = (e.pantalla === "juego" || e.pantalla === "final") && !e.partida ? "inicio" : e.pantalla;
 
@@ -38,7 +39,8 @@ export default function App() {
       return <Jugadores tipo={e.ajustes.tipo} jugadores={e.jugadores} onCambio={(jugadores) => set((x) => ({ ...x, jugadores }))}
         onSeguir={() => ir("limites")} onAtras={() => ir("inicio")} />;
     case "limites":
-      return <Limites jugadores={e.jugadores} onCambio={(jugadores) => set((x) => ({ ...x, jugadores }))}
+      return <Limites jugadores={e.jugadores} preguntas={e.preguntas ?? {}} onCambio={(jugadores) => set((x) => ({ ...x, jugadores }))}
+        onPreguntas={(id, ps) => set((x) => ({ ...x, preguntas: { ...(x.preguntas ?? {}), [id]: ps } }))}
         onSeguir={empezar} onAtras={() => ir("jugadores")} />;
     case "juego":
       return <Juego partida={e.partida!} onCambio={(partida) => set((x) => ({ ...x, partida }))} onTerminar={() => ir("final")} />;

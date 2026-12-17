@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { CartaVista, DeQuien, ReglasActivas } from "../componentes";
 import { CARTAS, PENITENCIAS } from "../datos";
+import { esPropia } from "../preguntas";
 import { cobrar, penitenciaPara, sacarCarta, siguienteTurno, textoTragos } from "../engine";
 import type { Jugador, Partida, ReglaActiva } from "../tipos";
 import { Hoja, Selector, Tapa } from "../ui";
@@ -16,7 +17,8 @@ type Fase =
 
 /** Pone una carta nueva para el jugador de turno. */
 function conCarta(p: Partida, excluir: string[] = []): Partida {
-  const r = sacarCarta(p, CARTAS, Math.random, excluir);
+  // Las preguntas que escribieron los jugadores salen más seguido, para que no se pierdan.
+  const r = sacarCarta(p, [...CARTAS, ...(p.propias ?? [])], Math.random, excluir, esPropia);
   return { ...p, actual: r.turno, usadas: r.usadas };
 }
 

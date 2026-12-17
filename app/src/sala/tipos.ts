@@ -1,4 +1,6 @@
-import type { Etiqueta, Jugador, Partida, TipoJuego } from "../tipos";
+import type { Etiqueta, Jugador, Partida, PreguntaPropia, TipoJuego } from "../tipos";
+
+export type { PreguntaPropia };
 import type { Sobre } from "./cifrado";
 
 /** Un jugador de la sala: además de lo normal, en qué celular está. */
@@ -13,15 +15,6 @@ export interface JugadorSala extends Jugador {
 
 export type ModoConRespuesta = "yo_nunca" | "mas_probable" | "confesionario";
 
-/** Pregunta o reto que escribe un jugador para esta partida (máximo 3 por persona). */
-export interface PreguntaPropia {
-  /** Id al azar: no dice quién la escribió. */
-  id: string;
-  modo: "verdad" | "reto" | "yo_nunca";
-  texto: string;
-  /** De qué trata, para respetar los límites de los demás. */
-  etiquetas: Etiqueta[];
-}
 
 /** Cartas de grupo en las que cada quien responde desde su celular. */
 export interface Ronda {

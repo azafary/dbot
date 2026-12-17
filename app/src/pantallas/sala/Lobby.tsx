@@ -1,12 +1,12 @@
 import qrcode from "qrcode-generator";
 import { useMemo, useState } from "react";
 import { ElegirLimites } from "../../componentes";
-import { MODOS } from "../../datos";
 import { nuevoId } from "../../estado";
 import { guardar, leer } from "../../sala/almacen";
-import { MAX_PREGUNTAS, porQueNoEmpieza } from "../../sala/logica";
+import { porQueNoEmpieza } from "../../sala/logica";
 import type { Sala } from "../../sala/sala";
-import type { EstadoSala, JugadorSala, PreguntaPropia } from "../../sala/tipos";
+import type { EstadoSala, JugadorSala } from "../../sala/tipos";
+import { borradores, EditorPreguntas, soloLlenas, textoListo, type Borrador } from "../EditorPreguntas";
 import type { Etiqueta } from "../../tipos";
 import { Hoja, Tapa } from "../../ui";
 import { SinAnfitrion } from "./SalaPantalla";
@@ -230,24 +230,13 @@ function LimitesDe({ jugador, conTapa, onListo, onCancelar }: {
   );
 }
 
-type Borrador = Omit<PreguntaPropia, "id">;
-const VACIA: Borrador = { modo: "verdad", texto: "", etiquetas: [] };
-const COMIENZO: Record<Borrador["modo"], string> = { verdad: "", reto: "", yo_nunca: "Yo nunca he " };
-const QUIEN = [["{derecha}", "el de la derecha"], ["{izquierda}", "el de la izquierda"], ["{frente}", "el del frente"], ["{otro}", "alguien al azar"]] as const;
-
 /** Hasta 3 preguntas o retos propios para esta partida. Van cifrados al anfitrión y salen sin decir quién los escribió. */
 function PreguntasDe({ jugador, conTapa, onListo, onCancelar }: {
   jugador: JugadorSala; conTapa: boolean; onListo: (p: Borrador[]) => void; onCancelar: () => void;
 }) {
   const clave = `teteo-preguntas-${jugador.id}`;
-  const [lista, setLista] = useState<Borrador[]>(() => {
-    const g = leer<Borrador[]>(clave) ?? [];
-    return [...g, VACIA, VACIA, VACIA].slice(0, MAX_PREGUNTAS);
-  });
+  const [lista, setLista] = useState<Borrador[]>(() => borradores(leer<Borrador[]>(clave) ?? []));
   const [visto, setVisto] = useState(!conTapa);
-  const cambiar = (i: number, c: Partial<Borrador>) => setLista(lista.map((q, k) => (k === i ? { ...q, ...c } : q)));
-  const llenas = lista.filter((q) => q.texto.trim().length >= 3 && q.texto.trim() !== COMIENZO[q.modo].trim());
-
   return (
     <main className="pantalla">
       <header className="barra"><button className="volver" onClick={onCancelar} aria-label="Atrás">‹</button><h1>Tus preguntas</h1></header>
@@ -255,43 +244,9 @@ function PreguntasDe({ jugador, conTapa, onListo, onCancelar }: {
         <Tapa nombre={jugador.nombre} texto="Vas a escribir tus preguntas en secreto. Nadie va a saber que fueron tuyas." onListo={() => setVisto(true)} />
       ) : (
         <>
-          <div className="contenido">
-            <p className="intro">{jugador.nombre}, escribe hasta {MAX_PREGUNTAS} preguntas o retos para esta partida (es opcional). Salen mezcladas con las demás cartas, <b>sin decir quién las escribió</b>, y a ti no te salen.</p>
-            {lista.map((q, i) => (
-              <div key={i} className="jug pregunta-propia">
-                <div className="chips">
-                  {(["verdad", "reto", "yo_nunca"] as const).map((m) => (
-                    <button key={m} className="chip mini" aria-pressed={q.modo === m}
-                      onClick={() => cambiar(i, { modo: m, texto: q.texto.trim() && q.texto !== COMIENZO[q.modo] ? q.texto : COMIENZO[m] })}>
-                      {MODOS[m].emoji} {MODOS[m].nombre}
-                    </button>
-                  ))}
-                </div>
-                <label htmlFor={`pp-${i}`} className="nota sin-margen">{i + 1}. {q.modo === "reto" ? "Tu reto" : q.modo === "yo_nunca" ? "Tu «Yo nunca»" : "Tu pregunta"}</label>
-                <textarea id={`pp-${i}`} value={q.texto} maxLength={200} rows={2}
-                  placeholder={q.modo === "reto" ? "Ej.: Dale un beso en el cuello a…" : q.modo === "yo_nunca" ? "Yo nunca he…" : "Ej.: ¿Con quién de aquí te encerrarías una noche?"}
-                  onChange={(ev) => cambiar(i, { texto: ev.target.value })} />
-                {q.modo === "reto" && (
-                  <div className="chips">
-                    {QUIEN.map(([v, txt]) => (
-                      <button key={v} className="chip mini" onClick={() => cambiar(i, { texto: `${q.texto.trimEnd()} ${v}`.trimStart() })}>+ {txt}</button>
-                    ))}
-                  </div>
-                )}
-                {q.texto.trim().length >= 3 && (
-                  <details className="temas">
-                    <summary>¿De qué trata? (para respetar los límites de los demás)</summary>
-                    <ElegirLimites limites={q.etiquetas} onCambio={(etiquetas) => cambiar(i, { etiquetas })} />
-                  </details>
-                )}
-              </div>
-            ))}
-            <p className="nota">En los retos, «+ el de la derecha» y los demás botones ponen el nombre de esa persona cuando salga la carta.</p>
-          </div>
+          <div className="contenido"><EditorPreguntas nombre={jugador.nombre} lista={lista} onCambio={setLista} /></div>
           <footer className="pie-acciones">
-            <button className="btn" onClick={() => { guardar(clave, llenas); onListo(llenas); }}>
-              {llenas.length ? `Listo (${llenas.length} ${llenas.length === 1 ? "pregunta" : "preguntas"})` : "Listo, sin preguntas"}
-            </button>
+            <button className="btn" onClick={() => { const llenas = soloLlenas(lista); guardar(clave, llenas); onListo(llenas); }}>{textoListo(lista)}</button>
           </footer>
         </>
       )}

@@ -101,8 +101,8 @@ export function asignar(carta: Carta, j: Jugador, jugadores: Jugador[], azar?: A
 /** ¿Puede salirle esta carta a este jugador ahora mismo? */
 export function cartaValida(carta: Carta, j: Jugador, p: Partida): boolean {
   const { jugadores, ajustes } = p;
-  // Fiesta: todo mezclado menos las cartas de pareja. Parejas: solo esas.
-  if ((ajustes.tipo === "parejas") !== (carta.modo === "pareja")) return false;
+  // Fiesta: todo mezclado menos las de pareja. Parejas: solo esas. Las escritas por jugadores valen en los dos.
+  if (!carta.autor && (ajustes.tipo === "parejas") !== (carta.modo === "pareja")) return false;
   // A nadie le sale su propia pregunta (en las de grupo sí participa).
   if (carta.autor && carta.autor === j.id && !MODOS_DE_GRUPO.includes(carta.modo)) return false;
   if (!modoPosible(carta.modo, jugadores)) return false;
@@ -156,8 +156,9 @@ export function armarTurno(carta: Carta, j: Jugador, jugadores: Jugador[], azar:
   return { carta, jugadorId: j.id, involucrados, texto, participantes };
 }
 
-export function nuevaPartida(jugadores: Jugador[], ajustes: Ajustes): Partida {
+export function nuevaPartida(jugadores: Jugador[], ajustes: Ajustes, propias: Carta[] = []): Partida {
   return {
+    propias,
     jugadores: jugadores.map((j) => ({ ...j, tragos: 0, penitencias: 0, comodines: ajustes.comodines })),
     ajustes,
     turno: 0,

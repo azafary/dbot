@@ -19,7 +19,7 @@ export function CartaVista({ turno, nombre }: { turno: Turno; nombre: string }) 
         <span>{MODOS[carta.modo].emoji} {MODOS[carta.modo].nombre}</span>
         <span>{textoTragos(carta.tragos)}</span>
       </div>
-      {carta.autor && <p className="carta-autor">✍️ La escribió alguien de la sala</p>}
+      {carta.autor && <p className="carta-autor">✍️ La escribió alguien del grupo</p>}
       <p className="carta-txt">{turno.texto}</p>
       <p className="carta-regla">
         {MODOS[carta.modo].regla

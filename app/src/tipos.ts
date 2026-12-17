@@ -21,6 +21,16 @@ export interface Carta {
   autor?: string;
 }
 
+/** Pregunta o reto que escribe un jugador para su partida (máximo 3 por persona). */
+export interface PreguntaPropia {
+  /** Id al azar: no dice quién la escribió. */
+  id: string;
+  modo: "verdad" | "reto" | "yo_nunca";
+  texto: string;
+  /** De qué trata, para respetar los límites de los demás. */
+  etiquetas: Etiqueta[];
+}
+
 export interface Penitencia {
   id: string;
   texto: string;
@@ -79,4 +89,6 @@ export interface Partida {
   reglas: ReglaActiva[];
   actual: Turno | null;
   cartasJugadas: number;
+  /** Preguntas escritas por los jugadores para esta partida (modo de un celular). */
+  propias?: Carta[];
 }

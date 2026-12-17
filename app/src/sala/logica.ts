@@ -5,6 +5,7 @@ import {
   cobrar, MODOS_DE_GRUPO, nuevaPartida, penitenciaPara, sacarCarta, siguienteTurno, textoTragos, todosEmparejados,
 } from "../engine";
 import type { Azar } from "../engine";
+import { aCartas, esPropia, prepararPreguntas } from "../preguntas";
 import type { Carta, Etiqueta, Jugador, Partida, TipoJuego } from "../tipos";
 import type { Accion, Aviso, EstadoSala, JugadorSala, ModoConRespuesta, PreguntaPropia, Resultado } from "./tipos";
 
@@ -29,32 +30,11 @@ export function nuevaSala(codigo: string, anfitrion: string, llave: JsonWebKey, 
 
 // ---------- preguntas propias ----------
 
-export const MAX_PREGUNTAS = 3;
-export const MODOS_PROPIOS: PreguntaPropia["modo"][] = ["verdad", "reto", "yo_nunca"];
-const TRAGOS_PROPIOS: Record<PreguntaPropia["modo"], number> = { verdad: 2, reto: 2, yo_nunca: 1 };
-
-/** Valida una pregunta escrita por un jugador. Quita llaves que no sean nombres que el juego sepa poner. */
-export function limpiarPregunta(p: unknown): Omit<PreguntaPropia, "id"> | null {
-  if (!p || typeof p !== "object") return null;
-  const { modo, texto, etiquetas } = p as Partial<PreguntaPropia>;
-  if (!modo || !MODOS_PROPIOS.includes(modo) || typeof texto !== "string") return null;
-  const limpio = texto
-    .replace(/\{(?!(?:jugador|otro|derecha|izquierda|frente)\})([^{}]*)\}/g, "$1")
-    .replace(/\s+/g, " ")
-    .trim()
-    .slice(0, 200);
-  if (limpio.length < 3) return null;
-  return { modo, texto: limpio, etiquetas: (Array.isArray(etiquetas) ? etiquetas : []).filter((x): x is Etiqueta => x in ETIQUETAS) };
-}
+export { MAX_PREGUNTAS } from "../preguntas";
 
 /** Las preguntas de la sala convertidas en cartas (solo las de jugadores que siguen en la sala). */
 export function cartasPropias(e: EstadoSala): Carta[] {
-  return Object.entries(e.preguntas ?? {})
-    .filter(([autor]) => e.jugadores.some((j) => j.id === autor))
-    .flatMap(([autor, ps]) => ps.map((q): Carta => ({
-      id: q.id, modo: q.modo, nivel: 2, texto: q.texto, tragos: TRAGOS_PROPIOS[q.modo],
-      requiere: null, etiquetas: q.etiquetas, rondas: null, autor,
-    })));
+  return aCartas(e.preguntas, e.jugadores);
 }
 
 const OCULTA: PreguntaPropia = { id: "", modo: "verdad", texto: "", etiquetas: [] };
@@ -73,6 +53,7 @@ export function publico(e: EstadoSala): EstadoSala {
     partida: e.partida && {
       ...e.partida,
       usadas: [],
+      propias: [],
       jugadores: e.partida.jugadores.map(sin),
       actual: actual?.carta.autor ? { ...actual, carta: { ...actual.carta, autor: "sala" } } : e.partida.actual,
     },
@@ -105,7 +86,7 @@ export function porQueNoEmpieza(e: EstadoSala): string | null {
 function conCarta(e: EstadoSala, azar: Azar, excluir: string[] = []): EstadoSala {
   const p = e.partida!;
   // Las preguntas que escribió la gente de la sala salen más seguido, para que no se pierdan.
-  const r = sacarCarta(p, [...CARTAS, ...cartasPropias(e)], azar, excluir, (c) => !!c.autor);
+  const r = sacarCarta(p, [...CARTAS, ...cartasPropias(e)], azar, excluir, esPropia);
   const modo = r.turno?.carta.modo;
   return {
     ...e,
@@ -217,9 +198,7 @@ function reducir(e: EstadoSala, a: Accion, de: string, azar: Azar): EstadoSala {
     }
     case "preguntas": {
       if (e.fase !== "lobby" || !esDueno(a.id) || !Array.isArray(a.preguntas)) return e;
-      const limpias = a.preguntas.map(limpiarPregunta).filter((q): q is Omit<PreguntaPropia, "id"> => !!q).slice(0, MAX_PREGUNTAS);
-      const conId = limpias.map((q) => ({ ...q, id: `P${Math.floor(azar() * 36 ** 8).toString(36)}` }));
-      return { ...e, preguntas: { ...(e.preguntas ?? {}), [a.id]: conId } };
+      return { ...e, preguntas: { ...(e.preguntas ?? {}), [a.id]: prepararPreguntas(a.preguntas, azar) } };
     }
     case "subir": {
       const i = e.jugadores.findIndex((j) => j.id === a.id);

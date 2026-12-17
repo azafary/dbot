@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AJUSTES_INICIALES } from "./engine";
 import { guardar, leer } from "./sala/almacen";
-import type { Ajustes, Jugador, Partida } from "./tipos";
+import type { Ajustes, Jugador, Partida, PreguntaPropia } from "./tipos";
 
 export type Pantalla = "edad" | "inicio" | "jugadores" | "limites" | "juego" | "final" | "sala";
 
@@ -11,10 +11,12 @@ export interface Estado {
   jugadores: Jugador[];
   ajustes: Ajustes;
   partida: Partida | null;
+  /** Preguntas propias de cada jugador (modo de un celular). */
+  preguntas: Record<string, PreguntaPropia[]>;
 }
 
 const CLAVE = "teteo-v2";
-const INICIAL: Estado = { pantalla: "edad", mayorDeEdad: false, jugadores: [], ajustes: AJUSTES_INICIALES, partida: null };
+const INICIAL: Estado = { pantalla: "edad", mayorDeEdad: false, jugadores: [], ajustes: AJUSTES_INICIALES, partida: null, preguntas: {} };
 
 declare global {
   interface Window {

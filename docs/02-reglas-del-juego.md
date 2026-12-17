@@ -63,12 +63,14 @@ tapa entre jugador y jugador para que nadie vea lo que votó el otro.
 6. Desde el marcador, el anfitrión puede terminar, volver a la sala de espera para que entre más
    gente, o cerrar la sala.
 
-### Preguntas propias (opcional)
-En la sala de espera, cada jugador puede escribir **hasta 3 preguntas o retos suyos** para esa
-partida (Verdad, Reto o Yo Nunca). En los retos hay botones para nombrar a «el de la derecha», «el de
+### Preguntas propias (opcional, en todos los modos)
+Cada jugador puede escribir **hasta 3 preguntas o retos suyos** para la partida (Verdad, Reto o Yo
+Nunca), en Fiesta y en Parejas:
+- **Un solo celular:** justo después de marcar sus límites, con el celular tapado para los demás.
+- **Sala:** en la sala de espera, desde su celular («Agregar mis preguntas»). En los retos hay botones para nombrar a «el de la derecha», «el de
 la izquierda», «el del frente» o «alguien al azar».
-- Viajan **cifradas** al anfitrión. Los demás solo ven cuántas hay, nunca el texto.
-- Salen mezcladas con las demás cartas, con la marca «✍️ La escribió alguien de la sala», **sin decir
+- En la sala viajan **cifradas** al anfitrión. Los demás solo ven cuántas hay, nunca el texto.
+- Salen mezcladas con las demás cartas, con la marca «✍️ La escribió alguien del grupo», **sin decir
   quién**. Salen más seguido que las normales para que todas se jueguen.
 - **A nadie le sale su propia** verdad o reto.
 - Quien escribe marca de qué trata (sexo, besos, ex…) para que se respeten los límites de los demás.
