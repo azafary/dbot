@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { AJUSTES_INICIALES } from "./engine";
+import { guardar, leer } from "./sala/almacen";
 import type { Ajustes, Jugador, Partida } from "./tipos";
 
-export type Pantalla = "edad" | "inicio" | "jugadores" | "limites" | "juego" | "final";
+export type Pantalla = "edad" | "inicio" | "jugadores" | "limites" | "juego" | "final" | "sala";
 
 export interface Estado {
   pantalla: Pantalla;
@@ -24,15 +25,16 @@ declare global {
 function cargar(): Estado {
   const hot = window.claude?.hot?.data as Estado | undefined;
   if (hot?.pantalla) return { ...INICIAL, ...hot };
-  try {
-    const guardado = JSON.parse(localStorage.getItem(CLAVE) || "null");
+  {
+    const guardado = leer<Estado>(CLAVE);
     if (guardado) {
       const e: Estado = { ...INICIAL, ...guardado, ajustes: { ...AJUSTES_INICIALES, ...guardado.ajustes } };
       // Al volver a abrir la app se empieza en el inicio (o en la edad), nunca a mitad de un paso.
-      e.pantalla = e.mayorDeEdad ? "inicio" : "edad";
+      // Con un link de sala (?sala=XXXXX) se va directo a la sala.
+      e.pantalla = !e.mayorDeEdad ? "edad" : linkDeSala() ? "sala" : "inicio";
       return e;
     }
-  } catch { /* sin almacenamiento: se empieza de cero */ }
+  }
   return INICIAL;
 }
 
@@ -40,12 +42,16 @@ function cargar(): Estado {
 export function useEstado() {
   const [estado, setEstado] = useState<Estado>(cargar);
   useEffect(() => {
-    try { localStorage.setItem(CLAVE, JSON.stringify(estado)); } catch { /* sin almacenamiento */ }
+    guardar(CLAVE, estado);
   }, [estado]);
   const ultimo = useRef(estado);
   ultimo.current = estado;
   useEffect(() => { window.claude?.hot?.snapshot?.(() => ultimo.current); }, []);
   return [estado, setEstado] as const;
+}
+
+export function linkDeSala(): boolean {
+  return new URLSearchParams(location.search).has("sala");
 }
 
 export function nuevoId(): string {

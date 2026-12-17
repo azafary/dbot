@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { ETIQUETAS } from "../datos";
-import type { Etiqueta, Jugador } from "../tipos";
+import { ElegirLimites } from "../componentes";
+import type { Jugador } from "../tipos";
 import { Tapa } from "../ui";
 
 export function Limites({ jugadores, onCambio, onSeguir, onAtras }: {
@@ -18,11 +18,6 @@ export function Limites({ jugadores, onCambio, onSeguir, onAtras }: {
     if (i + 1 < jugadores.length) setI(i + 1);
     else onSeguir();
   }
-  function alternar(e: Etiqueta) {
-    const limites = j.limites.includes(e) ? j.limites.filter((x) => x !== e) : [...j.limites, e];
-    onCambio(jugadores.map((x) => (x.id === j.id ? { ...x, limites } : x)));
-  }
-
   return (
     <main className="pantalla">
       <header className="barra">
@@ -42,11 +37,7 @@ export function Limites({ jugadores, onCambio, onSeguir, onAtras }: {
         <>
           <div className="contenido">
             <p className="intro">{j.nombre}, aquí sale de todo mezclado, de lo más suave a lo más caliente. Toca lo que <b>no</b> quieres que te salga: el juego no te va a sacar esas cartas ni te va a escoger para ellas.</p>
-            <div className="chips grandes">
-              {(Object.entries(ETIQUETAS) as [Etiqueta, string][]).map(([e, nombre]) => (
-                <button key={e} className="chip no" aria-pressed={j.limites.includes(e)} onClick={() => alternar(e)}>{nombre}</button>
-              ))}
-            </div>
+            <ElegirLimites limites={j.limites} onCambio={(limites) => onCambio(jugadores.map((x) => (x.id === j.id ? { ...x, limites } : x)))} />
             <p className="nota">Si tienes un límite en una carta de grupo (como Yo Nunca), esa carta no sale para nadie. Así nadie sabe quién lo marcó.</p>
           </div>
           <footer className="pie-acciones">

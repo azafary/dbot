@@ -1,12 +1,25 @@
 import { nuevaPartida } from "./engine";
 import { useEstado } from "./estado";
+import { linkDeSala } from "./estado";
 import type { Pantalla } from "./estado";
+import { lazy, Suspense } from "react";
+import { leer } from "./sala/almacen";
+
+// La sala (y la librería de tiempo real) solo se carga cuando alguien entra a una sala.
+const SalaPantalla = lazy(() => import("./pantallas/sala/SalaPantalla").then((m) => ({ default: m.SalaPantalla })));
 import { Edad } from "./pantallas/Edad";
 import { Final } from "./pantallas/Final";
 import { Inicio } from "./pantallas/Inicio";
 import { Juego } from "./pantallas/Juego";
 import { Jugadores } from "./pantallas/Jugadores";
 import { Limites } from "./pantallas/Limites";
+
+/** Quita ?sala=XXXXX del link para que, al salir, no se vuelva a entrar sola. */
+function quitarSalaDelLink() {
+  const q = new URLSearchParams(location.search);
+  q.delete("sala");
+  history.replaceState(null, "", location.pathname + (q.size ? `?${q}` : ""));
+}
 
 export default function App() {
   const [e, set] = useEstado();
@@ -17,9 +30,9 @@ export default function App() {
 
   switch (pantalla) {
     case "edad":
-      return <Edad onSi={() => set((x) => ({ ...x, mayorDeEdad: true, pantalla: "inicio" }))} />;
+      return <Edad onSi={() => set((x) => ({ ...x, mayorDeEdad: true, pantalla: linkDeSala() ? "sala" : "inicio" }))} />;
     case "inicio":
-      return <Inicio hayPartida={!!e.partida} onSeguir={() => ir("juego")}
+      return <Inicio hayPartida={!!e.partida} onSeguir={() => ir("juego")} salaGuardada={leer<{ codigo: string }>("teteo-sala")?.codigo ?? null} onSala={() => ir("sala")}
         onNueva={(tipo) => set((x) => ({ ...x, ajustes: { ...x.ajustes, tipo }, pantalla: "jugadores" }))} />;
     case "jugadores":
       return <Jugadores tipo={e.ajustes.tipo} jugadores={e.jugadores} onCambio={(jugadores) => set((x) => ({ ...x, jugadores }))}
@@ -29,6 +42,12 @@ export default function App() {
         onSeguir={empezar} onAtras={() => ir("jugadores")} />;
     case "juego":
       return <Juego partida={e.partida!} onCambio={(partida) => set((x) => ({ ...x, partida }))} onTerminar={() => ir("final")} />;
+    case "sala":
+      return (
+        <Suspense fallback={<main className="pantalla centro"><p className="aviso">Abriendo la sala…</p></main>}>
+          <SalaPantalla onSalir={() => { quitarSalaDelLink(); ir("inicio"); }} />
+        </Suspense>
+      );
     case "final":
       return <Final partida={e.partida!} onRevancha={empezar} onInicio={() => set((x) => ({ ...x, partida: null, pantalla: "inicio" }))} />;
   }

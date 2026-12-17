@@ -212,3 +212,27 @@ h2.sec { font: 400 22px/1.1 var(--titulo); margin: 22px 0 10px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- sala ---------- */
+.btn.tipo.sala { background: var(--ink); color: var(--bg); box-shadow: 0 5px 0 #c9a9ae; }
+.acciones.ancho { max-width: none; }
+.codigo-input { text-transform: uppercase; letter-spacing: 6px; font-weight: 800; font-size: 22px !important; }
+.sala-codigo { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #00000033; border-radius: 18px; padding: 14px 16px; margin-bottom: 8px; }
+.sala-codigo .nota { margin: 0; }
+.codigo { font: 400 52px/1 var(--titulo); letter-spacing: 6px; margin: 4px 0; }
+.qr { width: 132px; flex: none; background: #fff; border-radius: 12px; padding: 6px; line-height: 0; }
+.qr svg { width: 100%; height: auto; }
+.romper { overflow-wrap: anywhere; }
+.etiqueta { display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 600; background: #ffffff22; border-radius: 6px; padding: 1px 6px; vertical-align: middle; }
+.ok-linea { margin: 4px 0 0; color: #8ff0c7; font-weight: 600; }
+.estado-jug { color: var(--soft); font-size: 14px; }
+.sin-margen { margin: 0; }
+.esperando { text-align: center; color: var(--soft); margin: 6px 0; }
+.centro-chips { justify-content: center; }
+.banner { background: #ffd23f; color: #3a2a00; border-radius: 12px; padding: 10px 12px; font-weight: 600; margin: 0 0 8px; }
+.revelado .detalle { margin: 4px 0 0; color: var(--soft); font-size: 15px; }
+.nota.centrado { text-align: center; }
+.jug .btn.chico { margin-top: 6px; }
+.jug input:not([type]) { margin: 6px 0; }
+.banner.suave { background: #00000040; color: var(--ink); font-weight: 400; }
+.banner.suave p { margin: 0 0 8px; }

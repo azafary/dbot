@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { CARTAS, MODOS, PENITENCIAS } from "../datos";
-import { cobrar, MODOS_DE_GRUPO, penitenciaPara, sacarCarta, siguienteTurno, textoTragos } from "../engine";
+import { CartaVista, DeQuien, ReglasActivas } from "../componentes";
+import { CARTAS, PENITENCIAS } from "../datos";
+import { cobrar, penitenciaPara, sacarCarta, siguienteTurno, textoTragos } from "../engine";
 import type { Jugador, Partida, ReglaActiva } from "../tipos";
 import { Hoja, Selector, Tapa } from "../ui";
 
@@ -86,16 +87,7 @@ export function Juego({ partida, onCambio, onTerminar }: {
         <button className="menu" onClick={() => setMenu(true)} aria-label="Marcador y opciones">Marcador</button>
       </header>
 
-      {partida.reglas.length > 0 && (
-        <div className="reglas-activas">
-          {partida.reglas.map((r) => (
-            <div key={r.cartaId} className="regla">
-              <span className="regla-txt">📜 <em>Hasta la ronda {r.hastaRonda}:</em> {r.texto}</span>
-              <button className="chip mini" onClick={() => setRota(r)}>La rompieron</button>
-            </div>
-          ))}
-        </div>
-      )}
+      <ReglasActivas reglas={partida.reglas} onRomper={setRota} />
 
       {!actual ? (
         <div className="contenido centro">
@@ -109,28 +101,14 @@ export function Juego({ partida, onCambio, onTerminar }: {
       ) : (
         <>
           <div className="contenido">
-            <p className="de-quien">
-              {MODOS_DE_GRUPO.includes(actual.carta.modo) ? <>Lee <b>{jugador.nombre}</b>, para todo el mundo</> : <>Turno de <b>{jugador.nombre}</b></>}
-            </p>
+            <DeQuien turno={actual} nombre={jugador.nombre} />
             {fase.t === "revelar" && (
               <div className="revelado">
                 <b>{fase.si} de {jugadores.length}</b> dijeron que SÍ.
                 {fase.si > jugadores.length / 2 ? " La mayoría. ¡Todo el mundo toma!" : " Se salvaron… por ahora."}
               </div>
             )}
-            <article key={actual.carta.id + partida.cartasJugadas} data-id={actual.carta.id} className={`carta m-${actual.carta.modo}`}>
-              <div className="carta-top">
-                <span>{MODOS[actual.carta.modo].emoji} {MODOS[actual.carta.modo].nombre}</span>
-                <span>{textoTragos(actual.carta.tragos)}</span>
-              </div>
-              <p className="carta-txt">{actual.texto}</p>
-              <p className="carta-regla">
-                {MODOS[actual.carta.modo].regla
-                  .replace("{tragos}", textoTragos(actual.carta.tragos))
-                  .replace("{rondas}", String(actual.carta.rondas ?? ""))
-                  .replace("{jugador}", jugador.nombre)}
-              </p>
-            </article>
+            <CartaVista key={actual.carta.id + partida.cartasJugadas} turno={actual} nombre={jugador.nombre} />
           </div>
           <footer className="pie-acciones">
             <Acciones partida={partida} fase={fase} quien={quien} setQuien={setQuien} nombre={nombre}

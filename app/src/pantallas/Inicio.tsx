@@ -2,21 +2,30 @@ import { useState } from "react";
 import type { TipoJuego } from "../tipos";
 import { Hoja, Logo } from "../ui";
 
-export function Inicio({ hayPartida, onNueva, onSeguir }: { hayPartida: boolean; onNueva: (t: TipoJuego) => void; onSeguir: () => void }) {
+export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: {
+  hayPartida: boolean;
+  onNueva: (t: TipoJuego) => void;
+  onSeguir: () => void;
+  onSala: () => void;
+  salaGuardada: string | null;
+}) {
   const [reglas, setReglas] = useState(false);
   return (
     <main className="pantalla centro portada">
       <Logo grande />
       <p className="lema">Verdades, retos y confesiones. El que no se atreve, toma.</p>
       <div className="acciones">
+        {salaGuardada && <button className="btn sec" onClick={onSala}>Volver a la sala {salaGuardada}</button>}
         {hayPartida && <button className="btn sec" onClick={onSeguir}>Seguir la partida</button>}
         <button className="btn tipo" onClick={() => onNueva("fiesta")}>
-          <b>Fiesta</b><span>Todo mezclado: verdades, retos, yo nunca, votaciones y más</span>
+          <b>Fiesta</b><span>Un solo celular que se pasan. Todo mezclado</span>
         </button>
         <button className="btn tipo rosa" onClick={() => onNueva("parejas")}>
-          <b>Parejas</b><span>Solo preguntas y retos entre ustedes dos</span>
+          <b>Parejas</b><span>Un solo celular. Solo cartas para parejas</span>
         </button>
-        <button className="btn sec" disabled>Modo sala (cada uno con su cel): muy pronto</button>
+        <button className="btn tipo sala" onClick={onSala}>
+          <b>En sala</b><span>Cada uno con su celular. Los que no tengan, se agregan desde el de otro</span>
+        </button>
         <button className="enlace" onClick={() => setReglas(true)}>¿Cómo se juega?</button>
       </div>
       {reglas && (
