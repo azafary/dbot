@@ -35,7 +35,7 @@ La configuración de la compilación está en `vercel.json`. El modo sala usa el
 Supabase (solo su canal en tiempo real; la URL y la llave publicable están en `app/src/sala/config.ts`).
 
 ## Estado
-- [x] Banco de 311 cartas + 20 penitencias (50 de parejas, ~60 retos con otros jugadores)
+- [x] Banco de 368 cartas + 20 penitencias (50 de parejas, 138 retos: 129 con otros jugadores)
 - [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
 - [x] Modo sala: cada uno con su celular (Supabase Realtime), jugadores sin celular, votos secretos cifrados
 - [x] Publicado en Vercel: https://teteo-nu.vercel.app
