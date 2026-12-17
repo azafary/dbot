@@ -22,7 +22,7 @@ npm run build      # valida las cartas, revisa tipos y genera dist/
 ```
 
 ## Estado
-- [x] Banco de 246 cartas + 20 penitencias
+- [x] Banco de 247 cartas + 20 penitencias
 - [x] Modo un celular ("pásalo"): jugadores, límites secretos, niveles, comodines, penitencias, confesionario
 - [ ] Modo sala (cada uno con su celular + jugadores sin celular), con Supabase
 - [ ] Publicar en la web con dominio propio (Vercel)

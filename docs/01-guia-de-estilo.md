@@ -37,6 +37,7 @@ skill `generador-de-cartas`, tiene que pasar por aquí.
 | cuartos | dinero | "por cuartos o por un regalo" |
 | pegar cuernos | ser infiel | "¿has pegado cuernos?" |
 | rapar | tener sexo (vulgar, solo nivel 4) | "tu mejor rapada" |
+| singar | tener sexo (vulgar, solo nivel 4) | "para singarte a alguien" |
 
 Las palabras más vulgares van **solo** en el nivel 4 😈.
 

@@ -1,5 +1,5 @@
 id,modo,nivel,texto,tragos,requiere,etiquetas,rondas
-VER-1-01,verdad,1,¿Cuál es el bulto más grande que has dicho para levantarte a alguien?,1,,,
+VER-1-01,verdad,1,¿Cuál es el bulto más grande que has dicho en una primera cita?,1,,,
 VER-1-02,verdad,1,¿Quién de aquí te cayó mal la primera vez que lo conociste?,1,,,
 VER-1-03,verdad,1,¿Cuál es la excusa más pariguaya que has usado para no salir con alguien?,1,,,
 VER-1-04,verdad,1,"Del 1 al 10, ¿cuánto tigueraje tienes para el coqueteo? Defiende tu nota.",1,,,
@@ -59,6 +59,7 @@ VER-4-12,verdad,4,¿Has tenido algo con dos personas que se conocían entre ella
 VER-4-13,verdad,4,¿Qué es lo más loco que has hecho por una llamada de las 2 de la mañana?,3,,sexo,
 VER-4-14,verdad,4,¿Has tenido algo con la pareja o el ex de un pana?,3,,sexo celos ex,
 VER-4-15,verdad,4,"Del 1 al 10, ¿qué tan bien lo haces en la cama? Si alguien de aquí puede confirmarlo, que hable ahora.",3,,sexo celos,
+VER-4-16,verdad,4,¿Cuál es el bulto más grande que has dicho para singarte a alguien?,3,,sexo,
 RET-1-01,reto,1,Imita a {otro} hasta que alguien adivine quién es.,1,,,
 RET-1-02,reto,1,Baila bachata con {otro} durante 30 segundos.,1,,contacto,
 RET-1-03,reto,1,Narra la próxima ronda como si fueras locutor de pelota.,1,,,

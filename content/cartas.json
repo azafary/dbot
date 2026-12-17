@@ -5,7 +5,7 @@
       "id": "VER-1-01",
       "modo": "verdad",
       "nivel": 1,
-      "texto": "¿Cuál es el bulto más grande que has dicho para levantarte a alguien?",
+      "texto": "¿Cuál es el bulto más grande que has dicho en una primera cita?",
       "tragos": 1,
       "requiere": null,
       "etiquetas": [],
@@ -699,6 +699,18 @@
       "etiquetas": [
         "sexo",
         "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-16",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Cuál es el bulto más grande que has dicho para singarte a alguien?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
       ],
       "rondas": null
     },
