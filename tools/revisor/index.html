@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartas del Teteo</title>
+<meta name="claude:search" content="Revisor de las cartas de un juego de fiesta para adultos con tragos: verdades, retos, yo nunca, votaciones, duelos y modo pareja, en cuatro niveles de intensidad. Se filtran por nivel, modo o palabra, y cada carta se marca como aprobada o para cambiar con una nota. Las cartas se ven como en el juego, sobre un fondo rojo oscuro de fiesta. También sirve como mazo o baraja de verdad o reto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#5c0716;--bg2:#7d0c20;--ink:#fff4f2;--soft:#f3c9cf;--card:#ffffff;--cardink:#1b0a0e;--sea:#18c4bd;--l1:#4cc2f0;--l2:#ff9a1f;--l3:#ff4436;--l4:#c3197a}
+*{box-sizing:border-box;min-width:0}
+html{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--bg2);padding-block:28px 20px}
+h1{font:400 clamp(36px,8vw,52px)/1.05 Anton,Impact,sans-serif;margin:0;letter-spacing:.5px}
+.sub{color:var(--soft);margin:6px 0 0}
+.sub b{color:var(--ink)}
+.lvls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+.lv{border:0;border-radius:14px;padding:10px 8px;text-align:left;color:#1b0a0e;font:600 14px/1.2 Inter,sans-serif;cursor:pointer;min-height:64px;opacity:.38;transition:opacity .15s}
+.lv[aria-pressed=true]{opacity:1}
+.lv b{display:block;font:400 26px/1 Anton,Impact,sans-serif}
+.lv:focus-visible,.chip:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px;border-bottom:1px solid #ffffff22}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chip{flex:none;border:1px solid #ffffff44;background:transparent;color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;font:600 14px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap}
+#q{flex:1 1 200px;min-height:44px;border-radius:12px;border:0;padding:0 14px;font:16px Inter,sans-serif;background:#ffffff1a;color:var(--ink)}
+#q::placeholder{color:var(--soft)}
+.stat{color:var(--soft);font-size:14px}
+main{padding-block:18px 8px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.card{background:var(--card);color:var(--cardink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 0 #00000033}
+.top{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;font:600 13px/1.3 Inter,sans-serif;color:#1b0a0e}
+.txt{padding:14px 16px 6px;font:800 19px/1.35 Inter,sans-serif;flex:1}
+.who{display:inline-block;border-radius:8px;padding:0 6px;font-weight:800}
+.who.j{background:#18c4bd33;color:#06716c}.who.o{background:#ff9a1f33;color:#9a4d00}.who.p{background:#c3197a26;color:#8d0f57}
+.meta{display:flex;flex-wrap:wrap;gap:6px;padding:4px 16px 10px;font-size:13px;color:#6b5458}
+.tag{background:#f4e9ea;border-radius:6px;padding:1px 7px}
+.rule{padding:0 16px 10px;font-size:14px;color:#5b4448}
+.acts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #eee}
+.acts button{border:0;background:#fff;min-height:48px;font:700 15px Inter,sans-serif;color:#5b4448;cursor:pointer}
+.acts button+button{border-left:1px solid #eee}
+.acts .ok[aria-pressed=true]{background:#18c4bd;color:#fff}
+.acts .no[aria-pressed=true]{background:#ff4436;color:#fff}
+.note{display:none;padding:10px 14px 14px;background:#fff1ef}
+.card.marked-no .note{display:block}
+.note textarea{width:100%;min-height:60px;border:1px solid #e4c5c3;border-radius:10px;padding:8px 10px;font:16px Inter,sans-serif;resize:vertical;color:#1b0a0e;background:#fff}
+.empty{padding:40px 0;text-align:center;color:var(--soft)}
+section.pen{padding-block:24px 40px}
+h2{font:400 32px/1.05 Anton,Impact,sans-serif;margin:0 0 6px}
+.pen p{color:var(--soft);margin:0 0 14px}
+.pen ol{margin:0;padding-left:22px;columns:2 300px;column-gap:32px}
+.pen li{margin-bottom:6px;break-inside:avoid}
+.sample{color:var(--soft);font-size:13px;margin:10px 0 0}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:#1b0a0e;padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.bar span{font-weight:600}
+.bar button,.dlg button{border:0;border-radius:12px;background:var(--sea);color:#00302e;font:800 15px Inter,sans-serif;min-height:44px;padding:0 18px;cursor:pointer}
+.bar .ghost{background:transparent;color:var(--soft);border:1px solid #ffffff33}
+.dlg{border:0;border-radius:18px;padding:18px;max-width:min(560px,92vw);width:100%;background:#fff;color:#1b0a0e}
+.dlg::backdrop{background:#000a}
+.dlg textarea{width:100%;min-height:220px;font:14px/1.45 Inter,sans-serif;border:1px solid #ddd;border-radius:10px;padding:10px}
+.dlg p{margin:0 0 10px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Cartas del Teteo</h1>
+    <p class="sub" id="sub">Cargando las cartas…</p>
+    <div class="lvls" id="lvls"></div>
+    <p class="sample">Los nombres en color son de ejemplo: en el juego salen los de tu grupo. «Teteo» es nombre de trabajo.</p>
+  </div>
+</header>
+<div class="tools band">
+  <div class="wrap">
+    <div class="scroll" id="modes" role="group" aria-label="Filtrar por modo"></div>
+    <div class="row">
+      <input id="q" type="search" placeholder="Buscar palabra o id" autocomplete="off" aria-label="Buscar">
+      <button class="chip" id="onlyNo" aria-pressed="false">Solo «cámbiala»</button>
+      <span class="stat" id="count"></span>
+    </div>
+  </div>
+</div>
+<main class="band"><div class="wrap"><div id="list"></div><p class="empty" id="empty" hidden>Ninguna carta con esos filtros.</p></div></main>
+<section class="pen band"><div class="wrap">
+  <h2>Penitencias</h2>
+  <p>Para quien no toma alcohol o va manejando: cumple una de estas en vez del trago.</p>
+  <ol id="pens"></ol>
+</div></section>
+<div class="bar" id="bar" hidden>
+  <span id="barTxt"></span>
+  <div class="row" style="margin:0">
+    <button class="ghost" id="reset">Borrar marcas</button>
+    <button id="copy">Copiar mis notas</button>
+  </div>
+</div>
+<dialog class="dlg" id="dlg">
+  <p id="dlgMsg">Copia este texto y pégamelo en el chat:</p>
+  <textarea id="out" readonly></textarea>
+  <div class="row"><button id="close">Listo</button></div>
+</dialog>
+<script>
+{
+const NIV = [
+  {n:1,nombre:"Coqueto",emoji:"🧊",c:"var(--l1)"},
+  {n:2,nombre:"Picante",emoji:"🌶️",c:"var(--l2)"},
+  {n:3,nombre:"Caliente",emoji:"🔥",c:"var(--l3)"},
+  {n:4,nombre:"Sin filtro",emoji:"😈",c:"var(--l4)"}
+];
+const EJ = {jugador:["Ana","j"],otro:["Luis","o"],pareja:["Carlos","p"]};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+const KEY = "teteo-revisor-v1";
+
+let cartas = [], pens = [], modos = {};
+let st = {niv:[1,2,3,4], modo:"todos", q:"", onlyNo:false, marcas:{}};
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+const hot = window.claude?.hot;
+if (hot?.data) Object.assign(st, hot.data);
+const guardar = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+hot?.snapshot?.(() => st);
+
+async function cargar(nombre) {
+  for (const url of [nombre, "../../content/" + nombre]) {
+    try { const r = await fetch(url); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  throw new Error("No se pudo cargar " + nombre);
+}
+
+function textoCarta(t) {
+  return esc(t).replace(/\{(jugador|otro|pareja)\}/g, (_, v) => `<span class="who ${EJ[v][1]}">${EJ[v][0]}</span>`);
+}
+function tragos(n) { return n + (n === 1 ? " trago" : " tragos"); }
+
+function pintarNiveles() {
+  $("lvls").innerHTML = NIV.map(l => {
+    const total = cartas.filter(c => c.nivel === l.n).length;
+    return `<button class="lv" data-n="${l.n}" aria-pressed="${st.niv.includes(l.n)}" style="background:${l.c}"><b>${total}</b>${l.emoji} ${l.nombre}</button>`;
+  }).join("");
+}
+function pintarModos() {
+  const lista = [["todos","Todos"], ...Object.entries(modos).map(([k, m]) => [k, m.nombre])];
+  $("modes").innerHTML = lista.map(([k, n]) => {
+    const cuantas = k === "todos" ? cartas.length : cartas.filter(c => c.modo === k).length;
+    return `<button class="chip" data-m="${k}" aria-pressed="${st.modo === k}">${esc(n)} · ${cuantas}</button>`;
+  }).join("");
+}
+
+function visibles() {
+  const q = st.q.trim().toLowerCase();
+  return cartas.filter(c =>
+    st.niv.includes(c.nivel) &&
+    (st.modo === "todos" || c.modo === st.modo) &&
+    (!st.onlyNo || st.marcas[c.id]?.v === "no") &&
+    (!q || c.texto.toLowerCase().includes(q) || c.id.toLowerCase().includes(q))
+  );
+}
+
+function pintarLista() {
+  const vs = visibles();
+  $("list").innerHTML = vs.map(c => {
+    const l = NIV[c.nivel - 1], m = modos[c.modo], mk = st.marcas[c.id] || {};
+    const regla = m.regla.replace("{tragos}", tragos(c.tragos)).replace("{rondas}", c.rondas ?? "").replace("{jugador}", "Ana");
+    return `<article class="card${mk.v === "no" ? " marked-no" : ""}" data-id="${esc(c.id)}">
+      <div class="top" style="background:${l.c}"><span>${l.emoji} ${esc(m.nombre)}</span><span>${tragos(c.tragos)}</span></div>
+      <div class="txt">${textoCarta(c.texto)}</div>
+      <div class="rule">${esc(regla)}</div>
+      <div class="meta"><span>${esc(c.id)}</span>${c.requiere ? `<span class="tag">requiere ${esc(c.requiere)}</span>` : ""}${c.etiquetas.map(e => `<span class="tag">${esc(e)}</span>`).join("")}</div>
+      <div class="acts"><button class="ok" aria-pressed="${mk.v === "ok"}">Tá bien</button><button class="no" aria-pressed="${mk.v === "no"}">Cámbiala</button></div>
+      <div class="note"><textarea placeholder="¿Qué le cambio? (opcional)" aria-label="Nota para ${esc(c.id)}" id="n-${esc(c.id)}">${esc(mk.nota || "")}</textarea></div>
+    </article>`;
+  }).join("");
+  $("empty").hidden = vs.length > 0;
+  $("count").textContent = `Mostrando ${vs.length} de ${cartas.length}`;
+  pintarBarra();
+}
+
+function pintarBarra() {
+  const vals = Object.values(st.marcas);
+  const ok = vals.filter(m => m.v === "ok").length, no = vals.filter(m => m.v === "no").length;
+  $("bar").hidden = ok + no === 0;
+  $("barTxt").textContent = `${no} para cambiar · ${ok} aprobadas`;
+  $("onlyNo").setAttribute("aria-pressed", st.onlyNo);
+}
+
+function notas() {
+  const porId = Object.fromEntries(cartas.map(c => [c.id, c]));
+  const no = Object.entries(st.marcas).filter(([, m]) => m.v === "no");
+  const ok = Object.entries(st.marcas).filter(([, m]) => m.v === "ok").map(([id]) => id);
+  let t = `Revisión de cartas (${no.length} para cambiar, ${ok.length} aprobadas)\n`;
+  if (no.length) t += "\nCÁMBIALAS:\n" + no.map(([id, m]) => `- ${id}: "${porId[id]?.texto ?? ""}"${m.nota ? `\n  Nota: ${m.nota}` : ""}`).join("\n") + "\n";
+  if (ok.length) t += `\nAPROBADAS: ${ok.join(", ")}\n`;
+  return t;
+}
+
+document.addEventListener("click", async e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.n) {
+    const n = +b.dataset.n;
+    st.niv = st.niv.includes(n) ? st.niv.filter(x => x !== n) : [...st.niv, n].sort();
+    pintarNiveles(); pintarLista();
+  } else if (b.dataset.m) {
+    st.modo = b.dataset.m; pintarModos(); pintarLista();
+  } else if (b.id === "onlyNo") {
+    st.onlyNo = !st.onlyNo; pintarLista();
+  } else if (b.classList.contains("ok") || b.classList.contains("no")) {
+    const card = b.closest(".card"), id = card.dataset.id, v = b.classList.contains("ok") ? "ok" : "no";
+    const m = st.marcas[id] || {};
+    if (m.v === v) delete st.marcas[id]; else st.marcas[id] = {...m, v};
+    const now = st.marcas[id]?.v;
+    card.querySelector(".ok").setAttribute("aria-pressed", now === "ok");
+    card.querySelector(".no").setAttribute("aria-pressed", now === "no");
+    card.classList.toggle("marked-no", now === "no");
+    if (now === "no") card.querySelector("textarea").focus();
+    pintarBarra();
+  } else if (b.id === "reset") {
+    st.marcas = {}; pintarLista();
+  } else if (b.id === "copy") {
+    const t = notas();
+    $("out").value = t;
+    try { await navigator.clipboard.writeText(t); $("dlgMsg").textContent = "¡Copiado! Pégamelo en el chat. Por si acaso, aquí está el texto:"; }
+    catch (err) { $("dlgMsg").textContent = "Copia este texto y pégamelo en el chat:"; }
+    $("dlg").showModal();
+  } else if (b.id === "close") {
+    $("dlg").close();
+  }
+  guardar();
+});
+document.addEventListener("input", e => {
+  if (e.target.id === "q") { st.q = e.target.value; pintarLista(); }
+  else if (e.target.closest?.(".note")) {
+    const id = e.target.closest(".card").dataset.id;
+    st.marcas[id] = {...(st.marcas[id] || {v:"no"}), nota: e.target.value};
+  }
+  guardar();
+});
+addEventListener("claude:export", e => e.detail.setRows("#list", visibles().map(c => ({
+  Id: c.id, Nivel: NIV[c.nivel - 1].nombre, Modo: modos[c.modo].nombre, Carta: c.texto, Tragos: c.tragos,
+  Etiquetas: c.etiquetas.join(" "), Marca: st.marcas[c.id]?.v === "ok" ? "Tá bien" : st.marcas[c.id]?.v === "no" ? "Cámbiala" : "", Nota: st.marcas[c.id]?.nota || ""
+}))));
+
+Promise.all([cargar("cartas.json"), cargar("modos.json")]).then(([data, cfg]) => {
+  cartas = data.cartas; pens = data.penitencias; modos = cfg.modos;
+  $("sub").innerHTML = `<b>${cartas.length} cartas</b> en 4 niveles y 8 modos, con jerga dominicana. Marca las que te gustan y las que hay que cambiar.`;
+  $("q").value = st.q;
+  $("pens").innerHTML = pens.map(p => `<li>${esc(p.texto)}</li>`).join("");
+  pintarNiveles(); pintarModos(); pintarLista();
+}).catch(err => { $("sub").textContent = "No se pudieron cargar las cartas. Recarga la página."; });
+}
+</script>
+</body>
+</html>
