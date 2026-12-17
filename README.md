@@ -13,6 +13,8 @@ y **Parejas** (solo cartas para parejas).
 | `scripts/` | Validador del banco de cartas. |
 | `tools/revisor/` | Página para revisar y marcar cartas desde el celular. |
 
+**Jugar:** https://teteo-nu.vercel.app (solo +18)
+
 ## Desarrollo
 
 ```bash
@@ -23,10 +25,20 @@ npm test           # pruebas del motor del juego
 npm run build      # valida las cartas, revisa tipos y genera dist/
 ```
 
+Publicar en Vercel (proyecto `teteo`, equipo `azafary`), desde la raíz del repo:
+
+```bash
+npx vercel deploy --prod --scope azafary
+```
+
+La configuración de la compilación está en `vercel.json`. El modo sala usa el proyecto `teteo` de
+Supabase (solo su canal en tiempo real; la URL y la llave publicable están en `app/src/sala/config.ts`).
+
 ## Estado
 - [x] Banco de 311 cartas + 20 penitencias (50 de parejas, ~60 retos con otros jugadores)
 - [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
 - [x] Modo sala: cada uno con su celular (Supabase Realtime), jugadores sin celular, votos secretos cifrados
-- [ ] Publicar en la web con dominio propio (Vercel)
+- [x] Publicado en Vercel: https://teteo-nu.vercel.app
+- [ ] Dominio propio (opcional)
 
 Documentos: [investigación](docs/00-investigacion.md) · [guía de estilo](docs/01-guia-de-estilo.md) · [reglas](docs/02-reglas-del-juego.md)

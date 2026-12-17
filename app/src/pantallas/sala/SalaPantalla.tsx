@@ -90,7 +90,12 @@ function Buscando({ sala, onSalir }: { sala: Sala; onSalir: () => void }) {
 /** Aviso cuando no hay conexión con el servidor de salas, o el anfitrión lleva rato sin dar señales. */
 export function SinAnfitrion({ sala }: { sala: Sala }) {
   if (!sala.conectado && Date.now() - sala.abiertaEn > 8000) {
-    return <p className="banner">No hay conexión con el servidor de salas. Revisa tu internet. (En la vista previa dentro de Claude las salas no funcionan: abre el juego en su página web.)</p>;
+    return (
+      <p className="banner">
+        No hay conexión con el servidor de salas. Revisa tu internet. Si estás en la vista previa dentro de Claude, ahí las salas no funcionan:
+        abre el juego en <a href="https://teteo-nu.vercel.app">teteo-nu.vercel.app</a>.
+      </p>
+    );
   }
   if (sala.rol === "anfitrion" || Date.now() - sala.ultimoEstado < SIN_ANFITRION_MS) return null;
   return <p className="banner">Sin conexión con el anfitrión. Que abra el juego en su celular; esto sigue solo cuando vuelva.</p>;

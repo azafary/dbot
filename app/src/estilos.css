@@ -236,3 +236,5 @@ h2.sec { font: 400 22px/1.1 var(--titulo); margin: 22px 0 10px; }
 .jug input:not([type]) { margin: 6px 0; }
 .banner.suave { background: #00000040; color: var(--ink); font-weight: 400; }
 .banner.suave p { margin: 0 0 8px; }
+
+.banner a { color: inherit; font-weight: 800; }
