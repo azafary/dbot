@@ -160,12 +160,18 @@ PWA (Vite + React + TypeScript + Tailwind)
 3. **Fase 2**: modo sala multi-celular con votos anónimos y confesionario (Supabase).
 4. **Fase 3**: paquetes premium, arte generado, video promo, dominio propio.
 
-## 7. Decisiones pendientes (para la próxima conversación)
-- [ ] **Nombre** del juego.
-- [ ] **País / jerga principal** (¿Perú, México, Colombia, neutro latino?).
-- [ ] ¿Cuántas cartas para el MVP? (propuesta: 200, 50 por nivel).
-- [ ] ¿Nivel 4 "Sin filtro" desde el inicio o como paquete premium?
-- [ ] ¿Es solo para tu grupo de amigos o quieres lanzarlo al público y cobrar?
+## 7. Decisiones tomadas (17 dic 2026)
+- [x] **País / jerga**: República Dominicana 🇩🇴 (ver `docs/01-guia-de-estilo.md`).
+- [x] **Público**: se lanza al público, como juego para grupos de amigos.
+- [x] **Plataforma**: web (PWA), con link y QR.
+- [x] **Modo sala**: cada uno con su celular **y** jugadores sin celular agregados desde un
+      dispositivo de la sala (ver `docs/02-reglas-del-juego.md`, sección 3.3).
+- [x] **Primero las cartas**: 246 cartas + 20 penitencias en `content/`.
+- [x] Claude trabaja con autonomía y el dueño solo confirma.
+
+## 8. Decisiones pendientes
+- [ ] **Nombre**. Nombre de trabajo: **Teteo**. Otras opciones: *Romo o Verdad*, *Bonche*, *Jumo*.
+- [ ] ¿Nivel 4 "Sin filtro" gratis o como paquete premium?
 
 ---
 

@@ -1,0 +1,2992 @@
+{
+  "version": 1,
+  "cartas": [
+    {
+      "id": "VER-1-01",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Cuál es el bulto más grande que has dicho para levantarte a alguien?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-02",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Quién de aquí te cayó mal la primera vez que lo conociste?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-03",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Cuál es la excusa más pariguaya que has usado para no salir con alguien?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-04",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "Del 1 al 10, ¿cuánto tigueraje tienes para el coqueteo? Defiende tu nota.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-05",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Quién fue tu primer crush famoso y qué te gustaba de esa persona?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-06",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Qué es lo más vergonzoso que has hecho con un jumo encima?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-07",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Qué canción te pone a pensar en alguien en quien no deberías estar pensando?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-08",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Qué es lo primero que le miras a una persona que te gusta?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-09",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿A quién de aquí le contarías un secreto y a quién nunca?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-10",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Cuál ha sido tu peor primera cita? Con detalles.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-11",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Cuántas personas tienes ahora mismo en visto? Enseña el número.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-12",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Cuál es tu tipo de verdad, no el que dices en público?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-13",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Qué es lo más loco que has hecho para llamarle la atención a alguien?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-14",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Alguna vez dijiste que estabas en el tapón para llegar tarde a una cita? ¿Dónde estabas de verdad?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-1-15",
+      "modo": "verdad",
+      "nivel": 1,
+      "texto": "¿Con qué nombre tienes guardado a alguien en el celular que nunca le dirías en la cara?",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-01",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Quién de aquí crees que te tiene ganas?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-02",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Cuál es la persona más inesperada con la que has tenido algo?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-03",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Has stalkeado a alguien de esta sala en redes? ¿Qué andabas buscando?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-04",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Cuál es el mensaje más atrevido que has mandado y a quién?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-05",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Has pegado cuernos? Cuenta todo lo que te atrevas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-06",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Te han pegado cuernos? ¿Cómo te enteraste?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-07",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "Si tuvieras que salir una noche con alguien de aquí que no sea tu pareja, ¿con quién sería?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-08",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Cuál es la mentira más grande que le has dicho a una pareja?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-09",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Has vuelto con un ex sabiendo que era mala idea? ¿Cuántas veces?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-10",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿De qué es lo que más te arrepientes de un teteo?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-11",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿A quién bloqueaste por última vez y por qué?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-12",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "Cuenta el chisme más fuerte que te sabes, sin decir nombres.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-13",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Qué es lo más interesado que has hecho por cuartos o por un regalo?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "dinero"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-14",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Has salido con dos personas a la vez sin que ninguna supiera?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-15",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "Ponle nota del 1 al 10 a cómo besa la última persona que besaste.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-01",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Cuál es el lugar más loco donde lo has hecho?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-02",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Cuál es la fantasía que todavía no has cumplido?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-03",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Qué es lo que más te prende y casi nadie sabe?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-04",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Cuál ha sido tu peor experiencia en la cama?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-05",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Con cuántas personas has estado? Número exacto, sin redondear.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-06",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿A quién de aquí le darías un beso ahora mismo si nadie se enterara?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-07",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Qué parte del cuerpo de {otro} te parece más sexy?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-08",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Has mandado fotos atrevidas? ¿Te arrepientes de alguna?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-09",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Con qué ex volverías solo por una noche?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ex",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-10",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Qué es lo más atrevido que has hecho en público?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-11",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Has fingido en la cama? ¿Con quién?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-12",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Alguna vez conociste a alguien y terminaron en la cama ese mismo día?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-13",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "Describe tu beso perfecto con lujo de detalles.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-14",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Has tenido algo con alguien del trabajo o de la universidad?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-15",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿Qué es lo que nunca le has pedido a una pareja en la cama por vergüenza?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-01",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Cuál ha sido tu mejor rapada y qué la hizo tan buena?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-02",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Has hecho un trío? Si no, ¿lo harías?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-03",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Qué es lo más sucio que has dicho en la cama?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-04",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "Si tuvieras que acostarte con alguien de esta sala, ¿con quién sería?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-05",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Cuál es la fantasía que te da vergüenza hasta pensarla?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-06",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Has estado con alguien que tenía pareja? ¿Lo sabías?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-07",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Qué juguetes o \"ayuditas\" has usado en la cama?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-08",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Te has grabado o te han grabado en la intimidad?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-09",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Con qué famoso o famosa harías de todo sin pensarlo dos veces?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-10",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "Cuenta con detalles la última vez que tuviste relaciones.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-11",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Cuál es la posición que mejor te sale y cuál la que más odias?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-12",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Has tenido algo con dos personas que se conocían entre ellas?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-13",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Qué es lo más loco que has hecho por una llamada de las 2 de la mañana?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-14",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Has tenido algo con la pareja o el ex de un pana?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos",
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-4-15",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "Del 1 al 10, ¿qué tan bien lo haces en la cama? Si alguien de aquí puede confirmarlo, que hable ahora.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-01",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Imita a {otro} hasta que alguien adivine quién es.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-02",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Baila bachata con {otro} durante 30 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-03",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Narra la próxima ronda como si fueras locutor de pelota.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-04",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que {otro} te escoja la foto de perfil de WhatsApp por 1 hora.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-05",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Haz tu mejor paso de dembow durante 20 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-06",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Mándale un \"klk\" a la última persona con la que chateaste y lee la respuesta en voz alta.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-07",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dile a {otro} un piropo dominicano mirándole a los ojos y sin reírte.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-08",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que el grupo vea la última foto de tu galería.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-09",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Haz 10 sentadillas diciendo \"yo no estoy jendío\".",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-10",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Cántale a {otro} el coro de una bachata con todo el sentimiento.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-11",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Habla sin usar la letra S hasta tu próximo turno. Fácil pa' ti.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 1
+    },
+    {
+      "id": "RET-1-12",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Pon a sonar en altavoz el último audio de WhatsApp que mandaste.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-01",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale a {otro} un masaje en los hombros durante 30 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-02",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {otro} escoja un chat de tu WhatsApp y lea en voz alta los últimos 5 mensajes.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-03",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale like a una foto vieja de tu ex.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ex",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-04",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Hazle a {otro} un baile sensual de 20 segundos, sin tocar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-05",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Siéntate en las piernas de {otro} hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-06",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Enseña tu historial de búsqueda de las últimas 24 horas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-07",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Susúrrale algo atrevido al oído a {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-08",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Llama en altavoz a un pana que escoja el grupo y dile que lo extrañas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-09",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que el grupo escriba tu próximo estado de WhatsApp y déjalo 1 hora.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-10",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Perrea con {otro} durante 30 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-11",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Intercambia una prenda con {otro} (camisa, gorra o zapatos) hasta el final del juego.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-12",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Huélele el cuello a {otro} y describe a qué huele.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-01",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en el cuello a {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-02",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate una prenda. Tú escoges cuál.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-03",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Mirando a {otro}, pon tu mejor cara de placer durante 5 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-04",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Muérdele la oreja suavecito a {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-05",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un beso de 5 segundos donde {otro} decida.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-06",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {otro} te dé una nalgada.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-07",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pásale un hielo por el cuello a {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-08",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Gime en voz alta durante 5 segundos como si nadie te estuviera oyendo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-09",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Baila una bachata bien pegadito con {otro} con los ojos cerrados.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-10",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "En 30 segundos, describe con detalles lo que le harías a {otro} en una noche.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-11",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítale a {otro} una prenda pequeña con los dientes: una media, una gorra o un arete.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-12",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Escríbele con el dedo una palabra atrevida en la espalda a {otro}. Si la adivina, tomas tú.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-01",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate dos prendas.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-02",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {otro}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-03",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle a {otro} un lap dance de 30 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-04",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te bese en la parte del cuerpo que escoja (por encima de la ropa).",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-05",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazte un body shot en {otro}: sal, trago y limón.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-06",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Métete al baño 2 minutos con {otro}. Lo que pase ahí, se queda ahí.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-07",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Enseña la foto más atrevida que tengas en el celular.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "redes",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-08",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {otro}, con ropa, tu posición favorita durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-09",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate la ropa interior sin quitarte lo demás y dásela a {otro} hasta el final.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-10",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Besa a la persona de esta sala que más te gusta.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-11",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Con los ojos vendados, adivina quién te está besando el cuello.",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-12",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile al oído a {otro} lo que le harías. {otro} dice en voz alta si se atreve o no.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-01",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he dicho que estaba en el tapón cuando todavía estaba en la casa.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-02",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he stalkeado a un ex en redes.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ex",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-03",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca me he dormido en medio de un teteo.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-04",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he dicho \"voy en camino\" desde la cama.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-05",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca le he mentido a mi mamá para irme de teteo.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-06",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he bailado encima de una mesa.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-07",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he dejado a alguien en visto a propósito.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-08",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca me he enamorado de un profesor o una profesora.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-09",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he usado una foto con filtro para levantar.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-1-10",
+      "modo": "yo_nunca",
+      "nivel": 1,
+      "texto": "Yo nunca he llorado por alguien que no valía la pena.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-01",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he besado a alguien de esta sala.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-02",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he pegado cuernos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-03",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca le he revisado el celular a mi pareja.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "celos",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-04",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he vuelto con un ex.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-05",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he besado a dos personas en la misma noche.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-06",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he mandado un mensaje con jumo del que me arrepentí.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-07",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he tenido una cita por una app.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-08",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he sentido algo por la pareja de un pana.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-09",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca me he despertado sin saber dónde estaba.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "YON-2-10",
+      "modo": "yo_nunca",
+      "nivel": 2,
+      "texto": "Yo nunca he salido con dos personas a la vez.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-01",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca lo he hecho en un carro.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-02",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca he mandado fotos atrevidas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-03",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca he tenido algo de una sola noche.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-04",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca lo he hecho en la playa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-05",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca he fingido en la cama.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-06",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca he soñado algo caliente con alguien de esta sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-07",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca he estado con alguien mucho mayor que yo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-08",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca me he acostado con un ex después de terminar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ex",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-09",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca he hecho una videollamada caliente.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-3-10",
+      "modo": "yo_nunca",
+      "nivel": 3,
+      "texto": "Yo nunca lo he hecho en casa de mis papás con ellos ahí.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-01",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he hecho un trío.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-02",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he usado juguetes en la cama.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-03",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he estado con alguien de mi mismo sexo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-04",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca lo he hecho en un lugar público.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-05",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca me he grabado en la intimidad.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-06",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca me he acostado con alguien sin saberme su nombre.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-07",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he sido el otro o la otra de alguien.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-08",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he estado con más de una persona en el mismo día.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-09",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he usado esposas o vendas en la cama.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "YON-4-10",
+      "modo": "yo_nunca",
+      "nivel": 4,
+      "texto": "Yo nunca he tenido algo con alguien de esta sala que el resto no sabe.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-01",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que llegue tarde hasta a su propia boda?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-02",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que termine el teteo durmiendo en un mueble?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-03",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que se pierda camino al colmado?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-04",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que le escriba a su ex esta noche?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-05",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que se haga viral por un video vergonzoso?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-06",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que se gaste la quincena en un fin de semana?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "dinero"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-07",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que se enamore en una semana?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-1-08",
+      "modo": "mas_probable",
+      "nivel": 1,
+      "texto": "¿Quién es más probable que diga \"el último trago\" y siga hasta el amanecer?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-01",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que tenga a alguien escondido en el celular?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "redes",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-02",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que pegue cuernos?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-03",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que vuelva con su ex este año?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-04",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que se case primero?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-05",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que tenga más \"contactos de emergencia\" a las 2 de la mañana?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-06",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que haya dicho mentiras en este juego?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-07",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que se deje enamorar por un buen bulto?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "MPR-2-08",
+      "modo": "mas_probable",
+      "nivel": 2,
+      "texto": "¿Quién es más probable que le revise el celular a su pareja mientras duerme?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-01",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que tenga una doble vida amorosa?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-02",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que lo haya hecho en el lugar más loco?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-03",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que tenga fotos atrevidas en el celular ahora mismo?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "redes",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-04",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que termine esta noche con alguien de aquí?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-05",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que sea la persona más fogosa del grupo?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-06",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que tenga un fetiche raro?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-07",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que haya tenido algo de una noche este mes?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-3-08",
+      "modo": "mas_probable",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que mande un mensaje caliente esta noche?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-01",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que haya hecho un trío?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-02",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que tenga juguetes guardados en la casa?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-03",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que haya grabado un video íntimo?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-04",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que haya estado con más personas?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-05",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que lo haya hecho en el baño de una discoteca?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-06",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que sea una fiera en la cama?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-07",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que tenga algo a escondidas con alguien de este grupo?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "MPR-4-08",
+      "modo": "mas_probable",
+      "nivel": 4,
+      "texto": "¿Quién es más probable que acepte un trío esta misma noche?",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-01",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, ¿qué fue lo primero que te dijo {pareja}? Si {pareja} dice que fallaste, toman los dos.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-02",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, ¿cuál es la comida favorita de {pareja}? Si fallas, tomas.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-03",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, imita a {pareja} cuando tiene un pique.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-04",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, digan la canción de su relación. Si no coinciden, toman los dos.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-05",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, dile a {pareja} frente a todos tres cosas que te enamoran de su forma de ser.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-06",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, señalen quién dijo \"te quiero\" primero. Si no coinciden, toman los dos.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-01",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, ¿qué es lo que más te molesta de {pareja}? {pareja} decide si tomas o te lo perdona.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-02",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, ¿de quién de aquí siente celos {pareja}? {pareja} confirma o lo niega.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-03",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador} y {pareja}: cuenten entre los dos la peor pelea que han tenido.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-04",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, señalen quién es más celoso. Si no coinciden, toman los dos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-05",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, lee en voz alta los últimos 5 mensajes que te mandó {pareja}.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-06",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, ¿qué le revisarías del celular a {pareja} si pudieras?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "celos",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-01",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿qué es lo que más te gusta que {pareja} te haga en la cama?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-02",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, dale a {pareja} un beso como el de su primera noche juntos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-03",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿cuál es el lugar más loco donde lo han hecho? {pareja} confirma.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-04",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿qué fantasía tiene {pareja} que todavía no han cumplido? {pareja} dice si acertaste.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-05",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, susúrrale a {pareja} lo que le vas a hacer cuando lleguen a la casa. {pareja} lo califica del 1 al 10.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-06",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, señalen quién tomó la iniciativa la primera vez. Si no coinciden, toman los dos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-01",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, hazle a {pareja} un lap dance de 30 segundos.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-02",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, ¿cuál es la posición favorita de {pareja}? {pareja} confirma.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-03",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador} y {pareja}: pónganse nota en la cama del 1 al 10 a la vez. Si hay más de 2 puntos de diferencia, toman los dos.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-04",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, ¿con quién de aquí harías un trío con {pareja}? {pareja} puede vetar tu respuesta.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-05",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, digan en qué parte de esta casa lo harían ahora mismo. Si coinciden, todos los demás toman.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-06",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, quítale a {pareja} una prenda con los dientes.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-1-01",
+      "modo": "duelo",
+      "nivel": 1,
+      "texto": "Duelo de miradas entre {jugador} y {otro}: el primero que se ría o parpadee, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-1-02",
+      "modo": "duelo",
+      "nivel": 1,
+      "texto": "{jugador} vs {otro}: digan bachateros por turnos sin repetir. El que se quede en blanco, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-1-03",
+      "modo": "duelo",
+      "nivel": 1,
+      "texto": "{jugador} vs {otro}: el mejor piropo dominicano gana. El grupo decide.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-1-04",
+      "modo": "duelo",
+      "nivel": 1,
+      "texto": "{jugador} vs {otro}: piedra, papel o tijera al mejor de 3.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-2-01",
+      "modo": "duelo",
+      "nivel": 2,
+      "texto": "{jugador} vs {otro}: duelo de perreo de 20 segundos. El grupo vota quién ganó.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-2-02",
+      "modo": "duelo",
+      "nivel": 2,
+      "texto": "{jugador} vs {otro}: aguanten un hielo en la mano. El primero que lo suelte, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-2-03",
+      "modo": "duelo",
+      "nivel": 2,
+      "texto": "{jugador} vs {otro}: digan palabras que rimen con \"teteo\". El que se trabe, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "DUE-2-04",
+      "modo": "duelo",
+      "nivel": 2,
+      "texto": "{jugador} vs {otro}: el que tenga menos batería en el celular, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-3-01",
+      "modo": "duelo",
+      "nivel": 3,
+      "texto": "{jugador} vs {otro}: la frase más atrevida para levantar gana. El grupo decide.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-3-02",
+      "modo": "duelo",
+      "nivel": 3,
+      "texto": "{jugador} vs {otro}: mírense a 5 centímetros de la cara. El primero que se ría, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-3-03",
+      "modo": "duelo",
+      "nivel": 3,
+      "texto": "{jugador} vs {otro}: digan a la vez con cuántas personas han estado. El que tenga más, pierde.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-4-01",
+      "modo": "duelo",
+      "nivel": 4,
+      "texto": "{jugador} vs {otro}: duelo de lap dance para quien escoja el grupo. El grupo vota.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-4-02",
+      "modo": "duelo",
+      "nivel": 4,
+      "texto": "{jugador} vs {otro}: cada uno cuenta en 30 segundos su experiencia más caliente. El grupo vota la mejor.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "DUE-4-03",
+      "modo": "duelo",
+      "nivel": 4,
+      "texto": "{jugador} vs {otro}: el que se quite más prendas en 10 segundos gana.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "REG-1-01",
+      "modo": "regla",
+      "nivel": 1,
+      "texto": "Prohibido decir \"no\". Quien lo diga, toma.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 3
+    },
+    {
+      "id": "REG-1-02",
+      "modo": "regla",
+      "nivel": 1,
+      "texto": "Prohibido decir el nombre de cualquier jugador. Quien lo diga, toma.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 3
+    },
+    {
+      "id": "REG-1-03",
+      "modo": "regla",
+      "nivel": 1,
+      "texto": "{jugador} es el jefe del romo: cada vez que alguien tome, tiene que decir \"salud, jefe\". Quien se le olvide, toma otra vez.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 3
+    },
+    {
+      "id": "REG-1-04",
+      "modo": "regla",
+      "nivel": 1,
+      "texto": "Todo el mundo habla como locutor de radio. Quien hable normal, toma.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 2
+    },
+    {
+      "id": "REG-2-01",
+      "modo": "regla",
+      "nivel": 2,
+      "texto": "{jugador} escoge un compañero de tragos: cada vez que uno tome, el otro también.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 5
+    },
+    {
+      "id": "REG-2-02",
+      "modo": "regla",
+      "nivel": 2,
+      "texto": "Prohibido tocar el celular. Quien lo toque, toma.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": 3
+    },
+    {
+      "id": "REG-2-03",
+      "modo": "regla",
+      "nivel": 2,
+      "texto": "Prohibido decir \"vaina\". Suerte con eso.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 3
+    },
+    {
+      "id": "REG-3-01",
+      "modo": "regla",
+      "nivel": 3,
+      "texto": "{jugador} y {otro} tienen que estar agarrados de la mano.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": 3
+    },
+    {
+      "id": "REG-3-02",
+      "modo": "regla",
+      "nivel": 3,
+      "texto": "Antes de tomar, cada uno le dice un piropo atrevido a quien tenga a su derecha.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": 3
+    },
+    {
+      "id": "REG-3-03",
+      "modo": "regla",
+      "nivel": 3,
+      "texto": "Quien pierda un reto o un duelo se quita un accesorio además de tomar.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": 3
+    },
+    {
+      "id": "REG-4-01",
+      "modo": "regla",
+      "nivel": 4,
+      "texto": "Cada vez que alguien tome, le da un beso en el cuello a quien escoja.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": 3
+    },
+    {
+      "id": "REG-4-02",
+      "modo": "regla",
+      "nivel": 4,
+      "texto": "{jugador} tiene el poder: una vez por ronda puede mandar a quien quiera a quitarse una prenda o tomar 2.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": 3
+    },
+    {
+      "id": "CON-1-01",
+      "modo": "confesionario",
+      "nivel": 1,
+      "texto": "¿Alguna vez te has hecho el loco para no saludar a alguien en la calle?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "CON-1-02",
+      "modo": "confesionario",
+      "nivel": 1,
+      "texto": "¿Te gusta alguien de esta sala, aunque sea un chin?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-1-03",
+      "modo": "confesionario",
+      "nivel": 1,
+      "texto": "¿Has dicho alguna mentira en este juego?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "CON-1-04",
+      "modo": "confesionario",
+      "nivel": 1,
+      "texto": "¿Has hablado mal de alguien de esta sala?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "CON-2-01",
+      "modo": "confesionario",
+      "nivel": 2,
+      "texto": "¿Has pegado cuernos alguna vez?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-2-02",
+      "modo": "confesionario",
+      "nivel": 2,
+      "texto": "¿Todavía tienes guardadas fotos de un ex?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [
+        "ex",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-2-03",
+      "modo": "confesionario",
+      "nivel": 2,
+      "texto": "¿Le has revisado el celular a una pareja a escondidas?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-2-04",
+      "modo": "confesionario",
+      "nivel": 2,
+      "texto": "¿Has tenido algo con alguien que le gustaba a un pana?",
+      "tragos": 1,
+      "requiere": "3+",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-3-01",
+      "modo": "confesionario",
+      "nivel": 3,
+      "texto": "¿Has tenido algo de una noche en el último año?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-3-02",
+      "modo": "confesionario",
+      "nivel": 3,
+      "texto": "¿Te has acostado con alguien de quien te arrepientes?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-3-03",
+      "modo": "confesionario",
+      "nivel": 3,
+      "texto": "¿Tienes ahora mismo fotos atrevidas en el celular?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "redes",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-3-04",
+      "modo": "confesionario",
+      "nivel": 3,
+      "texto": "¿Te besarías esta noche con alguien de esta sala?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-4-01",
+      "modo": "confesionario",
+      "nivel": 4,
+      "texto": "¿Has hecho un trío?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-4-02",
+      "modo": "confesionario",
+      "nivel": 4,
+      "texto": "¿Has tenido algo con alguien de esta sala?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-4-03",
+      "modo": "confesionario",
+      "nivel": 4,
+      "texto": "¿Harías un trío con gente de esta sala?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "CON-4-04",
+      "modo": "confesionario",
+      "nivel": 4,
+      "texto": "¿Lo has hecho en un lugar público?",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    }
+  ],
+  "penitencias": [
+    {
+      "id": "PEN-01",
+      "texto": "Tómate un vaso de agua completo.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-02",
+      "texto": "Haz 10 sentadillas.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-03",
+      "texto": "Aguanta 20 segundos en plancha.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-04",
+      "texto": "Muérdele un pedazo a un limón.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-05",
+      "texto": "Baila merengue sin música durante 20 segundos.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-06",
+      "texto": "Canta el coro de un merengue en voz alta.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-07",
+      "texto": "Habla con voz de pito hasta tu próximo turno.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-08",
+      "texto": "Sirve los tragos de todo el mundo hasta tu próximo turno.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-09",
+      "texto": "Di 10 frutas en 10 segundos.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-10",
+      "texto": "Haz un discurso de 20 segundos como político en campaña.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-11",
+      "texto": "Deja que el grupo te escoja la foto de perfil por 1 hora.",
+      "etiquetas": [
+        "redes"
+      ]
+    },
+    {
+      "id": "PEN-12",
+      "texto": "Ponte una prenda de otra persona por 2 rondas.",
+      "etiquetas": [
+        "ropa"
+      ]
+    },
+    {
+      "id": "PEN-13",
+      "texto": "Deja que alguien te dibuje algo en la mano con un marcador.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-14",
+      "texto": "Responde la próxima pregunta que te toque sin poder saltarla.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-15",
+      "texto": "Deja que alguien te pase un hielo por la espalda.",
+      "etiquetas": [
+        "contacto"
+      ]
+    },
+    {
+      "id": "PEN-16",
+      "texto": "Imita a un animal que escoja el grupo hasta que alguien se ría.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-17",
+      "texto": "Cuenta un chiste. Si nadie se ríe, haz 10 sentadillas.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-18",
+      "texto": "Habla sin usar la letra A hasta tu próximo turno.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-19",
+      "texto": "Haz 15 saltos de tijera.",
+      "etiquetas": []
+    },
+    {
+      "id": "PEN-20",
+      "texto": "Cómete una cucharada de algo que escoja el grupo (que se pueda comer).",
+      "etiquetas": []
+    }
+  ]
+}
