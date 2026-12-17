@@ -35,7 +35,7 @@
       "id": "VER-1-04",
       "modo": "verdad",
       "nivel": 1,
-      "texto": "Del 1 al 10, ¿cuánto tigueraje tienes para el coqueteo? Defiende tu nota.",
+      "texto": "Del 1 al 10, ¿cuánto tigueraje tienes para la cotorra? Defiende tu nota.",
       "tragos": 1,
       "requiere": null,
       "etiquetas": [],
@@ -45,10 +45,12 @@
       "id": "VER-1-05",
       "modo": "verdad",
       "nivel": 1,
-      "texto": "¿Quién fue tu primer crush famoso y qué te gustaba de esa persona?",
+      "texto": "¿A quién de esta sala le darías tu número si no se conocieran?",
       "tragos": 1,
       "requiere": null,
-      "etiquetas": [],
+      "etiquetas": [
+        "celos"
+      ],
       "rondas": null
     },
     {
@@ -76,23 +78,26 @@
     {
       "id": "VER-1-08",
       "modo": "verdad",
-      "nivel": 1,
-      "texto": "¿Qué es lo primero que le miras a una persona que te gusta?",
-      "tragos": 1,
+      "nivel": 2,
+      "texto": "¿Qué parte del cuerpo es lo primero que le miras a alguien que te gusta? Señala a alguien de aquí que la tenga buena.",
+      "tragos": 2,
       "requiere": null,
       "etiquetas": [
-        "cuerpo"
+        "cuerpo",
+        "celos"
       ],
       "rondas": null
     },
     {
       "id": "VER-1-09",
       "modo": "verdad",
-      "nivel": 1,
-      "texto": "¿A quién de aquí le contarías un secreto y a quién nunca?",
-      "tragos": 1,
+      "nivel": 2,
+      "texto": "¿Con quién de esta sala te encerrarías una noche entera y con quién ni a palos?",
+      "tragos": 2,
       "requiere": null,
-      "etiquetas": [],
+      "etiquetas": [
+        "celos"
+      ],
       "rondas": null
     },
     {
@@ -108,9 +113,9 @@
     {
       "id": "VER-1-11",
       "modo": "verdad",
-      "nivel": 1,
-      "texto": "¿Cuántas personas tienes ahora mismo en visto? Enseña el número.",
-      "tragos": 1,
+      "nivel": 2,
+      "texto": "¿Quién fue la última persona que te escribió de madrugada y qué quería?",
+      "tragos": 2,
       "requiere": null,
       "etiquetas": [
         "redes"
@@ -162,11 +167,12 @@
     {
       "id": "VER-2-01",
       "modo": "verdad",
-      "nivel": 2,
-      "texto": "¿Quién de aquí crees que te tiene ganas?",
-      "tragos": 2,
+      "nivel": 4,
+      "texto": "¿Quién de aquí crees que tiene ganas de romperte el culo?",
+      "tragos": 3,
       "requiere": null,
       "etiquetas": [
+        "sexo",
         "celos"
       ],
       "rondas": null
@@ -174,11 +180,13 @@
     {
       "id": "VER-2-02",
       "modo": "verdad",
-      "nivel": 2,
-      "texto": "¿Cuál es la persona más inesperada con la que has tenido algo?",
+      "nivel": 3,
+      "texto": "¿Cuál es la persona más inesperada con la que has singado?",
       "tragos": 2,
       "requiere": null,
-      "etiquetas": [],
+      "etiquetas": [
+        "sexo"
+      ],
       "rondas": null
     },
     {
@@ -254,23 +262,26 @@
     {
       "id": "VER-2-09",
       "modo": "verdad",
-      "nivel": 2,
-      "texto": "¿Has vuelto con un ex sabiendo que era mala idea? ¿Cuántas veces?",
+      "nivel": 3,
+      "texto": "¿Has vuelto con un ex solo porque singaba rico? Cuenta quién.",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
-        "ex"
+        "ex",
+        "sexo"
       ],
       "rondas": null
     },
     {
       "id": "VER-2-10",
       "modo": "verdad",
-      "nivel": 2,
-      "texto": "¿De qué es lo que más te arrepientes de un teteo?",
+      "nivel": 3,
+      "texto": "¿Con quién has amanecido después de un teteo que no debiste?",
       "tragos": 2,
       "requiere": null,
-      "etiquetas": [],
+      "etiquetas": [
+        "sexo"
+      ],
       "rondas": null
     },
     {
@@ -299,7 +310,7 @@
       "id": "VER-2-13",
       "modo": "verdad",
       "nivel": 2,
-      "texto": "¿Qué es lo más interesado que has hecho por cuartos o por un regalo?",
+      "texto": "¿Qué es lo más interesado que has hecho por cuartos o dinero?",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
@@ -332,10 +343,34 @@
       "rondas": null
     },
     {
+      "id": "VER-2-16",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "Del 1 al 10, ¿cómo crees que besa {derecha}? {derecha} te puede dar una prueba.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-2-17",
+      "modo": "verdad",
+      "nivel": 2,
+      "texto": "¿Qué es lo que más te gusta del cuerpo de {frente}? Dilo mirándole a los ojos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
       "id": "VER-3-01",
       "modo": "verdad",
       "nivel": 3,
-      "texto": "¿Cuál es el lugar más loco donde lo has hecho?",
+      "texto": "¿Cuál es el lugar más loco donde has singado?",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
@@ -347,11 +382,12 @@
       "id": "VER-3-02",
       "modo": "verdad",
       "nivel": 3,
-      "texto": "¿Cuál es la fantasía que todavía no has cumplido?",
+      "texto": "¿Cuál es la fantasía que todavía no has cumplido? ¿Quién de aquí te podría ayudar a cumplirla?",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
-        "sexo"
+        "sexo",
+        "celos"
       ],
       "rondas": null
     },
@@ -421,12 +457,13 @@
       "id": "VER-3-08",
       "modo": "verdad",
       "nivel": 3,
-      "texto": "¿Has mandado fotos atrevidas? ¿Te arrepientes de alguna?",
+      "texto": "¿Has mandado fotos atrevidas? ¿De qué parte del cuerpo y a quién?",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
         "redes",
-        "cuerpo"
+        "cuerpo",
+        "sexo"
       ],
       "rondas": null
     },
@@ -471,7 +508,7 @@
       "id": "VER-3-12",
       "modo": "verdad",
       "nivel": 3,
-      "texto": "¿Alguna vez conociste a alguien y terminaron en la cama ese mismo día?",
+      "texto": "¿Cuál es tu récord: cuántas horas pasaron entre conocer a alguien y singártelo?",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
@@ -516,6 +553,32 @@
       "rondas": null
     },
     {
+      "id": "VER-3-16",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "¿A quién de aquí le has tenido ganas alguna vez?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "VER-3-17",
+      "modo": "verdad",
+      "nivel": 3,
+      "texto": "Si {izquierda} te pidiera una noche, ¿le dirías que sí?",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
       "id": "VER-4-01",
       "modo": "verdad",
       "nivel": 4,
@@ -531,11 +594,12 @@
       "id": "VER-4-02",
       "modo": "verdad",
       "nivel": 4,
-      "texto": "¿Has hecho un trío? Si no, ¿lo harías?",
+      "texto": "¿Has hecho un trío? Si no, ¿lo harías? ¿Con quién de aquí?",
       "tragos": 3,
       "requiere": null,
       "etiquetas": [
-        "sexo"
+        "sexo",
+        "celos"
       ],
       "rondas": null
     },
@@ -543,7 +607,7 @@
       "id": "VER-4-03",
       "modo": "verdad",
       "nivel": 4,
-      "texto": "¿Qué es lo más sucio que has dicho en la cama?",
+      "texto": "¿Qué es lo más sucio que has dicho o te han dicho mientras singabas? Repítelo con la misma voz.",
       "tragos": 3,
       "requiere": null,
       "etiquetas": [
@@ -715,6 +779,18 @@
       "rondas": null
     },
     {
+      "id": "VER-4-17",
+      "modo": "verdad",
+      "nivel": 4,
+      "texto": "¿Quién de esta sala crees que singa mejor? ¿Por qué?",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
       "id": "RET-1-01",
       "modo": "reto",
       "nivel": 1,
@@ -727,9 +803,9 @@
     {
       "id": "RET-1-02",
       "modo": "reto",
-      "nivel": 1,
-      "texto": "Baila bachata con {otro} durante 30 segundos.",
-      "tragos": 1,
+      "nivel": 2,
+      "texto": "Baila bachata bien pegadito con {derecha} durante 30 segundos, con las manos donde {derecha} diga.",
+      "tragos": 2,
       "requiere": null,
       "etiquetas": [
         "contacto"
@@ -761,11 +837,13 @@
     {
       "id": "RET-1-05",
       "modo": "reto",
-      "nivel": 1,
-      "texto": "Haz tu mejor paso de dembow durante 20 segundos.",
-      "tragos": 1,
+      "nivel": 2,
+      "texto": "Haz tu mejor paso de dembow mientras {izquierda} te marca el ritmo con nalgadas.",
+      "tragos": 2,
       "requiere": null,
-      "etiquetas": [],
+      "etiquetas": [
+        "contacto"
+      ],
       "rondas": null
     },
     {
@@ -805,11 +883,14 @@
     {
       "id": "RET-1-09",
       "modo": "reto",
-      "nivel": 1,
-      "texto": "Haz 10 sentadillas diciendo \"yo no estoy jendío\".",
-      "tragos": 1,
+      "nivel": 3,
+      "texto": "Haz 10 sentadillas encima de las piernas de {frente}, rozando sin sentarte.",
+      "tragos": 2,
       "requiere": null,
-      "etiquetas": [],
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
       "rondas": null
     },
     {
@@ -826,21 +907,93 @@
       "id": "RET-1-11",
       "modo": "reto",
       "nivel": 1,
-      "texto": "Habla sin usar la letra S hasta tu próximo turno. Fácil pa' ti.",
+      "texto": "Dale un beso en el cachete a {derecha} y otro a {izquierda}.",
       "tragos": 1,
       "requiere": null,
-      "etiquetas": [],
-      "rondas": 1
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
     },
     {
       "id": "RET-1-12",
       "modo": "reto",
       "nivel": 1,
-      "texto": "Pon a sonar en altavoz el último audio de WhatsApp que mandaste.",
+      "texto": "Mírale a los ojos a {frente} durante 15 segundos sin reírte. Si te ríes, le das un beso donde {frente} diga.",
       "tragos": 1,
       "requiere": null,
       "etiquetas": [
-        "redes"
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-13",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale un masaje en los pies a {izquierda} durante 30 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-14",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que {izquierda} te haga cosquillas durante 10 segundos sin moverte.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-15",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Ponle a {frente} una nota del 1 al 10 en cara, cuerpo y cotorra. En voz alta.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-16",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Haz reír a {izquierda} en 30 segundos sin tocarle. Si no lo logras, tomas.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-17",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Agarra la mano de {derecha} y no la sueltes hasta tu próximo turno.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-18",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale un abrazo bien apretado de 10 segundos a {frente}.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
       ],
       "rondas": null
     },
@@ -968,8 +1121,8 @@
     {
       "id": "RET-2-11",
       "modo": "reto",
-      "nivel": 2,
-      "texto": "Intercambia una prenda con {otro} (camisa, gorra o zapatos) hasta el final del juego.",
+      "nivel": 3,
+      "texto": "Intercambia una prenda con {derecha} ahí mismo, delante de todos.",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
@@ -986,6 +1139,78 @@
       "requiere": null,
       "etiquetas": [
         "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-13",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Susúrrale a {derecha} el piropo más sucio que te sepas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-14",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Escoge a quien quieras y bailen pegaditos mientras el grupo les canta una bachata.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-15",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Cierra los ojos: {otro} y {otro2} te van a dar un beso en el cachete. Adivina quién fue cada uno.",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-16",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Huele a {derecha} y a {izquierda} y di quién huele más rico.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-17",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un piquito a {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-18",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso en el cachete a cada persona de la sala, una por una.",
+      "tragos": 2,
+      "requiere": "todos",
+      "etiquetas": [
+        "beso"
       ],
       "rondas": null
     },
@@ -1090,7 +1315,7 @@
       "id": "RET-3-09",
       "modo": "reto",
       "nivel": 3,
-      "texto": "Baila una bachata bien pegadito con {otro} con los ojos cerrados.",
+      "texto": "Baila bachata bien pegadito con {otro} durante 30 segundos con los ojos cerrados.",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
@@ -1133,6 +1358,131 @@
       "requiere": null,
       "etiquetas": [
         "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-13",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en la boca a {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-14",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso a {frente} en la parte del cuerpo que escoja {izquierda}, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-15",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Besa a {derecha} y después a {izquierda}. El grupo vota quién besa mejor.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-16",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale una nalgada a {izquierda}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-17",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pásale un hielo de tu boca a la boca de {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-18",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Muérdele el cuello suavecito a {izquierda}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-19",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {derecha} y {izquierda} te besen el cuello a la vez.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-20",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponte de espaldas a {frente} y perréale durante 15 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-21",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Escribe tu nombre con la lengua en el cuello de {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-22",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "{otro} y {otro2} se tienen que dar un piquito delante de todos. Si no quieren, tomas tú.",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso"
       ],
       "rondas": null
     },
@@ -1288,6 +1638,149 @@
       "rondas": null
     },
     {
+      "id": "RET-4-13",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un lap dance a {frente} mientras {derecha} cuenta hasta 30.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-14",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Besa con lengua a {derecha} durante 5 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-15",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítale una prenda a {izquierda} con los dientes y póntela.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-16",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Con los ojos cerrados, deja que {derecha} te dé tres besos donde quiera. Adivina dónde fueron.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-17",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {izquierda}, con ropa, la posición que escoja el grupo durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-18",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Métete a un cuarto con {frente} 2 minutos y salgan con una prenda cambiada.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-19",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {otro} y otro a {otro2}. El grupo decide quién besa mejor.",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-20",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {derecha} te quite la prenda de arriba y que {izquierda} te la vuelva a poner.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-21",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hagan un sándwich: tú en el medio y {derecha} y {izquierda} pegados a ti, perreando 20 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-22",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate a horcajadas sobre {frente} hasta tu próximo turno.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-23",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {otro} un beso en el lugar más atrevido que te deje, por encima de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
       "id": "YON-1-01",
       "modo": "yo_nunca",
       "nivel": 1,
@@ -1376,7 +1869,7 @@
       "id": "YON-1-09",
       "modo": "yo_nunca",
       "nivel": 1,
-      "texto": "Yo nunca he usado una foto con filtro para levantar.",
+      "texto": "Yo nunca he usado una foto con filtro para gustarle a alguien.",
       "tragos": 1,
       "requiere": null,
       "etiquetas": [
@@ -1808,11 +2301,12 @@
     {
       "id": "MPR-1-05",
       "modo": "mas_probable",
-      "nivel": 1,
-      "texto": "¿Quién es más probable que se haga viral por un video vergonzoso?",
+      "nivel": 3,
+      "texto": "¿Quién es más probable que se haga viral por un video singando?",
       "tragos": 2,
       "requiere": "3+",
       "etiquetas": [
+        "sexo",
         "redes"
       ],
       "rondas": null
@@ -1890,7 +2384,7 @@
       "id": "MPR-2-04",
       "modo": "mas_probable",
       "nivel": 2,
-      "texto": "¿Quién es más probable que se case primero?",
+      "texto": "¿Quién es más probable que se case con alguien que conoció jendío en un teteo?",
       "tragos": 2,
       "requiere": "3+",
       "etiquetas": [],
@@ -1900,7 +2394,7 @@
       "id": "MPR-2-05",
       "modo": "mas_probable",
       "nivel": 2,
-      "texto": "¿Quién es más probable que tenga más \"contactos de emergencia\" a las 2 de la mañana?",
+      "texto": "¿Quién es más probable que tenga a alguien fijo para llamar a las 2 de la mañana cuando le dan ganas?",
       "tragos": 2,
       "requiere": "3+",
       "etiquetas": [
@@ -1922,7 +2416,7 @@
       "id": "MPR-2-07",
       "modo": "mas_probable",
       "nivel": 2,
-      "texto": "¿Quién es más probable que se deje enamorar por un buen bulto?",
+      "texto": "¿Quién es más probable que se deje enamorar por una buena cotorra?",
       "tragos": 2,
       "requiere": "3+",
       "etiquetas": [],
@@ -2199,6 +2693,54 @@
       "rondas": null
     },
     {
+      "id": "PAR-1-07",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, ¿qué fue lo primero que te gustó del cuerpo de {pareja}?",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-08",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, ¿qué es lo que más te gusta de cómo te besa {pareja}?",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-09",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, señalen quién besa mejor de los dos. Si no coinciden, toman los dos.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-1-10",
+      "modo": "pareja",
+      "nivel": 1,
+      "texto": "{jugador}, dale a {pareja} un masaje de 1 minuto donde {pareja} escoja.",
+      "tragos": 1,
+      "requiere": "pareja",
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
       "id": "PAR-2-01",
       "modo": "pareja",
       "nivel": 2,
@@ -2268,6 +2810,68 @@
       "rondas": null
     },
     {
+      "id": "PAR-2-07",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, ¿qué es lo que más te ha celado {pareja} sin razón?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-08",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador} y {pareja}: bésense 20 segundos sin parar. El primero que se ría, toma.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-09",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, ¿qué foto de {pareja} tienes guardada que nadie puede ver?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "redes",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-10",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, échale un chin de trago a {pareja} en el cuello y bébetelo.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-2-11",
+      "modo": "pareja",
+      "nivel": 2,
+      "texto": "{jugador}, ¿qué te pondrías esta noche si {pareja} te lo pidiera?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "ropa",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
       "id": "PAR-3-01",
       "modo": "pareja",
       "nivel": 3,
@@ -2332,6 +2936,126 @@
       "modo": "pareja",
       "nivel": 3,
       "texto": "{jugador} y {pareja}: a la cuenta de 3, señalen quién tomó la iniciativa la primera vez. Si no coinciden, toman los dos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-07",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿qué es lo que {pareja} hace que más te prende en la cama?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-08",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, véndale los ojos a {pareja} y dale tres besos. {pareja} adivina dónde fueron.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-09",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador} y {pareja}: a la cuenta de 3, señalen quién lo pide más. Si no coinciden, toman los dos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-10",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿cuál es la fantasía que más te gustaría cumplir con {pareja}?",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-11",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, imita la cara que pone {pareja} cuando está en lo mejor.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-12",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, susúrrale a {pareja} dónde te gustaría hacerlo que todavía no lo han hecho.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-13",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿cuántas veces a la semana lo harías si fuera por ti? {pareja} dice si es verdad.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-14",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, quítale a {pareja} una prenda sin usar las manos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-15",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, hazle a {pareja} el baile más sexy que tengas durante 20 segundos.",
+      "tragos": 2,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-3-16",
+      "modo": "pareja",
+      "nivel": 3,
+      "texto": "{jugador}, ¿cuál es el lugar de la casa donde más te gusta singar con {pareja}? {pareja} confirma.",
       "tragos": 2,
       "requiere": "pareja",
       "etiquetas": [
@@ -2411,6 +3135,93 @@
       "etiquetas": [
         "ropa",
         "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-07",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, ¿cuál ha sido la mejor singada que han tenido? Si {pareja} no está de acuerdo, toman los dos.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-08",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, dale a {pareja} un beso donde más le gusta. Si fallas, tomas.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "beso",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-09",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, ¿qué ropa interior tiene puesta {pareja} ahora mismo? {pareja} confirma… o la enseña.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "ropa",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-10",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, ¿qué le cambiarías a {pareja} en la cama? Con cariño, o toma 3.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-11",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, ¿cuándo fue la primera vez que pensaste en singarte a {pareja}? Cuenta dónde estaban.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-12",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador}, dale a {pareja} un chupón donde no se vea.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "PAR-4-13",
+      "modo": "pareja",
+      "nivel": 4,
+      "texto": "{jugador} y {pareja}: digan a la vez, del 1 al 10, cuántas ganas tienen ahora mismo. Si hay más de 3 de diferencia, toman los dos.",
+      "tragos": 3,
+      "requiere": "pareja",
+      "etiquetas": [
+        "sexo"
       ],
       "rondas": null
     },

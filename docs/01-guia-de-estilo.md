@@ -39,13 +39,15 @@ skill `generador-de-cartas`, tiene que pasar por aquí.
 | rapar | tener sexo (vulgar, solo nivel 4) | "tu mejor rapada" |
 | singar | tener sexo (vulgar, solo nivel 4) | "para singarte a alguien" |
 
-Las palabras más vulgares van **solo** en el nivel 4 😈.
+En el juego las cartas salen **todas mezcladas**, así que las palabras vulgares (singar, rapar…) se pueden usar en cualquier carta. Una carta vulgar o sexual se marca con nivel 3 o 4 para que valga más tragos.
 
-## 3. Niveles
+## 3. Niveles (intensidad)
+
+El jugador no escoge nivel: todo sale mezclado. El nivel de cada carta solo decide cuántos tragos vale (de 1 a 3) y sirve para que el banco esté equilibrado.
 
 | Nivel | Nombre | Qué entra | Qué no entra |
 |---|---|---|---|
-| 1 | 🧊 Coqueto | Coqueteo, chisme suave, vergüenzas, primeras citas | Sexo |
+| 1 | 🧊 Coqueto | Coqueteo, chisme suave, vergüenzas, primeras citas | Sexo explícito |
 | 2 | 🌶️ Picante | Crushes, cuernos, ex, celos, contacto leve (masaje, bailar pegado) | Sexo explícito |
 | 3 | 🔥 Caliente | Sexo, fantasías, besos, quitarse una prenda | Descripciones gráficas |
 | 4 | 😈 Sin filtro | Lo más morboso: tríos, juguetes, lap dance, ropa interior | Nada ilegal ni sin consentimiento |
@@ -81,4 +83,14 @@ Las palabras más vulgares van **solo** en el nivel 4 😈.
 |---|---|
 | `{jugador}` | quien tiene el turno |
 | `{otro}` | otro jugador al azar (respetando sus límites) |
-| `{pareja}` | la pareja de quien tiene el turno (solo cartas con `requiere = pareja`) |
+| `{otro2}` | un segundo jugador al azar, distinto de `{otro}` (requiere `3+`) |
+| `{derecha}` | quien está sentado a la derecha (el siguiente en la lista) |
+| `{izquierda}` | quien está sentado a la izquierda (el anterior en la lista) |
+| `{frente}` | quien está al frente (con 2 jugadores es el otro; con 3 no existe) |
+| `{pareja}` | la pareja de quien tiene el turno (solo cartas del modo Parejas) |
+
+Requisitos (`requiere`): `3+` (mínimo 3 jugadores), `pareja` (modo Parejas) y `todos`
+(la carta involucra a toda la sala: no sale si alguien tiene ese límite).
+
+**Los retos que involucran a otros jugadores son los más divertidos**: cuando se pueda, nombra a
+alguien de la sala (`{derecha}`, `{frente}`, `{otro}`…) en vez de un reto para uno solo.

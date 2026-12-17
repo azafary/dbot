@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { AJUSTES_INICIALES } from "./engine";
 import type { Ajustes, Jugador, Partida } from "./tipos";
 
-export type Pantalla = "edad" | "inicio" | "jugadores" | "limites" | "ajustes" | "juego" | "final";
+export type Pantalla = "edad" | "inicio" | "jugadores" | "limites" | "juego" | "final";
 
 export interface Estado {
   pantalla: Pantalla;
@@ -12,7 +12,7 @@ export interface Estado {
   partida: Partida | null;
 }
 
-const CLAVE = "teteo-v1";
+const CLAVE = "teteo-v2";
 const INICIAL: Estado = { pantalla: "edad", mayorDeEdad: false, jugadores: [], ajustes: AJUSTES_INICIALES, partida: null };
 
 declare global {

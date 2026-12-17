@@ -1,23 +1,14 @@
 // Motor del juego: funciones puras, sin React. Todo lo que decide qué carta sale y a quién.
-import type { Ajustes, Carta, Etiqueta, Jugador, Modo, Nivel, Partida, Penitencia, Turno } from "./tipos";
+import type { Ajustes, Carta, Etiqueta, Jugador, Modo, Partida, Penitencia, Turno, Variable } from "./tipos";
 
 export type Azar = () => number;
 
 /** Modos en los que la carta es para todo el grupo, no solo para quien tiene el turno. */
 export const MODOS_DE_GRUPO: Modo[] = ["yo_nunca", "mas_probable", "confesionario", "regla"];
 const MIN_JUGADORES: Partial<Record<Modo, number>> = { mas_probable: 3, confesionario: 3 };
+const POSICIONES = ["derecha", "izquierda", "frente"] as const;
 
-export const AJUSTES_INICIALES: Ajustes = {
-  nivelMax: 3,
-  subidaAuto: true,
-  rondasPorNivel: 3,
-  modos: {
-    verdad: true, reto: true, yo_nunca: true, mas_probable: true,
-    pareja: true, duelo: true, regla: true, confesionario: true,
-  },
-  comodines: 2,
-  aguaCada: 5,
-};
+export const AJUSTES_INICIALES: Ajustes = { tipo: "fiesta", comodines: 2, aguaCada: 5 };
 
 export function nuevoJugador(nombre: string, id: string): Jugador {
   return { id, nombre: nombre.trim(), toma: true, parejaId: null, limites: [], tragos: 0, penitencias: 0, comodines: 0 };
@@ -44,47 +35,86 @@ export function emparejar(jugadores: Jugador[], aId: string, bId: string | null)
   });
 }
 
-/** Modos que se pueden jugar con estos jugadores (aunque el usuario los tenga encendidos). */
-export function modoPosible(modo: Modo, jugadores: Jugador[]): boolean {
-  if (jugadores.length < (MIN_JUGADORES[modo] ?? 2)) return false;
-  if (modo === "pareja") return jugadores.some((j) => parejaEnSala(j, jugadores));
-  return true;
+/** En el modo Parejas, cada jugador tiene que tener su pareja en la sala. */
+export function todosEmparejados(jugadores: Jugador[]): boolean {
+  return jugadores.length >= 2 && jugadores.every((j) => parejaEnSala(j, jugadores));
 }
 
-/** Candidatos a {otro}: los demás jugadores cuyos límites no chocan con la carta. */
-export function candidatosOtro(carta: Carta, j: Jugador, jugadores: Jugador[]): Jugador[] {
-  return jugadores.filter((x) => x.id !== j.id && !choca(carta.etiquetas, x));
+/**
+ * Quién está a la derecha, a la izquierda y al frente, según el orden en que se agregaron
+ * (que es el orden en que están sentados en círculo). Con 2 jugadores, el otro está en todas
+ * partes; con 3 no hay "frente".
+ */
+export function asientos(i: number, n: number): Record<(typeof POSICIONES)[number], number | null> {
+  if (n < 2) return { derecha: null, izquierda: null, frente: null };
+  return {
+    derecha: (i + 1) % n,
+    izquierda: (i - 1 + n) % n,
+    frente: n === 2 ? (i + 1) % n : n >= 4 ? (i + Math.floor(n / 2)) % n : null,
+  };
+}
+
+const usa = (c: Carta, v: Variable) => c.texto.includes(`{${v}}`);
+
+/** Modos que se pueden jugar con estos jugadores. */
+export function modoPosible(modo: Modo, jugadores: Jugador[]): boolean {
+  return jugadores.length >= (MIN_JUGADORES[modo] ?? 2);
+}
+
+/**
+ * Decide quién es cada variable de la carta ({derecha}, {otro}…), respetando los límites.
+ * Con `azar` escoge a {otro}/{otro2} al azar; sin él, solo comprueba que se pueda.
+ * Devuelve null si la carta no se puede armar para este jugador.
+ */
+export function asignar(carta: Carta, j: Jugador, jugadores: Jugador[], azar?: Azar): Partial<Record<Variable, string>> | null {
+  const i = jugadores.findIndex((x) => x.id === j.id);
+  const sillas = asientos(i, jugadores.length);
+  const r: Partial<Record<Variable, string>> = {};
+  const usados = new Set([j.id]);
+
+  for (const pos of POSICIONES) {
+    if (!usa(carta, pos)) continue;
+    const k = sillas[pos];
+    if (k === null) return null;
+    const x = jugadores[k];
+    if (usados.has(x.id) || choca(carta.etiquetas, x)) return null;
+    usados.add(x.id);
+    r[pos] = x.id;
+  }
+  if (carta.requiere === "pareja" || usa(carta, "pareja")) {
+    const p = parejaEnSala(j, jugadores);
+    if (!p || choca(carta.etiquetas, p)) return null;
+    usados.add(p.id);
+    r.pareja = p.id;
+  }
+  for (const v of ["otro", "otro2"] as const) {
+    if (!usa(carta, v)) continue;
+    const libres = jugadores.filter((x) => !usados.has(x.id) && !choca(carta.etiquetas, x));
+    if (libres.length === 0) return null;
+    const x = azar ? libres[Math.floor(azar() * libres.length)] : libres[0];
+    usados.add(x.id);
+    r[v] = x.id;
+  }
+  return r;
 }
 
 /** ¿Puede salirle esta carta a este jugador ahora mismo? */
 export function cartaValida(carta: Carta, j: Jugador, p: Partida): boolean {
   const { jugadores, ajustes } = p;
-  if (!ajustes.modos[carta.modo] || !modoPosible(carta.modo, jugadores)) return false;
-  if (carta.nivel > p.nivelActual) return false;
+  // Fiesta: todo mezclado menos las cartas de pareja. Parejas: solo esas.
+  if ((ajustes.tipo === "parejas") !== (carta.modo === "pareja")) return false;
+  if (!modoPosible(carta.modo, jugadores)) return false;
   if (carta.requiere === "3+" && jugadores.length < 3) return false;
 
-  if (MODOS_DE_GRUPO.includes(carta.modo)) {
-    // Carta de grupo: nadie de la sala puede tener ese límite (así nadie revela sus límites).
+  if (MODOS_DE_GRUPO.includes(carta.modo) || carta.requiere === "todos") {
+    // Carta de todo el grupo: nadie de la sala puede tener ese límite (así nadie revela sus límites).
     if (jugadores.some((x) => choca(carta.etiquetas, x))) return false;
   } else if (choca(carta.etiquetas, j)) return false;
 
-  if (carta.requiere === "pareja" || carta.texto.includes("{pareja}")) {
-    const pareja = parejaEnSala(j, jugadores);
-    if (!pareja || choca(carta.etiquetas, pareja)) return false;
-  }
-  if (carta.texto.includes("{otro}") && candidatosOtro(carta, j, jugadores).length === 0) return false;
-  return true;
+  return asignar(carta, j, jugadores) !== null;
 }
 
-function escoger<T>(lista: T[], azar: Azar): T {
-  return lista[Math.floor(azar() * lista.length)];
-}
-
-/**
- * Escoge la próxima carta para el jugador de turno.
- * El nivel actual pesa 4 veces más que cada nivel anterior, para que haya variedad sin perder intensidad.
- * No repite cartas hasta que se acaban las válidas.
- */
+/** Escoge al azar la próxima carta para el jugador de turno. No repite hasta que se acaban las válidas. */
 export function sacarCarta(p: Partida, cartas: Carta[], azar: Azar = Math.random, excluir: string[] = []): { turno: Turno | null; usadas: string[] } {
   const j = p.jugadores[p.turno];
   const validas = cartas.filter((c) => !excluir.includes(c.id) && cartaValida(c, j, p));
@@ -98,43 +128,26 @@ export function sacarCarta(p: Partida, cartas: Carta[], azar: Azar = Math.random
     usadas = usadas.filter((id) => !ids.has(id));
     frescas = validas;
   }
-
-  const niveles = [...new Set(frescas.map((c) => c.nivel))] as Nivel[];
-  const peso = (n: Nivel) => (n === p.nivelActual ? 4 : 1);
-  let tiro = azar() * niveles.reduce((s, n) => s + peso(n), 0);
-  let nivel = niveles[0];
-  for (const n of niveles) {
-    tiro -= peso(n);
-    if (tiro < 0) { nivel = n; break; }
-  }
-  const carta = escoger(frescas.filter((c) => c.nivel === nivel), azar);
+  const carta = frescas[Math.floor(azar() * frescas.length)];
   return { turno: armarTurno(carta, j, p.jugadores, azar), usadas: [...usadas, carta.id] };
 }
 
 export function armarTurno(carta: Carta, j: Jugador, jugadores: Jugador[], azar: Azar = Math.random): Turno {
-  const otro = carta.texto.includes("{otro}") ? escoger(candidatosOtro(carta, j, jugadores), azar) : null;
-  const pareja = carta.requiere === "pareja" || carta.texto.includes("{pareja}") ? parejaEnSala(j, jugadores) : null;
+  const involucrados = asignar(carta, j, jugadores, azar) ?? {};
+  const nombre = (id?: string) => jugadores.find((x) => x.id === id)?.nombre ?? "alguien";
   const texto = carta.texto
     .replaceAll("{jugador}", j.nombre)
-    .replaceAll("{otro}", otro?.nombre ?? "alguien")
-    .replaceAll("{pareja}", pareja?.nombre ?? "tu pareja");
-  const participantes = MODOS_DE_GRUPO.includes(carta.modo)
+    .replace(/\{(otro2|otro|pareja|derecha|izquierda|frente)\}/g, (_, v: Variable) => nombre(involucrados[v]));
+  const participantes = MODOS_DE_GRUPO.includes(carta.modo) || carta.requiere === "todos"
     ? jugadores.map((x) => x.id)
-    : [j.id, otro?.id, pareja?.id].filter((x): x is string => !!x);
-  return { carta, jugadorId: j.id, otroId: otro?.id ?? null, parejaId: pareja?.id ?? null, texto, participantes };
-}
-
-/** Nivel que toca en una ronda, según los ajustes. */
-export function nivelDeRonda(ronda: number, a: Ajustes): Nivel {
-  if (!a.subidaAuto) return a.nivelMax;
-  return Math.min(a.nivelMax, 1 + Math.floor((ronda - 1) / a.rondasPorNivel)) as Nivel;
+    : [j.id, ...new Set(Object.values(involucrados))];
+  return { carta, jugadorId: j.id, involucrados, texto, participantes };
 }
 
 export function nuevaPartida(jugadores: Jugador[], ajustes: Ajustes): Partida {
   return {
     jugadores: jugadores.map((j) => ({ ...j, tragos: 0, penitencias: 0, comodines: ajustes.comodines })),
     ajustes,
-    nivelActual: nivelDeRonda(1, ajustes),
     turno: 0,
     ronda: 1,
     usadas: [],
@@ -145,20 +158,18 @@ export function nuevaPartida(jugadores: Jugador[], ajustes: Ajustes): Partida {
 }
 
 /** Pasa al siguiente jugador. Devuelve también si toca recordar el agua. */
-export function siguienteTurno(p: Partida): { partida: Partida; agua: boolean; subioNivel: boolean } {
+export function siguienteTurno(p: Partida): { partida: Partida; agua: boolean } {
   let { turno, ronda } = p;
   turno = (turno + 1) % p.jugadores.length;
   let rondaNueva = false;
   if (turno === 0) { ronda += 1; rondaNueva = true; }
-  const nivelActual = nivelDeRonda(ronda, p.ajustes);
   return {
     partida: {
-      ...p, turno, ronda, nivelActual, actual: null,
+      ...p, turno, ronda, actual: null,
       reglas: p.reglas.filter((r) => r.hastaRonda >= ronda),
       cartasJugadas: p.cartasJugadas + (p.actual ? 1 : 0),
     },
     agua: rondaNueva && p.ajustes.aguaCada > 0 && (ronda - 1) % p.ajustes.aguaCada === 0,
-    subioNivel: nivelActual > p.nivelActual,
   };
 }
 
@@ -172,7 +183,7 @@ export function cobrar(jugadores: Jugador[], ids: string[], tragos: number): Jug
 
 export function penitenciaPara(j: Jugador, penitencias: Penitencia[], azar: Azar = Math.random): Penitencia {
   const ok = penitencias.filter((x) => !choca(x.etiquetas, j));
-  return escoger(ok.length ? ok : penitencias, azar);
+  return ok[Math.floor(azar() * ok.length)] ?? penitencias[0];
 }
 
 export function textoTragos(n: number): string {

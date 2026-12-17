@@ -1,13 +1,7 @@
 import type { ReactNode } from "react";
-import { NIVELES } from "./datos";
 
 export function Logo({ grande = false }: { grande?: boolean }) {
   return <div className={grande ? "logo grande" : "logo"} aria-label="Teteo">TETEO</div>;
-}
-
-export function Nivel({ n }: { n: number }) {
-  const l = NIVELES[n - 1];
-  return <span className={`nivel n${n}`}>{l.emoji} {l.nombre}</span>;
 }
 
 /** Hoja que sube desde abajo (menús y avisos). */

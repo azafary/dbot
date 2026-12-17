@@ -5,25 +5,30 @@
 ## 1. Antes de empezar
 
 1. **Verificación de edad**: todo el mundo confirma que tiene 18 años o más.
-2. **Jugadores**: cada jugador pone
+2. **Tipo de juego**:
+   - **Fiesta**: todo mezclado (verdades, retos, yo nunca, votaciones, duelos, reglas y
+     confesionario), de lo más suave a lo más caliente. No hay niveles ni categorías que escoger.
+   - **Parejas**: solo cartas para parejas, aparte. Cada jugador tiene que tener su pareja en la sala.
+3. **Jugadores**: se sientan en círculo y se agregan **en el orden en que están sentados**. Así el
+   juego sabe quién está a la **derecha** (el siguiente), a la **izquierda** (el anterior) y al
+   **frente** de cada quien. El orden se puede corregir con «Subir». Cada jugador pone:
    - su **nombre**;
-   - si **tiene pareja en la sala** y quién es (activa el Modo Pareja y protege de celos innecesarios);
-   - si **toma alcohol o no**. Quien no toma (o maneja) cumple una **penitencia** en vez de tomar.
-3. **Límites secretos**: cada jugador marca en privado lo que **no** quiere que le toque:
+   - si **toma alcohol o no**. Quien no toma (o maneja) cumple una **penitencia** en vez de tomar;
+   - en Parejas, **quién es su pareja**.
+4. **Límites secretos**: cada jugador marca en privado lo que **no** quiere que le toque:
    sexo, ex, celos, contacto, besos, ropa, redes/celular, cuerpo, dinero.
-   El juego nunca le saca a esa persona una carta con esas etiquetas, ni la escoge como `{otro}`
-   en cartas con esas etiquetas. Nadie más ve los límites de los demás.
-4. **Nivel**: se escoge hasta dónde se llega (🧊 → 😈). Opción **"subida automática"**: se empieza en
-   🧊 y se sube un nivel cada X rondas. El nivel 😈 solo se activa si **todos** lo aceptan.
-5. **Modos**: se pueden apagar los que no se quieran (por ejemplo, sin Modo Pareja si no hay parejas).
+   El juego nunca le saca a esa persona una carta con esas etiquetas, ni la nombra como
+   `{otro}`, `{derecha}`, `{izquierda}` o `{frente}` en cartas con esas etiquetas. Nadie más ve los
+   límites de los demás.
 
 ## 2. Cómo se juega
 
-- En cada turno sale una carta para el jugador de turno. Arriba dice el **modo**, el **nivel** y
-  cuántos **tragos** cuesta.
+- En cada turno sale una carta al azar para el jugador de turno. Arriba dice el **modo** (cada
+  modo tiene su color) y cuántos **tragos** cuesta.
 - **1 trago = 1 sorbo.** Nada de fondo blanco como castigo normal.
 - **Comodín**: cada jugador tiene **2 comodines** por partida para saltar una carta sin tomar.
 - Si un reto toca a otra persona, esa persona **puede decir que no sin castigo**, y sale otra carta.
+- En **Parejas**, según la carta, toma uno o toman los dos.
 - Las **reglas** (📜) duran las rondas que indica la carta; el juego las muestra arriba mientras están activas.
 - Cada 5 rondas el juego recuerda, discretamente, tomar agua. 💧
 
@@ -34,7 +39,6 @@
 | 🎯 Reto o Trago | Quien no cumple |
 | 🙊 Yo Nunca | Todos los que sí lo han hecho |
 | 👉 ¿Quién es más probable? | El más votado (si hay empate, todos los empatados) |
-| 💞 Modo Pareja | La pareja, según lo que diga la carta |
 | ⚔️ Duelo | El que pierde |
 | 📜 Nueva Regla | Quien rompa la regla |
 | 🤫 Confesionario | Todos, si la mayoría dijo SÍ (las respuestas son anónimas) |

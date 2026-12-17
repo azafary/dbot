@@ -14,7 +14,7 @@ export interface Carta {
   nivel: Nivel;
   texto: string;
   tragos: number;
-  requiere: "pareja" | "3+" | null;
+  requiere: "pareja" | "3+" | "todos" | null;
   etiquetas: Etiqueta[];
   rondas: number | null;
 }
@@ -37,11 +37,14 @@ export interface Jugador {
   comodines: number;
 }
 
+/** Fiesta: todo mezclado. Parejas: solo cartas de pareja. */
+export type TipoJuego = "fiesta" | "parejas";
+
+/** Personas que una carta puede nombrar, además de quien tiene el turno. */
+export type Variable = "otro" | "otro2" | "pareja" | "derecha" | "izquierda" | "frente";
+
 export interface Ajustes {
-  nivelMax: Nivel;
-  subidaAuto: boolean;
-  rondasPorNivel: number;
-  modos: Record<Modo, boolean>;
+  tipo: TipoJuego;
   comodines: number;
   aguaCada: number;
 }
@@ -56,8 +59,8 @@ export interface ReglaActiva {
 export interface Turno {
   carta: Carta;
   jugadorId: string;
-  otroId: string | null;
-  parejaId: string | null;
+  /** Quién es cada variable de la carta: {derecha} → id del jugador, etc. */
+  involucrados: Partial<Record<Variable, string>>;
   /** Texto con los nombres ya puestos */
   texto: string;
   /** Jugadores que participan (para cartas de grupo) */
@@ -67,7 +70,6 @@ export interface Turno {
 export interface Partida {
   jugadores: Jugador[];
   ajustes: Ajustes;
-  nivelActual: Nivel;
   /** índice del jugador de turno */
   turno: number;
   ronda: number;

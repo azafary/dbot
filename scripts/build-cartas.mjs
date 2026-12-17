@@ -29,7 +29,7 @@ function leerCSV(texto) {
 
 const errores = [];
 const err = (id, msg) => errores.push(`${id}: ${msg}`);
-const VARIABLES = new Set(["jugador", "otro", "pareja"]);
+const VARIABLES = new Set(["jugador", "otro", "otro2", "pareja", "derecha", "izquierda", "frente"]);
 const ETIQUETAS = new Set(Object.keys(modos.etiquetas));
 const REQUISITOS = new Set(["", ...Object.keys(modos.requisitos)]);
 
@@ -54,6 +54,9 @@ const cartas = filas.map((f) => {
   for (const [, v] of c.texto.matchAll(/\{(\w+)\}/g)) if (!VARIABLES.has(v)) err(c.id, `variable desconocida {${v}}`);
   if (c.texto.includes("{pareja}") && c.requiere !== "pareja") err(c.id, "usa {pareja} pero no requiere pareja");
   if (c.modo === "regla" && !c.rondas) err(c.id, "las reglas necesitan rondas");
+  if (c.texto.includes("{otro2}") && !c.texto.includes("{otro}")) err(c.id, "usa {otro2} sin {otro}");
+  if (c.texto.includes("{otro2}") && c.requiere !== "3+") err(c.id, "usa {otro2} pero no requiere 3+");
+  if (c.modo === "pareja" && c.requiere !== "pareja") err(c.id, "las cartas de pareja requieren pareja");
   if (c.texto.split(/\s+/).length > 30) err(c.id, `muy larga (${c.texto.split(/\s+/).length} palabras, máx. 30)`);
   const clave = c.texto.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   if (textos.has(clave)) err(c.id, `texto repetido de ${textos.get(clave)}`);

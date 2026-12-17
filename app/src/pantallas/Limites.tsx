@@ -41,7 +41,7 @@ export function Limites({ jugadores, onCambio, onSeguir, onAtras }: {
       ) : (
         <>
           <div className="contenido">
-            <p className="intro">{j.nombre}, toca lo que <b>no</b> quieres que te salga. El juego no te va a sacar esas cartas ni te va a escoger para ellas.</p>
+            <p className="intro">{j.nombre}, aquí sale de todo mezclado, de lo más suave a lo más caliente. Toca lo que <b>no</b> quieres que te salga: el juego no te va a sacar esas cartas ni te va a escoger para ellas.</p>
             <div className="chips grandes">
               {(Object.entries(ETIQUETAS) as [Etiqueta, string][]).map(([e, nombre]) => (
                 <button key={e} className="chip no" aria-pressed={j.limites.includes(e)} onClick={() => alternar(e)}>{nombre}</button>

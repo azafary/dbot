@@ -1,7 +1,8 @@
 # Teteo: juego de tragos para adultos (+18) 🇩🇴
 
-Juego de fiesta para 2 o más personas: verdades, retos, "yo nunca", votaciones, duelos, reglas,
-confesionario secreto y modo pareja, en 4 niveles de intensidad. Con jerga dominicana.
+Juego de fiesta para 2 o más personas, con jerga dominicana. Dos formas de jugar:
+**Fiesta** (verdades, retos, yo nunca, votaciones, duelos, reglas y confesionario, todo mezclado)
+y **Parejas** (solo cartas para parejas).
 
 | Carpeta | Qué hay |
 |---|---|
@@ -22,8 +23,8 @@ npm run build      # valida las cartas, revisa tipos y genera dist/
 ```
 
 ## Estado
-- [x] Banco de 247 cartas + 20 penitencias
-- [x] Modo un celular ("pásalo"): jugadores, límites secretos, niveles, comodines, penitencias, confesionario
+- [x] Banco de 311 cartas + 20 penitencias (50 de parejas, ~60 retos con otros jugadores)
+- [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
 - [ ] Modo sala (cada uno con su celular + jugadores sin celular), con Supabase
 - [ ] Publicar en la web con dominio propio (Vercel)
 

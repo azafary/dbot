@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { CARTAS, PENITENCIAS } from "./datos";
 import {
-  AJUSTES_INICIALES, armarTurno, cartaValida, cobrar, emparejar, modoPosible, nivelDeRonda,
-  nuevaPartida, nuevoJugador, penitenciaPara, sacarCarta, siguienteTurno,
+  AJUSTES_INICIALES, armarTurno, asientos, asignar, cartaValida, cobrar, emparejar, nuevaPartida,
+  nuevoJugador, penitenciaPara, sacarCarta, siguienteTurno, todosEmparejados,
 } from "./engine";
 import type { Ajustes, Carta, Jugador, Partida } from "./tipos";
 
@@ -16,19 +16,24 @@ function grupo(nombres: string[]): Jugador[] {
 }
 
 function partida(jugadores: Jugador[], ajustes: Partial<Ajustes> = {}): Partida {
-  return nuevaPartida(jugadores, { ...AJUSTES_INICIALES, subidaAuto: false, nivelMax: 4, ...ajustes });
+  return nuevaPartida(jugadores, { ...AJUSTES_INICIALES, ...ajustes });
 }
 
 const carta = (c: Partial<Carta>): Carta => ({
-  id: "X", modo: "verdad", nivel: 1, texto: "Hola", tragos: 1, requiere: null, etiquetas: [], rondas: null, ...c,
+  id: "X", modo: "reto", nivel: 1, texto: "Hola", tragos: 1, requiere: null, etiquetas: [], rondas: null, ...c,
 });
 
 describe("banco de cartas", () => {
   it("todas las cartas usan solo variables conocidas", () => {
+    const ok = ["jugador", "otro", "otro2", "pareja", "derecha", "izquierda", "frente"];
     for (const c of CARTAS) {
-      const vars = [...c.texto.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
-      expect(vars.every((v) => ["jugador", "otro", "pareja"].includes(v)), c.id).toBe(true);
+      for (const m of c.texto.matchAll(/\{(\w+)\}/g)) expect(ok, c.id).toContain(m[1]);
     }
+  });
+
+  it("hay muchos retos que involucran a otros jugadores", () => {
+    const conOtros = CARTAS.filter((c) => c.modo === "reto" && /\{(otro|derecha|izquierda|frente)\}/.test(c.texto));
+    expect(conOtros.length).toBeGreaterThanOrEqual(50);
   });
 });
 
@@ -36,31 +41,103 @@ describe("parejas", () => {
   it("emparejar une a los dos y deshace parejas anteriores", () => {
     let js = grupo(["Ana", "Luis", "Mía"]);
     js = emparejar(js, "j0", "j1");
-    expect(js[0].parejaId).toBe("j1");
-    expect(js[1].parejaId).toBe("j0");
+    expect([js[0].parejaId, js[1].parejaId]).toEqual(["j1", "j0"]);
     js = emparejar(js, "j0", "j2");
-    expect(js[0].parejaId).toBe("j2");
-    expect(js[2].parejaId).toBe("j0");
-    expect(js[1].parejaId).toBeNull();
+    expect([js[0].parejaId, js[1].parejaId, js[2].parejaId]).toEqual(["j2", null, "j0"]);
   });
 
-  it("el modo pareja solo es posible si hay una pareja en la sala", () => {
-    const js = grupo(["Ana", "Luis"]);
-    expect(modoPosible("pareja", js)).toBe(false);
-    expect(modoPosible("pareja", emparejar(js, "j0", "j1"))).toBe(true);
+  it("todosEmparejados exige que cada quien tenga su pareja", () => {
+    const js = emparejar(grupo(["Ana", "Luis", "Mía"]), "j0", "j1");
+    expect(todosEmparejados(js)).toBe(false);
+    expect(todosEmparejados(js.slice(0, 2))).toBe(true);
   });
 });
 
-describe("qué carta puede salir", () => {
+describe("todo mezclado y parejas aparte", () => {
+  it("en Fiesta nunca salen cartas de pareja y salen todos los demás modos", () => {
+    const p = partida(emparejar(grupo(["Ana", "Luis", "Mía", "Pedro"]), "j0", "j1"));
+    const azar = semilla();
+    const modos = new Set<string>();
+    let q = p;
+    for (let i = 0; i < 400; i++) {
+      const r = sacarCarta(q, CARTAS, azar);
+      modos.add(r.turno!.carta.modo);
+      q = { ...q, usadas: r.usadas };
+    }
+    expect(modos.has("pareja")).toBe(false);
+    expect([...modos].sort()).toEqual(["confesionario", "duelo", "mas_probable", "regla", "reto", "verdad", "yo_nunca"]);
+  });
+
+  it("en Fiesta salen cartas de todos los niveles mezcladas", () => {
+    const p = partida(grupo(["Ana", "Luis", "Mía", "Pedro"]));
+    const azar = semilla(8);
+    const niveles = new Set<number>();
+    let q = p;
+    for (let i = 0; i < 30; i++) {
+      const r = sacarCarta(q, CARTAS, azar);
+      niveles.add(r.turno!.carta.nivel);
+      q = { ...q, usadas: r.usadas };
+    }
+    expect(niveles.size).toBe(4);
+  });
+
+  it("en Parejas solo salen cartas de pareja", () => {
+    const js = emparejar(emparejar(grupo(["Ana", "Luis", "Mía", "Pedro"]), "j0", "j1"), "j2", "j3");
+    const p = partida(js, { tipo: "parejas" });
+    const azar = semilla(2);
+    for (let i = 0; i < 100; i++) {
+      const t = sacarCarta({ ...p, turno: i % 4 }, CARTAS, azar).turno!;
+      expect(t.carta.modo).toBe("pareja");
+      expect(t.texto).not.toMatch(/\{\w+\}/);
+    }
+  });
+
   it("con 2 jugadores no salen votaciones ni confesionario", () => {
     const p = partida(grupo(["Ana", "Luis"]));
     const azar = semilla();
     for (let i = 0; i < 300; i++) {
-      const { turno } = sacarCarta(p, CARTAS, azar);
-      expect(["mas_probable", "confesionario"]).not.toContain(turno!.carta.modo);
+      expect(["mas_probable", "confesionario"]).not.toContain(sacarCarta(p, CARTAS, azar).turno!.carta.modo);
     }
   });
+});
 
+describe("asientos: derecha, izquierda y frente", () => {
+  it("se calculan en círculo según el orden de la lista", () => {
+    expect(asientos(0, 4)).toEqual({ derecha: 1, izquierda: 3, frente: 2 });
+    expect(asientos(3, 4)).toEqual({ derecha: 0, izquierda: 2, frente: 1 });
+    expect(asientos(1, 5)).toEqual({ derecha: 2, izquierda: 0, frente: 3 });
+    expect(asientos(0, 3).frente).toBeNull();
+    expect(asientos(0, 2)).toEqual({ derecha: 1, izquierda: 1, frente: 1 });
+  });
+
+  it("pone los nombres correctos en la carta", () => {
+    const js = grupo(["Ana", "Luis", "Mía", "Pedro"]);
+    const c = carta({ texto: "Besa a {derecha}, a {izquierda} y a {frente}" });
+    expect(armarTurno(c, js[0], js).texto).toBe("Besa a Luis, a Pedro y a Mía");
+  });
+
+  it("con 2 jugadores no sale una carta que pide derecha e izquierda a la vez", () => {
+    const js = grupo(["Ana", "Luis"]);
+    expect(cartaValida(carta({ texto: "{derecha} y {izquierda}" }), js[0], partida(js))).toBe(false);
+    expect(cartaValida(carta({ texto: "Besa a {derecha}" }), js[0], partida(js))).toBe(true);
+  });
+
+  it("con 3 jugadores no sale una carta que pide a alguien al frente", () => {
+    const js = grupo(["Ana", "Luis", "Mía"]);
+    expect(cartaValida(carta({ texto: "Mira a {frente}" }), js[0], partida(js))).toBe(false);
+  });
+
+  it("si quien está a la derecha tiene ese límite, la carta no sale en ese turno", () => {
+    const js = grupo(["Ana", "Luis", "Mía", "Pedro"]);
+    js[1].limites = ["beso"];
+    const c = carta({ texto: "Besa a {derecha}", etiquetas: ["beso"] });
+    expect(cartaValida(c, js[0], partida(js))).toBe(false); // Luis está a la derecha de Ana
+    expect(cartaValida(c, js[1], partida(js))).toBe(false); // Luis no puede besar
+    expect(cartaValida(c, js[2], partida(js))).toBe(true); // a la derecha de Mía está Pedro
+  });
+});
+
+describe("límites", () => {
   it("respeta los límites de quien tiene el turno", () => {
     const js = grupo(["Ana", "Luis", "Mía"]);
     js[0].limites = ["sexo", "beso"];
@@ -70,63 +147,49 @@ describe("qué carta puede salir", () => {
     }
   });
 
-  it("una carta de grupo no sale si alguien de la sala tiene ese límite", () => {
+  it("una carta de grupo o de 'todos' no sale si alguien de la sala tiene ese límite", () => {
     const js = grupo(["Ana", "Luis", "Mía"]);
-    js[2].limites = ["ex"];
-    const p = partida(js);
-    const yoNuncaEx = carta({ modo: "yo_nunca", etiquetas: ["ex"] });
-    expect(cartaValida(yoNuncaEx, js[0], p)).toBe(false);
-  });
-
-  it("{otro} nunca es alguien con ese límite", () => {
-    const js = grupo(["Ana", "Luis", "Mía", "Pedro"]);
-    js[1].limites = ["beso"];
     js[2].limites = ["beso"];
-    const c = carta({ modo: "reto", texto: "Besa a {otro}", etiquetas: ["beso"] });
-    const azar = semilla(7);
-    for (let i = 0; i < 50; i++) expect(armarTurno(c, js[0], js, azar).otroId).toBe("j3");
-  });
-
-  it("si nadie puede ser {otro}, la carta no sale", () => {
-    const js = grupo(["Ana", "Luis"]);
-    js[1].limites = ["beso"];
-    const c = carta({ modo: "reto", texto: "Besa a {otro}", etiquetas: ["beso"] });
-    expect(cartaValida(c, js[0], partida(js))).toBe(false);
-  });
-
-  it("las cartas de pareja solo le salen a quien tiene su pareja en la sala", () => {
-    const js = emparejar(grupo(["Ana", "Luis", "Mía"]), "j0", "j1");
     const p = partida(js);
-    const c = CARTAS.find((x) => x.modo === "pareja")!;
-    expect(cartaValida(c, js[0], p)).toBe(true);
-    expect(cartaValida(c, js[2], p)).toBe(false);
-    const t = armarTurno(c, js[0], js);
-    expect(t.texto).not.toContain("{");
-    expect(t.parejaId).toBe("j1");
+    expect(cartaValida(carta({ modo: "yo_nunca", etiquetas: ["beso"] }), js[0], p)).toBe(false);
+    expect(cartaValida(carta({ requiere: "todos", etiquetas: ["beso"] }), js[0], p)).toBe(false);
   });
 
-  it("no sube del nivel actual", () => {
-    const p = partida(grupo(["Ana", "Luis", "Mía"]), { nivelMax: 2 });
-    const azar = semilla(3);
-    for (let i = 0; i < 300; i++) expect(sacarCarta(p, CARTAS, azar).turno!.carta.nivel).toBeLessThanOrEqual(2);
-  });
-
-  it("el nivel actual sale más que los anteriores", () => {
-    const p = partida(grupo(["Ana", "Luis", "Mía"]), { nivelMax: 3 });
-    const azar = semilla(9);
-    const cuenta = [0, 0, 0, 0];
-    let q = p;
-    for (let i = 0; i < 60; i++) {
-      const r = sacarCarta(q, CARTAS, azar);
-      cuenta[r.turno!.carta.nivel - 1]++;
-      q = { ...q, usadas: r.usadas };
+  it("{otro} y {otro2} son personas distintas, sin ese límite y distintas de quien juega", () => {
+    const js = grupo(["Ana", "Luis", "Mía", "Pedro", "Sofía"]);
+    js[1].limites = ["beso"];
+    const c = carta({ texto: "{otro} y {otro2}", etiquetas: ["beso"], requiere: "3+" });
+    const azar = semilla(7);
+    for (let i = 0; i < 50; i++) {
+      const r = asignar(c, js[0], js, azar)!;
+      expect(r.otro).not.toBe(r.otro2);
+      expect([r.otro, r.otro2]).not.toContain("j0");
+      expect([r.otro, r.otro2]).not.toContain("j1");
     }
-    expect(cuenta[2]).toBeGreaterThan(cuenta[0]);
-    expect(cuenta[2]).toBeGreaterThan(cuenta[1]);
   });
 
+  it("nunca sale una carta con variables sin reemplazar ni con alguien que tenga ese límite", () => {
+    const js = grupo(["Ana", "Luis", "Mía", "Pedro", "Sofía"]);
+    js[3].limites = ["beso", "contacto"];
+    const p = partida(js);
+    for (const c of CARTAS) for (const j of js) {
+      if (!cartaValida(c, j, p)) continue;
+      const t = armarTurno(c, j, js);
+      expect(t.texto, c.id).not.toMatch(/\{\w+\}/);
+      if (c.etiquetas.includes("beso") || c.etiquetas.includes("contacto")) expect(t.participantes, c.id).not.toContain("j3");
+    }
+  });
+
+  it("las penitencias respetan los límites", () => {
+    const j = { ...nuevoJugador("Ana", "j0"), limites: ["ropa", "contacto", "redes"] as Jugador["limites"] };
+    const azar = semilla(1);
+    for (let i = 0; i < 100; i++) expect(penitenciaPara(j, PENITENCIAS, azar).etiquetas).toEqual([]);
+  });
+});
+
+describe("turnos y tragos", () => {
   it("no repite cartas hasta que se acaban", () => {
-    let p = partida(grupo(["Ana", "Luis", "Mía"]), { nivelMax: 1 });
+    let p = partida(grupo(["Ana", "Luis", "Mía"]));
     const azar = semilla(5);
     const vistas = new Set<string>();
     const total = CARTAS.filter((c) => cartaValida(c, p.jugadores[0], p)).length;
@@ -136,23 +199,7 @@ describe("qué carta puede salir", () => {
       vistas.add(r.turno!.carta.id);
       p = { ...p, usadas: r.usadas };
     }
-    // Al acabarse, vuelve a barajar en vez de quedarse sin cartas.
     expect(sacarCarta(p, CARTAS, azar).turno).not.toBeNull();
-  });
-
-  it("los textos nunca quedan con variables sin reemplazar", () => {
-    const js = emparejar(grupo(["Ana", "Luis", "Mía", "Pedro"]), "j0", "j1");
-    const p = partida(js);
-    for (const c of CARTAS) for (const j of js) {
-      if (cartaValida(c, j, p)) expect(armarTurno(c, j, js).texto, c.id).not.toMatch(/\{\w+\}/);
-    }
-  });
-});
-
-describe("turnos, niveles y tragos", () => {
-  it("la subida automática sube un nivel cada N rondas hasta el máximo", () => {
-    const a = { ...AJUSTES_INICIALES, subidaAuto: true, rondasPorNivel: 2, nivelMax: 3 as const };
-    expect([1, 2, 3, 4, 5, 6, 9].map((r) => nivelDeRonda(r, a))).toEqual([1, 1, 2, 2, 3, 3, 3]);
   });
 
   it("el turno da la vuelta, suma ronda y recuerda el agua", () => {
@@ -180,16 +227,6 @@ describe("turnos, niveles y tragos", () => {
     const js = grupo(["Ana", "Luis"]);
     js[1].toma = false;
     const r = cobrar(js, ["j0", "j1"], 2);
-    expect(r[0].tragos).toBe(2);
-    expect(r[1].tragos).toBe(0);
-    expect(r[1].penitencias).toBe(1);
-  });
-
-  it("las penitencias respetan los límites", () => {
-    const j = { ...nuevoJugador("Ana", "j0"), limites: ["ropa", "contacto", "redes"] as Jugador["limites"] };
-    const azar = semilla(1);
-    for (let i = 0; i < 100; i++) {
-      expect(penitenciaPara(j, PENITENCIAS, azar).etiquetas).toEqual([]);
-    }
+    expect([r[0].tragos, r[1].tragos, r[1].penitencias]).toEqual([2, 0, 1]);
   });
 });

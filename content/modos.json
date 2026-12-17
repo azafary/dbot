@@ -1,41 +1,77 @@
 {
   "niveles": [
-    { "nivel": 1, "nombre": "Coqueto", "emoji": "🧊", "descripcion": "Pa' calentar motores: coqueteo, chisme y vergüenzas." },
-    { "nivel": 2, "nombre": "Picante", "emoji": "🌶️", "descripcion": "Crushes, cuernos, ex y confesiones que pican." },
-    { "nivel": 3, "nombre": "Caliente", "emoji": "🔥", "descripcion": "Sexo, fantasías, besos y alguna prenda menos." },
-    { "nivel": 4, "nombre": "Sin filtro", "emoji": "😈", "descripcion": "Lo más morboso. Solo si todo el mundo lo activa." }
+    {
+      "nivel": 1,
+      "nombre": "Coqueto",
+      "emoji": "🧊",
+      "descripcion": "Pa' calentar motores: coqueteo, chisme y vergüenzas."
+    },
+    {
+      "nivel": 2,
+      "nombre": "Picante",
+      "emoji": "🌶️",
+      "descripcion": "Crushes, cuernos, ex y confesiones que pican."
+    },
+    {
+      "nivel": 3,
+      "nombre": "Caliente",
+      "emoji": "🔥",
+      "descripcion": "Sexo, fantasías, besos y alguna prenda menos."
+    },
+    {
+      "nivel": 4,
+      "nombre": "Sin filtro",
+      "emoji": "😈",
+      "descripcion": "Lo más morboso. Solo si todo el mundo lo activa."
+    }
   ],
   "modos": {
     "verdad": {
-      "nombre": "Verdad o Trago", "emoji": "🗣️", "min_jugadores": 2,
+      "nombre": "Verdad o Trago",
+      "emoji": "🗣️",
+      "min_jugadores": 2,
       "regla": "Responde con la verdad o toma {tragos}."
     },
     "reto": {
-      "nombre": "Reto o Trago", "emoji": "🎯", "min_jugadores": 2,
+      "nombre": "Reto o Trago",
+      "emoji": "🎯",
+      "min_jugadores": 2,
       "regla": "Cumple el reto o toma {tragos}. Si el reto toca a otra persona, esa persona puede decir que no sin castigo."
     },
     "yo_nunca": {
-      "nombre": "Yo Nunca", "emoji": "🙊", "min_jugadores": 2,
+      "nombre": "Yo Nunca",
+      "emoji": "🙊",
+      "min_jugadores": 2,
       "regla": "Todos los que SÍ lo han hecho toman {tragos}."
     },
     "mas_probable": {
-      "nombre": "¿Quién es más probable?", "emoji": "👉", "min_jugadores": 3,
+      "nombre": "¿Quién es más probable?",
+      "emoji": "👉",
+      "min_jugadores": 3,
       "regla": "Todos votan a la vez. El más votado toma {tragos}. Si hay empate, toman todos los empatados."
     },
     "pareja": {
-      "nombre": "Modo Pareja", "emoji": "💞", "min_jugadores": 2,
-      "regla": "Solo sale si {jugador} tiene su pareja en la sala. Si no cumplen, toman {tragos}."
+      "nombre": "Modo Pareja",
+      "emoji": "💞",
+      "min_jugadores": 2,
+      "regla": "Si no cumplen, toman {tragos}."
     },
     "duelo": {
-      "nombre": "Duelo", "emoji": "⚔️", "min_jugadores": 2,
+      "nombre": "Duelo",
+      "emoji": "⚔️",
+      "min_jugadores": 2,
       "regla": "El que pierda el duelo toma {tragos}."
     },
     "regla": {
-      "nombre": "Nueva Regla", "emoji": "📜", "min_jugadores": 2,
+      "nombre": "Nueva Regla",
+      "emoji": "📜",
+      "min_jugadores": 2,
       "regla": "La regla dura {rondas} rondas. Quien la rompa toma {tragos}."
     },
     "confesionario": {
-      "nombre": "Confesionario", "emoji": "🤫", "min_jugadores": 3,
+      "nombre": "Confesionario",
+      "emoji": "🤫",
+      "min_jugadores": 3,
       "regla": "Todos responden SÍ o NO en secreto. Se revela cuántos dijeron SÍ, nunca quiénes. Si la mayoría dijo SÍ, todo el mundo toma {tragos}. Quien quiera confesar, regala 2 tragos a quien escoja."
     }
   },
@@ -52,6 +88,17 @@
   },
   "requisitos": {
     "pareja": "Quien tiene el turno tiene su pareja jugando",
-    "3+": "Mínimo 3 jugadores"
+    "3+": "Mínimo 3 jugadores",
+    "todos": "Involucra a todos los jugadores: nadie puede tener ese límite"
+  },
+  "tipos": {
+    "fiesta": {
+      "nombre": "Fiesta",
+      "descripcion": "Todo mezclado: verdades, retos, yo nunca, votaciones, duelos, reglas y confesiones."
+    },
+    "parejas": {
+      "nombre": "Parejas",
+      "descripcion": "Solo cartas para parejas: preguntas y retos entre ustedes."
+    }
   }
 }

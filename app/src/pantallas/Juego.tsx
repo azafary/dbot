@@ -1,14 +1,12 @@
 import { useEffect, useState } from "react";
 import { CARTAS, MODOS, PENITENCIAS } from "../datos";
-import { cobrar, MODOS_DE_GRUPO, nivelDeRonda, penitenciaPara, sacarCarta, siguienteTurno, textoTragos } from "../engine";
-import type { Jugador, Nivel, Partida, ReglaActiva } from "../tipos";
-import { Hoja, Nivel as ChipNivel, Selector, Tapa } from "../ui";
-import { EscogerNivel } from "./Ajustes";
+import { cobrar, MODOS_DE_GRUPO, penitenciaPara, sacarCarta, siguienteTurno, textoTragos } from "../engine";
+import type { Jugador, Partida, ReglaActiva } from "../tipos";
+import { Hoja, Selector, Tapa } from "../ui";
 
 type Aviso =
   | { t: "penitencias"; lista: { nombre: string; texto: string }[] }
-  | { t: "agua" }
-  | { t: "nivel"; n: Nivel };
+  | { t: "agua" };
 
 type Fase =
   | { t: "carta" }
@@ -55,7 +53,6 @@ export function Juego({ partida, onCambio, onTerminar }: {
     const r = siguienteTurno({ ...partida, ...extra, jugadores: cobrados });
     const cola: Aviso[] = [...avisosDePenitencia(jugadores, cobrados)];
     if (r.agua) cola.push({ t: "agua" });
-    if (r.subioNivel) cola.push({ t: "nivel", n: r.partida.nivelActual });
     setAvisos(cola);
     setQuien([]);
     setFase({ t: "carta" });
@@ -84,8 +81,7 @@ export function Juego({ partida, onCambio, onTerminar }: {
     <main className="pantalla juego">
       <header className="barra">
         <div className="turno">
-          <span className="ronda">Ronda {partida.ronda}</span>
-          <ChipNivel n={partida.nivelActual} />
+          <span className="ronda">{partida.ajustes.tipo === "parejas" ? "Parejas" : "Fiesta"} · Ronda {partida.ronda}</span>
         </div>
         <button className="menu" onClick={() => setMenu(true)} aria-label="Marcador y opciones">Marcador</button>
       </header>
@@ -103,9 +99,8 @@ export function Juego({ partida, onCambio, onTerminar }: {
 
       {!actual ? (
         <div className="contenido centro">
-          <p className="intro">No quedan cartas con estos límites, modos y nivel.</p>
+          <p className="intro">No quedan cartas que se puedan jugar con estos jugadores y estos límites.</p>
           <div className="acciones">
-            <button className="btn" onClick={() => setMenu(true)}>Cambiar el nivel</button>
             <button className="btn sec" onClick={onTerminar}>Terminar la partida</button>
           </div>
         </div>
@@ -123,7 +118,7 @@ export function Juego({ partida, onCambio, onTerminar }: {
                 {fase.si > jugadores.length / 2 ? " La mayoría. ¡Todo el mundo toma!" : " Se salvaron… por ahora."}
               </div>
             )}
-            <article key={actual.carta.id + partida.cartasJugadas} className={`carta n${actual.carta.nivel}`}>
+            <article key={actual.carta.id + partida.cartasJugadas} data-id={actual.carta.id} className={`carta m-${actual.carta.modo}`}>
               <div className="carta-top">
                 <span>{MODOS[actual.carta.modo].emoji} {MODOS[actual.carta.modo].nombre}</span>
                 <span>{textoTragos(actual.carta.tragos)}</span>
@@ -157,13 +152,6 @@ export function Juego({ partida, onCambio, onTerminar }: {
           <button className="btn" onClick={cerrarAviso}>Ya, sigan</button>
         </Hoja>
       )}
-      {aviso?.t === "nivel" && (
-        <Hoja titulo="Subió el nivel" onCerrar={cerrarAviso}>
-          <p className="grande"><ChipNivel n={aviso.n} /></p>
-          <p>Las cartas se ponen más calientes desde ya.</p>
-          <button className="btn" onClick={cerrarAviso}>¡Dale!</button>
-        </Hoja>
-      )}
 
       {rota && (
         <Hoja titulo="¿Quién rompió la regla?" onCerrar={() => setRota(null)}>
@@ -182,11 +170,6 @@ export function Juego({ partida, onCambio, onTerminar }: {
               ))}
             </tbody>
           </table>
-          <h3>Nivel máximo</h3>
-          <EscogerNivel valor={partida.ajustes.nivelMax} onCambio={(n) => {
-            const ajustes = { ...partida.ajustes, nivelMax: n };
-            onCambio({ ...partida, ajustes, nivelActual: nivelDeRonda(partida.ronda, ajustes) });
-          }} />
           <div className="acciones">
             <button className="btn" onClick={() => setMenu(false)}>Seguir jugando</button>
             <button className="btn sec" onClick={onTerminar}>Terminar la partida</button>
@@ -213,10 +196,12 @@ function Acciones({ partida, fase, quien, setQuien, nombre, resolver, comodin, s
   const jugador = partida.jugadores[partida.turno];
   const todos = partida.jugadores;
   const lista = (ids: string[]) => ids.map(nombre).join(", ");
+  // Otras personas que la carta nombra (sin contar a la pareja): pueden decir que no sin castigo.
+  const otros = [...new Set(Object.entries(t.involucrados).filter(([v]) => v !== "pareja").map(([, id]) => id))];
   const extras = (
     <div className="extras">
       {jugador.comodines > 0 && <button className="enlace" onClick={comodin}>Usar comodín ({jugador.comodines})</button>}
-      {t.otroId && <button className="enlace" onClick={otroDijoQueNo}>{nombre(t.otroId)} dijo que no</button>}
+      {otros.length > 0 && <button className="enlace" onClick={otroDijoQueNo}>{otros.length === 1 ? `${nombre(otros[0])} dijo que no` : "Alguien dijo que no"}</button>}
     </div>
   );
 
@@ -247,8 +232,8 @@ function Acciones({ partida, fase, quien, setQuien, nombre, resolver, comodin, s
       }
       return <button className="btn" onClick={() => setFase({ t: "confesion", i: 0, visto: false, si: 0 })}>Empezar el confesionario</button>;
     default: {
-      const opciones = carta.modo === "duelo" ? [t.jugadorId, t.otroId!]
-        : carta.modo === "pareja" ? [t.jugadorId, t.parejaId!]
+      const opciones = carta.modo === "duelo" ? [t.jugadorId, t.involucrados.otro!]
+        : carta.modo === "pareja" ? [t.jugadorId, t.involucrados.pareja!]
         : todos.map((j) => j.id);
       const pregunta = carta.modo === "yo_nunca" ? "¿Quién lo ha hecho? Toquen sus nombres."
         : carta.modo === "mas_probable" ? "A la cuenta de 3, todo el mundo señala. ¿Quién sacó más votos?"
