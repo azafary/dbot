@@ -4143,7 +4143,7 @@
       "id": "REG-2-03",
       "modo": "regla",
       "nivel": 2,
-      "texto": "Prohibido decir \"vaina\". Suerte con eso.",
+      "texto": "Palabras prohibidas: «vaina», «diablo» y «coño». A quien se le salga una, toma y le regala un trago a quien escoja.",
       "tragos": 1,
       "requiere": null,
       "etiquetas": [],

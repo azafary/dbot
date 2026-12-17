@@ -238,3 +238,9 @@ h2.sec { font: 400 22px/1.1 var(--titulo); margin: 22px 0 10px; }
 .banner.suave p { margin: 0 0 8px; }
 
 .banner a { color: inherit; font-weight: 800; }
+.carta-autor { margin: 14px 20px -12px; font-size: 13px; font-weight: 800; color: #8d0f57; }
+.pregunta-propia textarea { width: 100%; font: 16px/1.4 Inter, sans-serif; color: var(--ink); background: #ffffff1a; border: 0; border-radius: 12px; padding: 10px 12px; resize: vertical; }
+.pregunta-propia textarea::placeholder { color: var(--soft); }
+.pregunta-propia .chips { gap: 6px; }
+.temas summary { color: var(--soft); font-size: 14px; min-height: 36px; display: flex; align-items: center; cursor: pointer; }
+.temas .chips.grandes .chip { min-height: 40px; font-size: 14px; }

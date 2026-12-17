@@ -13,6 +13,16 @@ export interface JugadorSala extends Jugador {
 
 export type ModoConRespuesta = "yo_nunca" | "mas_probable" | "confesionario";
 
+/** Pregunta o reto que escribe un jugador para esta partida (máximo 3 por persona). */
+export interface PreguntaPropia {
+  /** Id al azar: no dice quién la escribió. */
+  id: string;
+  modo: "verdad" | "reto" | "yo_nunca";
+  texto: string;
+  /** De qué trata, para respetar los límites de los demás. */
+  etiquetas: Etiqueta[];
+}
+
 /** Cartas de grupo en las que cada quien responde desde su celular. */
 export interface Ronda {
   modo: ModoConRespuesta;
@@ -46,6 +56,8 @@ export interface EstadoSala {
   resultado: Resultado | null;
   /** Últimos avisos (penitencias, agua). Cada celular muestra los que no ha visto. */
   avisos: Aviso[];
+  /** jugadorId → sus preguntas. En el estado público solo se sabe cuántas hay, no qué dicen. */
+  preguntas: Record<string, PreguntaPropia[]>;
   version: number;
 }
 
@@ -59,6 +71,7 @@ export type Accion =
   | { t: "toma"; id: string; toma: boolean }
   | { t: "pareja"; id: string; parejaId: string | null }
   | { t: "limites"; id: string; limites: Etiqueta[] }
+  | { t: "preguntas"; id: string; preguntas: Omit<PreguntaPropia, "id">[] }
   | { t: "reclamar"; id: string }
   | { t: "empezar" }
   | { t: "resolver"; ids: string[] }
@@ -75,6 +88,7 @@ export type Accion =
 
 /** Lo que viaja por la red: los límites y las respuestas secretas van cifrados al anfitrión. */
 export type AccionEnviada =
-  | Exclude<Accion, { t: "limites" } | { t: "responder" }>
+  | Exclude<Accion, { t: "limites" } | { t: "responder" } | { t: "preguntas" }>
   | { t: "limites"; id: string; sobre: Sobre }
+  | { t: "preguntas"; id: string; sobre: Sobre }
   | { t: "responder"; id: string; sobre: Sobre };

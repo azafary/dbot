@@ -237,3 +237,84 @@ describe("gente que llega tarde", () => {
     expect(e.jugadores).toHaveLength(5);
   });
 });
+
+describe("preguntas propias de cada jugador", () => {
+  const tres = [
+    { modo: "verdad" as const, texto: "¿Quién de aquí te gusta en secreto?", etiquetas: [] },
+    { modo: "reto" as const, texto: "Dale un abrazo a {derecha} y dile algo bonito", etiquetas: [] },
+    { modo: "yo_nunca" as const, texto: "Yo nunca he dormido en un motel", etiquetas: ["sexo" as const] },
+  ];
+
+  it("cada quien agrega hasta 3, solo las suyas y solo en la sala de espera", () => {
+    let e = salaLista();
+    e = aplicar(e, { t: "preguntas", id: "ana", preguntas: [...tres, tres[0]] }, ANA);
+    expect(e.preguntas.ana).toHaveLength(3);
+    expect(aplicar(e, { t: "preguntas", id: "ana", preguntas: tres }, LUIS)).toBe(e);
+    const jugando = aplicar(e, { t: "empezar" }, ANF);
+    expect(aplicar(jugando, { t: "preguntas", id: "luis", preguntas: tres }, LUIS)).toBe(jugando);
+  });
+
+  it("limpia textos vacíos y llaves que el juego no sabe llenar", () => {
+    let e = salaLista();
+    e = aplicar(e, { t: "preguntas", id: "ana", preguntas: [
+      { modo: "verdad", texto: "  ", etiquetas: [] },
+      { modo: "reto", texto: "Besa a {derecha} y a {fulano}", etiquetas: ["beso", "inventada" as never] },
+    ] }, ANA);
+    expect(e.preguntas.ana).toEqual([expect.objectContaining({ texto: "Besa a {derecha} y a fulano", etiquetas: ["beso"] })]);
+  });
+
+  it("nadie más ve qué escribió cada quien: solo cuántas hay", () => {
+    let e = aplicar(salaLista(), { t: "preguntas", id: "ana", preguntas: tres }, ANA);
+    const pub = publico(e);
+    expect(pub.preguntas.ana).toHaveLength(3);
+    expect(JSON.stringify(pub)).not.toContain("motel");
+    // y cuando sale una en el juego, no dice quién la escribió
+    e = aplicar(e, { t: "empezar" }, ANF, azar);
+    let vista = null;
+    for (let i = 0; i < 60 && !vista; i++) {
+      if (e.partida!.actual?.carta.autor) vista = publico(e).partida!.actual!;
+      else e = aplicar(e, { t: "comodin" }, ANF) === e ? aplicar(conCarta(e, primera("verdad")), { t: "resolver", ids: [] }, ANF) : aplicar(e, { t: "comodin" }, ANF);
+    }
+    expect(vista).not.toBeNull();
+    expect(vista!.carta.autor).toBe("sala");
+    expect(JSON.stringify(vista!.carta)).not.toContain("ana");
+  });
+
+  it("a nadie le sale su propia pregunta, y salen seguido durante la partida", () => {
+    let e = aplicar(salaLista(), { t: "preguntas", id: "luis", preguntas: tres.slice(0, 2) }, LUIS);
+    e = aplicar(e, { t: "preguntas", id: "pedro", preguntas: [{ modo: "verdad", texto: "¿Cuál es tu mayor secreto?", etiquetas: [] }] }, ANF);
+    e = aplicar(e, { t: "empezar" }, ANF, azar);
+    const salieron = new Set<string>();
+    for (let i = 0; i < 40; i++) {
+      const t = e.partida!.actual!;
+      if (t.carta.autor) {
+        salieron.add(t.carta.id);
+        expect(t.carta.autor).not.toBe(t.jugadorId);
+      }
+      // avanza el turno respondiendo lo que haga falta
+      if (e.ronda) for (const j of e.jugadores) e = aplicar(e, { t: "responder", id: j.id, valor: e.ronda?.modo === "mas_probable" ? e.jugadores.find((x) => x.id !== j.id)!.id : true }, j.dispositivo);
+      if (e.resultado) e = aplicar(e, { t: "siguiente" }, ANF);
+      else if (t.carta.modo === "regla") e = aplicar(e, { t: "activarRegla" }, ANF);
+      else e = aplicar(e, { t: "resolver", ids: t.carta.modo === "duelo" ? [t.jugadorId] : [] }, ANF);
+    }
+    expect(salieron.size).toBe(3);
+  });
+
+  it("respetan los límites: una pregunta marcada 'sexo' no sale para quien tiene ese límite", () => {
+    let e = salaLista();
+    e = aplicar(e, { t: "limites", id: "ana", limites: ["sexo"] }, ANA);
+    e = aplicar(e, { t: "preguntas", id: "luis", preguntas: [{ modo: "verdad", texto: "¿Cuál ha sido tu mejor noche?", etiquetas: ["sexo"] }] }, LUIS);
+    e = aplicar(e, { t: "empezar" }, ANF, azar);
+    for (let i = 0; i < 80; i++) {
+      const t = e.partida!.actual!;
+      if (t.carta.autor) expect(t.jugadorId).not.toBe("ana");
+      e = aplicar(conCarta(e, primera("verdad")), { t: "resolver", ids: [] }, ANF);
+    }
+  });
+
+  it("si alguien sale de la sala, sus preguntas también", () => {
+    let e = aplicar(salaLista(), { t: "preguntas", id: "luis", preguntas: tres }, LUIS);
+    e = aplicar(e, { t: "quitar", id: "luis" }, ANF);
+    expect(e.preguntas.luis).toBeUndefined();
+  });
+});

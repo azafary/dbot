@@ -17,6 +17,8 @@ export interface Carta {
   requiere: "pareja" | "3+" | "todos" | null;
   etiquetas: Etiqueta[];
   rondas: number | null;
+  /** Solo en las preguntas que escribe alguien de la sala: el id de quien la escribió. */
+  autor?: string;
 }
 
 export interface Penitencia {

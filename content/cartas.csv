@@ -345,7 +345,7 @@ REG-1-03,regla,1,"{jugador} es el jefe del romo: cada vez que alguien tome, tien
 REG-1-04,regla,1,"Todo el mundo habla como locutor de radio. Quien hable normal, toma.",1,,,2
 REG-2-01,regla,2,"{jugador} escoge un compañero de tragos: cada vez que uno tome, el otro también.",1,,,5
 REG-2-02,regla,2,"Prohibido tocar el celular. Quien lo toque, toma.",1,,redes,3
-REG-2-03,regla,2,"Prohibido decir ""vaina"". Suerte con eso.",1,,,3
+REG-2-03,regla,2,"Palabras prohibidas: «vaina», «diablo» y «coño». A quien se le salga una, toma y le regala un trago a quien escoja.",1,,,3
 REG-3-01,regla,3,{jugador} y {otro} tienen que estar agarrados de la mano.,1,,contacto,3
 REG-3-02,regla,3,"Antes de tomar, cada uno le dice un piropo atrevido a quien tenga a su derecha.",1,,,3
 REG-3-03,regla,3,Quien pierda un reto o un duelo se quita un accesorio además de tomar.,1,,ropa,3

@@ -103,6 +103,8 @@ export function cartaValida(carta: Carta, j: Jugador, p: Partida): boolean {
   const { jugadores, ajustes } = p;
   // Fiesta: todo mezclado menos las cartas de pareja. Parejas: solo esas.
   if ((ajustes.tipo === "parejas") !== (carta.modo === "pareja")) return false;
+  // A nadie le sale su propia pregunta (en las de grupo sí participa).
+  if (carta.autor && carta.autor === j.id && !MODOS_DE_GRUPO.includes(carta.modo)) return false;
   if (!modoPosible(carta.modo, jugadores)) return false;
   if (carta.requiere === "3+" && jugadores.length < 3) return false;
 
@@ -114,8 +116,16 @@ export function cartaValida(carta: Carta, j: Jugador, p: Partida): boolean {
   return asignar(carta, j, jugadores) !== null;
 }
 
-/** Escoge al azar la próxima carta para el jugador de turno. No repite hasta que se acaban las válidas. */
-export function sacarCarta(p: Partida, cartas: Carta[], azar: Azar = Math.random, excluir: string[] = []): { turno: Turno | null; usadas: string[] } {
+/** Con qué probabilidad sale una carta prioritaria (por ejemplo, las preguntas de la sala) mientras queden. */
+export const PROB_PRIORIDAD = 0.35;
+
+/**
+ * Escoge al azar la próxima carta para el jugador de turno. No repite hasta que se acaban las válidas.
+ * Si se da `prioridad`, esas cartas salen más seguido mientras queden sin usar.
+ */
+export function sacarCarta(
+  p: Partida, cartas: Carta[], azar: Azar = Math.random, excluir: string[] = [], prioridad?: (c: Carta) => boolean,
+): { turno: Turno | null; usadas: string[] } {
   const j = p.jugadores[p.turno];
   const validas = cartas.filter((c) => !excluir.includes(c.id) && cartaValida(c, j, p));
   if (validas.length === 0) return { turno: null, usadas: p.usadas };
@@ -128,7 +138,9 @@ export function sacarCarta(p: Partida, cartas: Carta[], azar: Azar = Math.random
     usadas = usadas.filter((id) => !ids.has(id));
     frescas = validas;
   }
-  const carta = frescas[Math.floor(azar() * frescas.length)];
+  const prioritarias = prioridad ? frescas.filter(prioridad) : [];
+  const grupo = prioritarias.length && azar() < PROB_PRIORIDAD ? prioritarias : frescas;
+  const carta = grupo[Math.floor(azar() * grupo.length)];
   return { turno: armarTurno(carta, j, p.jugadores, azar), usadas: [...usadas, carta.id] };
 }
 

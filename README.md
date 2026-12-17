@@ -38,6 +38,7 @@ Supabase (solo su canal en tiempo real; la URL y la llave publicable están en `
 - [x] Banco de 368 cartas + 20 penitencias (50 de parejas, 138 retos: 129 con otros jugadores)
 - [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
 - [x] Modo sala: cada uno con su celular (Supabase Realtime), jugadores sin celular, votos secretos cifrados
+- [x] Preguntas propias: hasta 3 por jugador en la sala, anónimas y cifradas
 - [x] Publicado en Vercel: https://teteo-nu.vercel.app
 - [ ] Dominio propio (opcional)
 

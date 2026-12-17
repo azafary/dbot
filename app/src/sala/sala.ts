@@ -4,7 +4,7 @@ import type { Etiqueta, TipoJuego } from "../tipos";
 import { borrar, guardar, leer, miDispositivo } from "./almacen";
 import { abrir, generarLlaves, sellar } from "./cifrado";
 import { aplicar, nuevaSala, nuevoCodigo, publico } from "./logica";
-import type { Accion, AccionEnviada, EstadoSala } from "./tipos";
+import type { Accion, AccionEnviada, EstadoSala, PreguntaPropia } from "./tipos";
 import { conectar, type Mensaje, type Transporte } from "./transporte";
 
 type Guardado =
@@ -63,7 +63,7 @@ export class Sala {
     const g = leer<Guardado>(CLAVE);
     if (!g) return null;
     const s = new Sala(g.rol, g.codigo);
-    if (g.rol === "anfitrion") { s.estado = g.estado; s.privada = g.privada; }
+    if (g.rol === "anfitrion") { s.estado = { ...g.estado, preguntas: g.estado.preguntas ?? {} }; s.privada = g.privada; }
     s.abrirCanal();
     return s;
   }
@@ -78,9 +78,9 @@ export class Sala {
     if (this.rol === "anfitrion") return this.procesar(a, this.dispositivo);
     const llave = this.estado?.llave;
     let enviada: AccionEnviada;
-    if (a.t === "limites" || a.t === "responder") {
+    if (a.t === "limites" || a.t === "responder" || a.t === "preguntas") {
       if (!llave) return;
-      const sobre = await sellar(llave, a.t === "limites" ? a.limites : a.valor);
+      const sobre = await sellar(llave, a.t === "limites" ? a.limites : a.t === "preguntas" ? a.preguntas : a.valor);
       enviada = { t: a.t, id: a.id, sobre };
     } else enviada = a;
     this.t?.enviar({ tipo: "accion", de: this.dispositivo, a: enviada });
@@ -133,6 +133,7 @@ export class Sala {
     let plana: Accion;
     if (a.t === "limites") plana = { t: "limites", id: a.id, limites: (await abrir(this.privada!, a.sobre)) as Etiqueta[] };
     else if (a.t === "responder") plana = { t: "responder", id: a.id, valor: (await abrir(this.privada!, a.sobre)) as boolean | string };
+    else if (a.t === "preguntas") plana = { t: "preguntas", id: a.id, preguntas: (await abrir(this.privada!, a.sobre)) as Omit<PreguntaPropia, "id">[] };
     else plana = a;
     await this.procesar(plana, de);
   }

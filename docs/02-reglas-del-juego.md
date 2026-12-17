@@ -63,6 +63,16 @@ tapa entre jugador y jugador para que nadie vea lo que votó el otro.
 6. Desde el marcador, el anfitrión puede terminar, volver a la sala de espera para que entre más
    gente, o cerrar la sala.
 
+### Preguntas propias (opcional)
+En la sala de espera, cada jugador puede escribir **hasta 3 preguntas o retos suyos** para esa
+partida (Verdad, Reto o Yo Nunca). En los retos hay botones para nombrar a «el de la derecha», «el de
+la izquierda», «el del frente» o «alguien al azar».
+- Viajan **cifradas** al anfitrión. Los demás solo ven cuántas hay, nunca el texto.
+- Salen mezcladas con las demás cartas, con la marca «✍️ La escribió alguien de la sala», **sin decir
+  quién**. Salen más seguido que las normales para que todas se jueguen.
+- **A nadie le sale su propia** verdad o reto.
+- Quien escribe marca de qué trata (sexo, besos, ex…) para que se respeten los límites de los demás.
+
 ### 3.3 Sala híbrida: jugadores sin celular
 Si alguien **no llevó celular o lo tiene descargado**:
 - Desde **cualquier celular de la sala** se toca **«Agregar a alguien sin celular»** y se pone su
