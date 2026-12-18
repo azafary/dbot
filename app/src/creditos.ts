@@ -1,9 +1,13 @@
-// Créditos del juego. Cambia aquí el nombre del creador o agrega sus redes.
+// Créditos del juego. Cambia aquí el nombre del creador, sus redes o los datos para apoyar el juego.
 export const CREDITOS = {
   juego: "Teteo",
   creador: "Azafary",
-  /** Redes o contacto del creador (vacío = no se muestra). Ej.: { texto: "@teteo.rd", url: "https://instagram.com/teteo.rd" } */
-  contacto: null as null | { texto: string; url: string },
-  version: "1.0",
+  /** Usuario de Instagram sin @ (vacío = no se muestra). */
+  instagram: "",
+  /** Número de WhatsApp con código de país, solo dígitos, ej. "18095551234" (vacío = no se muestra). */
+  whatsapp: "",
+  /** Datos para apoyar por transferencia (null = no se muestra la sección). */
+  transferencia: null as null | { banco: string; tipo: string; cuenta: string; titular: string },
+  version: "1.1",
   fecha: "diciembre 2026",
 };

@@ -3,7 +3,8 @@ import type { TipoJuego } from "../tipos";
 import { CREDITOS } from "../creditos";
 import { Hoja, Logo } from "../ui";
 
-export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: {
+export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada, verificado = false }: {
+  verificado?: boolean;
   hayPartida: boolean;
   onNueva: (t: TipoJuego) => void;
   onSeguir: () => void;
@@ -30,6 +31,7 @@ export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: 
         </button>
         <button className="enlace" onClick={() => setReglas(true)}>¿Cómo se juega?</button>
       </div>
+      {verificado && <p className="verificado">✓ Edad verificada con cédula</p>}
       <button className="firma" onClick={() => setCreditos(true)}>Creado por <b>{CREDITOS.creador}</b> · Créditos</button>
       {creditos && (
         <Hoja titulo="Créditos" onCerrar={() => setCreditos(false)}>
@@ -56,13 +58,32 @@ export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: 
 }
 
 export function Creditos() {
+  const [copiado, setCopiado] = useState(false);
+  const t = CREDITOS.transferencia;
+  async function copiar(texto: string) {
+    try { await navigator.clipboard.writeText(texto); setCopiado(true); } catch { setCopiado(false); }
+  }
   return (
     <div className="creditos">
       <p className="creditos-juego">{CREDITOS.juego}</p>
       <p>Idea, cartas y desarrollo: <b>{CREDITOS.creador}</b></p>
-      {CREDITOS.contacto && <p><a href={CREDITOS.contacto.url}>{CREDITOS.contacto.texto}</a></p>}
+      {(CREDITOS.instagram || CREDITOS.whatsapp) && (
+        <div className="redes">
+          {CREDITOS.instagram && <a className="chip" href={`https://instagram.com/${CREDITOS.instagram}`}>Instagram @{CREDITOS.instagram}</a>}
+          {CREDITOS.whatsapp && <a className="chip" href={`https://wa.me/${CREDITOS.whatsapp}`}>WhatsApp</a>}
+        </div>
+      )}
       <p>Hecho en República Dominicana 🇩🇴, con jerga dominicana de verdad.</p>
+      {t && (
+        <div className="apoyo">
+          <p><b>¿Te gustó? Invítame un trago 🍻</b></p>
+          <p>Puedes apoyar a Teteo por transferencia:</p>
+          <p className="datos">{t.banco} · {t.tipo}<br />Cuenta: <b>{t.cuenta}</b><br />A nombre de: {t.titular}</p>
+          <button className="chip mini" onClick={() => void copiar(t.cuenta)}>{copiado ? "¡Copiado!" : "Copiar número de cuenta"}</button>
+        </div>
+      )}
       <p className="nota">Versión {CREDITOS.version} · {CREDITOS.fecha}</p>
+      <p className="nota">Lector de cédula: Tesseract.js y el modelo tessdata_ocrb de Shree Devi Kumar (licencia Apache 2.0).</p>
       <p className="nota">Solo para mayores de 18 años. 1 trago = 1 sorbo: tomen con cabeza, y si tomaste, no manejes.</p>
     </div>
   );

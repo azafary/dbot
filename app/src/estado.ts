@@ -13,6 +13,8 @@ export interface Estado {
   partida: Partida | null;
   /** Preguntas propias de cada jugador (modo de un celular). */
   preguntas: Record<string, PreguntaPropia[]>;
+  /** Fecha en que este celular verificó la edad con una cédula o pasaporte (nada más se guarda). */
+  verificadoEn?: string | null;
 }
 
 const CLAVE = "teteo-v2";

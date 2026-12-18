@@ -31,9 +31,12 @@ export default function App() {
 
   switch (pantalla) {
     case "edad":
-      return <Edad onSi={() => set((x) => ({ ...x, mayorDeEdad: true, pantalla: linkDeSala() ? "sala" : "inicio" }))} />;
+      return <Edad onSi={(verificado) => set((x) => ({
+        ...x, mayorDeEdad: true, pantalla: linkDeSala() ? "sala" : "inicio",
+        verificadoEn: verificado ? new Date().toLocaleDateString("es-DO") : x.verificadoEn ?? null,
+      }))} />;
     case "inicio":
-      return <Inicio hayPartida={!!e.partida} onSeguir={() => ir("juego")} salaGuardada={leer<{ codigo: string }>("teteo-sala")?.codigo ?? null} onSala={() => ir("sala")}
+      return <Inicio hayPartida={!!e.partida} onSeguir={() => ir("juego")} salaGuardada={leer<{ codigo: string }>("teteo-sala")?.codigo ?? null} onSala={() => ir("sala")} verificado={!!e.verificadoEn}
         onNueva={(tipo) => set((x) => ({ ...x, ajustes: { ...x.ajustes, tipo }, pantalla: "jugadores" }))} />;
     case "jugadores":
       return <Jugadores tipo={e.ajustes.tipo} jugadores={e.jugadores} onCambio={(jugadores) => set((x) => ({ ...x, jugadores }))}

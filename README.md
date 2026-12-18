@@ -39,6 +39,8 @@ Supabase (solo su canal en tiempo real; la URL y la llave publicable están en `
 - [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
 - [x] Modo sala: cada uno con su celular (Supabase Realtime), jugadores sin celular, votos secretos cifrados
 - [x] Preguntas propias: hasta 3 por jugador, anónimas, en sala (cifradas) y en el modo de un celular
+- [x] Verificación de edad con cédula o pasaporte (lee la MRZ con la cámara, dentro del celular) — prototipo opcional
+- [x] Créditos del creador (faltan Instagram, WhatsApp y datos de transferencia en `app/src/creditos.ts`)
 - [x] Publicado en Vercel: https://teteo-nu.vercel.app
 - [ ] Dominio propio (opcional)
 

@@ -4,7 +4,9 @@
 
 ## 1. Antes de empezar
 
-1. **Verificación de edad**: todo el mundo confirma que tiene 18 años o más.
+1. **Verificación de edad**: en cada celular, «Verificar con mi cédula» (la cámara lee la fecha de
+   nacimiento de las 3 líneas de abajo del reverso, dentro del celular, sin guardar ni enviar nada) o
+   «Tengo 18 o más».
 2. **Tipo de juego**:
    - **Fiesta**: todo mezclado (verdades, retos, yo nunca, votaciones, duelos, reglas y
      confesionario), de lo más suave a lo más caliente. No hay niveles ni categorías que escoger.

@@ -29,7 +29,12 @@ export default defineConfig({
           { src: "icono-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
         ],
       },
-      workbox: { globPatterns: ["**/*.{js,css,html,svg,png,woff2}"] },
+      workbox: {
+        globPatterns: ["**/*.{js,css,html,svg,png,woff2}"],
+        // El lector de cédula (unos 5 MB) no se precarga: se guarda la primera vez que alguien lo usa.
+        globIgnores: ["ocr/**"],
+        runtimeCaching: [{ urlPattern: /\/ocr\//, handler: "CacheFirst", options: { cacheName: "lector-cedula", expiration: { maxEntries: 10 } } }],
+      },
     }),
   ],
   test: { environment: "node" },

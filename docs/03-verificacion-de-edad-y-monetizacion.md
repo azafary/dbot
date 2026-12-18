@@ -1,6 +1,8 @@
 # Verificación de edad con la cédula y monetización
 
-> Investigación del 18 de diciembre de 2026. Estado: propuesta, pendiente de decidir.
+> Investigación del 18 de diciembre de 2026.
+> **Estado:** la verificación con cédula ya está hecha como prototipo **opcional** (ver 1.6). La
+> monetización empieza por transferencias (sección «Apoya a Teteo» en los créditos, pendiente de datos).
 
 ## Resumen
 
@@ -74,6 +76,21 @@ al abrir el escáner.
 **Precisión**: no hay estudios recientes de Tesseract.js con MRZ; los dígitos de control evitan
 aceptar lecturas malas. Hay que probarlo con cédulas reales (con permiso de sus dueños).
 **Alternativas pagadas** más precisas: Dynamsoft MRZ Scanner o BlinkID de Microblink (licencias).
+
+### 1.6 Lo que ya está hecho (prototipo)
+
+- Pantalla de +18: **«Verificar con mi cédula»** (opcional) o «Tengo 18 o más».
+- **Cámara**: recuadro guía con la franja de la MRZ; lee cada ~0.35 s y acepta cuando **dos lecturas
+  seguidas** dan la misma fecha con los dígitos de control correctos.
+- **Foto** (si la cámara no abre o no hay permiso): prueba varias zonas y la endereza ±4° y ±8°.
+- Si es mayor: «✓ Verificado» y el inicio muestra «Edad verificada con cédula». Si es menor: no entra.
+- Se guarda solo la fecha de verificación. Nada de la imagen, el nombre ni el número de cédula.
+- Código: `app/src/verificacion/mrz.ts` (lectura y dígitos de control, con pruebas),
+  `app/src/verificacion/lector.ts` (OCR) y `app/src/pantallas/Verificar.tsx` (pantalla).
+- Pruebas: tarjetas ficticias generadas con letra OCR-B. Con cámara simulada y con foto: mayor de edad
+  aceptado, menor rechazado. Fotos «malas» (torcida 3° y 6°, borrosa, oscura, con ruido, con reflejo,
+  pequeña y todo junto): 8 de 8 leídas. **Falta probar con cédulas reales.**
+- Pendiente si se quiere: hacerla obligatoria, y en sala que el anfitrión exija que todos estén verificados.
 
 ### 1.4 Si se quiere comprobar que la persona es la dueña de la cédula
 

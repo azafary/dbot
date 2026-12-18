@@ -4,12 +4,13 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "npm run cartas && tsc --noEmit && vite build",
+    "dev": "npm run ocr && vite",
+    "build": "npm run cartas && npm run ocr && tsc --noEmit && vite build",
     "cartas": "node ../scripts/build-cartas.mjs",
     "preview": "vite preview",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "ocr": "node scripts/copiar-ocr.mjs"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.1",
@@ -17,7 +18,8 @@
     "@supabase/supabase-js": "^2.120.1",
     "qrcode-generator": "^2.0.4",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",
