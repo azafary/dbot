@@ -244,3 +244,10 @@ h2.sec { font: 400 22px/1.1 var(--titulo); margin: 22px 0 10px; }
 .pregunta-propia .chips { gap: 6px; }
 .temas summary { color: var(--soft); font-size: 14px; min-height: 36px; display: flex; align-items: center; cursor: pointer; }
 .temas .chips.grandes .chip { min-height: 40px; font-size: 14px; }
+
+/* ---------- créditos ---------- */
+.firma { border: 0; background: none; color: var(--soft); font-size: 14px; margin-top: 18px; min-height: 44px; }
+.firma b { color: var(--ink); }
+.creditos { display: flex; flex-direction: column; gap: 8px; }
+.creditos-juego { font: 400 44px/1 var(--titulo); margin: 0 0 4px; }
+.creditos a { color: var(--ink); font-weight: 800; }

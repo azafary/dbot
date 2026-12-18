@@ -42,4 +42,4 @@ Supabase (solo su canal en tiempo real; la URL y la llave publicable están en `
 - [x] Publicado en Vercel: https://teteo-nu.vercel.app
 - [ ] Dominio propio (opcional)
 
-Documentos: [investigación](docs/00-investigacion.md) · [guía de estilo](docs/01-guia-de-estilo.md) · [reglas](docs/02-reglas-del-juego.md)
+Documentos: [investigación](docs/00-investigacion.md) · [guía de estilo](docs/01-guia-de-estilo.md) · [reglas](docs/02-reglas-del-juego.md) · [verificación de edad y monetización](docs/03-verificacion-de-edad-y-monetizacion.md)

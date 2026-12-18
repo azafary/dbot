@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { TipoJuego } from "../tipos";
+import { CREDITOS } from "../creditos";
 import { Hoja, Logo } from "../ui";
 
 export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: {
@@ -10,6 +11,7 @@ export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: 
   salaGuardada: string | null;
 }) {
   const [reglas, setReglas] = useState(false);
+  const [creditos, setCreditos] = useState(false);
   return (
     <main className="pantalla centro portada">
       <Logo grande />
@@ -28,6 +30,13 @@ export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: 
         </button>
         <button className="enlace" onClick={() => setReglas(true)}>¿Cómo se juega?</button>
       </div>
+      <button className="firma" onClick={() => setCreditos(true)}>Creado por <b>{CREDITOS.creador}</b> · Créditos</button>
+      {creditos && (
+        <Hoja titulo="Créditos" onCerrar={() => setCreditos(false)}>
+          <Creditos />
+          <button className="btn" onClick={() => setCreditos(false)}>Cerrar</button>
+        </Hoja>
+      )}
       {reglas && (
         <Hoja titulo="Cómo se juega" onCerrar={() => setReglas(false)}>
           <ul className="reglas">
@@ -43,5 +52,18 @@ export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada }: 
         </Hoja>
       )}
     </main>
+  );
+}
+
+export function Creditos() {
+  return (
+    <div className="creditos">
+      <p className="creditos-juego">{CREDITOS.juego}</p>
+      <p>Idea, cartas y desarrollo: <b>{CREDITOS.creador}</b></p>
+      {CREDITOS.contacto && <p><a href={CREDITOS.contacto.url}>{CREDITOS.contacto.texto}</a></p>}
+      <p>Hecho en República Dominicana 🇩🇴, con jerga dominicana de verdad.</p>
+      <p className="nota">Versión {CREDITOS.version} · {CREDITOS.fecha}</p>
+      <p className="nota">Solo para mayores de 18 años. 1 trago = 1 sorbo: tomen con cabeza, y si tomaste, no manejes.</p>
+    </div>
   );
 }

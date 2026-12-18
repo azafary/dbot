@@ -1,4 +1,5 @@
 import { textoTragos } from "../engine";
+import { CREDITOS } from "../creditos";
 import type { Partida } from "../tipos";
 import { Logo } from "../ui";
 
@@ -27,6 +28,7 @@ export function Final({ partida, onRevancha, onInicio, textoSalir = "Volver al i
             </li>
           ))}
         </ol>
+        <p className="nota centrado">{CREDITOS.juego} · creado por {CREDITOS.creador}</p>
         <p className="aviso-final">Si tomaste, no manejes. Pidan un taxi o una app de transporte, o quédense a dormir. 🚕</p>
       </div>
       <footer className="pie-acciones">
