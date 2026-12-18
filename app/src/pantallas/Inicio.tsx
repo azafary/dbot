@@ -68,9 +68,13 @@ export function Creditos() {
       <p className="creditos-juego">{CREDITOS.juego}</p>
       <p>Idea, cartas y desarrollo: <b>{CREDITOS.creador}</b></p>
       {(CREDITOS.instagram || CREDITOS.whatsapp) && (
-        <div className="redes">
-          {CREDITOS.instagram && <a className="chip" href={`https://instagram.com/${CREDITOS.instagram}`}>Instagram @{CREDITOS.instagram}</a>}
-          {CREDITOS.whatsapp && <a className="chip" href={`https://wa.me/${CREDITOS.whatsapp}`}>WhatsApp</a>}
+        <div className="apoyo">
+          <p><b>Más información y colaboraciones</b></p>
+          <p>¿Ideas de cartas, quieres llevar Teteo a tu bar o hacer algo juntos? Escríbeme:</p>
+          <div className="redes">
+            {CREDITOS.instagram && <a className="chip" href={`https://instagram.com/${CREDITOS.instagram}`}>Instagram @{CREDITOS.instagram}</a>}
+            {CREDITOS.whatsapp && <a className="chip" href={`https://wa.me/${CREDITOS.whatsapp}?text=${encodeURIComponent("¡Klk! Vengo de Teteo 🔥")}`}>WhatsApp</a>}
+          </div>
         </div>
       )}
       <p>Hecho en República Dominicana 🇩🇴, con jerga dominicana de verdad.</p>
