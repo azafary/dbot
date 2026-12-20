@@ -30,6 +30,11 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // La versión nueva entra apenas se descarga (sin esto se quedaba esperando a que se cerrara
+        // la app del todo, y en el celular seguía saliendo la vieja). La app recarga sola: actualizar.ts.
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
         globPatterns: ["**/*.{js,css,html,svg,png,woff2}"],
         // El lector de cédula (unos 5 MB) no se precarga: se guarda la primera vez que alguien lo usa.
         globIgnores: ["ocr/**"],

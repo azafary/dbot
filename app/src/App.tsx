@@ -3,7 +3,8 @@ import { aCartas } from "./preguntas";
 import { useEstado } from "./estado";
 import { linkDeSala } from "./estado";
 import type { Pantalla } from "./estado";
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
+import { actualizarAhora, alHaberVersionNueva, hayVersionNueva } from "./actualizar";
 import { leer } from "./sala/almacen";
 
 // La sala (y la librería de tiempo real) solo se carga cuando alguien entra a una sala.
@@ -22,8 +23,24 @@ function quitarSalaDelLink() {
   history.replaceState(null, "", location.pathname + (q.size ? `?${q}` : ""));
 }
 
+/**
+ * Cuando baja una versión nueva: en las pantallas de antes de jugar se recarga sola; a mitad de
+ * partida se ofrece un botón para no cortar el turno.
+ */
+function AvisoVersion({ enJuego }: { enJuego: boolean }) {
+  const [nueva, setNueva] = useState(hayVersionNueva);
+  useEffect(() => alHaberVersionNueva(() => setNueva(true)), []);
+  useEffect(() => { if (nueva && !enJuego) actualizarAhora(); }, [nueva, enJuego]);
+  if (!nueva || !enJuego) return null;
+  return <button className="aviso-version" onClick={actualizarAhora}>Hay una versión nueva del juego · Toca para actualizar</button>;
+}
+
 export default function App() {
   const [e, set] = useEstado();
+  return <><AvisoVersion enJuego={e.pantalla === "juego" || e.pantalla === "sala"} /><Pantallas e={e} set={set} /></>;
+}
+
+function Pantallas({ e, set }: { e: ReturnType<typeof useEstado>[0]; set: ReturnType<typeof useEstado>[1] }) {
   const ir = (pantalla: Pantalla) => set((x) => ({ ...x, pantalla }));
   // Lo que ya salió (en esta partida o en las anteriores) no se repite hasta que se acaben las demás cartas.
   const historial = (x: typeof e) => x.partida?.usadas ?? x.historial ?? [];

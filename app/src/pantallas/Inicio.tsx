@@ -32,7 +32,7 @@ export function Inicio({ hayPartida, onNueva, onSeguir, onSala, salaGuardada, ve
         <button className="enlace" onClick={() => setReglas(true)}>¿Cómo se juega?</button>
       </div>
       {verificado && <p className="verificado">✓ Edad verificada con cédula</p>}
-      <button className="firma" onClick={() => setCreditos(true)}>Creado por <b>{CREDITOS.creador}</b> · Créditos</button>
+      <button className="firma" onClick={() => setCreditos(true)}>Creado por <b>{CREDITOS.creador}</b> · v{CREDITOS.version} · Créditos</button>
       {creditos && (
         <Hoja titulo="Créditos" onCerrar={() => setCreditos(false)}>
           <Creditos />

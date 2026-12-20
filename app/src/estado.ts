@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { veniaDeActualizar } from "./actualizar";
 import { AJUSTES_INICIALES } from "./engine";
 import { guardar, leer } from "./sala/almacen";
 import type { Ajustes, Jugador, Partida, PreguntaPropia } from "./tipos";
@@ -37,7 +38,9 @@ function cargar(): Estado {
       const e: Estado = { ...INICIAL, ...guardado, ajustes: { ...AJUSTES_INICIALES, ...guardado.ajustes } };
       // Al volver a abrir la app se empieza en el inicio (o en la edad), nunca a mitad de un paso.
       // Con un link de sala (?sala=XXXXX) se va directo a la sala.
-      e.pantalla = !e.mayorDeEdad ? "edad" : linkDeSala() ? "sala" : "inicio";
+      // Si se recargó solo para actualizar la app, se sigue en la misma pantalla.
+      const seguir = veniaDeActualizar() && e.pantalla !== "edad";
+      e.pantalla = !e.mayorDeEdad ? "edad" : seguir ? e.pantalla : linkDeSala() ? "sala" : "inicio";
       return e;
     }
   }

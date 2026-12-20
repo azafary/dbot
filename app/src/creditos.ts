@@ -8,6 +8,6 @@ export const CREDITOS = {
   whatsapp: "18092328670",
   /** Datos para apoyar por transferencia (null = no se muestra la sección). */
   transferencia: null as null | { banco: string; tipo: string; cuenta: string; titular: string },
-  version: "1.2",
+  version: "1.2.1",
   fecha: "diciembre 2026",
 };
