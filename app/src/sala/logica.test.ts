@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { CARTAS } from "../datos";
-import { armarTurno } from "../engine";
+import { armarTurno, esIntima } from "../engine";
 import { abrir, generarLlaves, sellar } from "./cifrado";
 import { aplicar, controlaTurno, jugadorDeTurno, normalizarCodigo, nuevaSala, nuevoCodigo, porQueNoEmpieza, publico } from "./logica";
 import type { Accion, EstadoSala } from "./tipos";
@@ -20,10 +20,10 @@ function hacer(e: EstadoSala, ...pasos: [string, Accion][]): EstadoSala {
 function salaLista(): EstadoSala {
   let e = nuevaSala("ABCDE", ANF, {}, "fiesta");
   e = hacer(e,
-    [ANF, { t: "agregar", id: "pedro", nombre: "Pedro", toma: true, invitado: false }],
-    [ANA, { t: "agregar", id: "ana", nombre: "Ana", toma: true, invitado: false }],
-    [LUIS, { t: "agregar", id: "luis", nombre: "Luis", toma: true, invitado: false }],
-    [ANF, { t: "agregar", id: "mia", nombre: "Mía", toma: false, invitado: true }],
+    [ANF, { t: "agregar", id: "pedro", nombre: "Pedro", toma: true, sexo: "h", invitado: false }],
+    [ANA, { t: "agregar", id: "ana", nombre: "Ana", toma: true, sexo: "m", invitado: false }],
+    [LUIS, { t: "agregar", id: "luis", nombre: "Luis", toma: true, sexo: "h", invitado: false }],
+    [ANF, { t: "agregar", id: "mia", nombre: "Mía", toma: false, sexo: "m", invitado: true }],
   );
   for (const [de, id] of [[ANF, "pedro"], [ANA, "ana"], [LUIS, "luis"], [ANF, "mia"]]) {
     e = aplicar(e, { t: "limites", id, limites: id === "mia" ? ["beso"] : [] }, de, azar);
@@ -56,7 +56,7 @@ describe("sala de espera", () => {
     expect(e.jugadores.map((j) => [j.nombre, j.dispositivo, j.invitado])).toEqual([
       ["Pedro", ANF, false], ["Ana", ANA, false], ["Luis", LUIS, false], ["Mía", ANF, true],
     ]);
-    e = aplicar(e, { t: "agregar", id: "x", nombre: "ana", toma: true, invitado: false }, LUIS);
+    e = aplicar(e, { t: "agregar", id: "x", nombre: "ana", toma: true, sexo: "h", invitado: false }, LUIS);
     expect(e.jugadores).toHaveLength(4);
   });
 
@@ -71,8 +71,8 @@ describe("sala de espera", () => {
 
   it("no empieza hasta que todos pongan sus límites", () => {
     let e = nuevaSala("ABCDE", ANF, {}, "fiesta");
-    e = hacer(e, [ANA, { t: "agregar", id: "ana", nombre: "Ana", toma: true, invitado: false }],
-      [LUIS, { t: "agregar", id: "luis", nombre: "Luis", toma: true, invitado: false }],
+    e = hacer(e, [ANA, { t: "agregar", id: "ana", nombre: "Ana", toma: true, sexo: "m", invitado: false }],
+      [LUIS, { t: "agregar", id: "luis", nombre: "Luis", toma: true, sexo: "h", invitado: false }],
       [ANA, { t: "limites", id: "ana", limites: [] }]);
     expect(porQueNoEmpieza(e)).toBe("Falta que Luis ponga sus límites");
     expect(aplicar(e, { t: "empezar" }, ANF).fase).toBe("lobby");
@@ -233,7 +233,7 @@ describe("gente que llega tarde", () => {
     expect(aplicar(e, { t: "volverAlLobby" }, ANA)).toBe(e);
     e = aplicar(e, { t: "volverAlLobby" }, ANF);
     expect(e.fase).toBe("lobby");
-    e = aplicar(e, { t: "agregar", id: "sofia", nombre: "Sofía", toma: true, invitado: false }, "cel-sofia");
+    e = aplicar(e, { t: "agregar", id: "sofia", nombre: "Sofía", toma: true, sexo: "m", invitado: false }, "cel-sofia");
     expect(e.jugadores).toHaveLength(5);
   });
 });
@@ -316,5 +316,60 @@ describe("preguntas propias de cada jugador", () => {
     let e = aplicar(salaLista(), { t: "preguntas", id: "luis", preguntas: tres }, LUIS);
     e = aplicar(e, { t: "quitar", id: "luis" }, ANF);
     expect(e.preguntas.luis).toBeUndefined();
+  });
+});
+
+describe("hombre o mujer en la sala", () => {
+  it("no se empieza hasta que cada quien diga si es hombre o mujer; lo cambia el dueño o el anfitrión", () => {
+    let e = nuevaSala("ABCDE", ANF, {}, "fiesta");
+    e = hacer(e,
+      [ANA, { t: "agregar", id: "ana", nombre: "Ana", toma: true, invitado: false }],
+      [LUIS, { t: "agregar", id: "luis", nombre: "Luis", toma: true, sexo: "h", invitado: false }],
+      [ANA, { t: "limites", id: "ana", limites: [] }], [LUIS, { t: "limites", id: "luis", limites: [] }]);
+    expect(porQueNoEmpieza(e)).toBe("Falta decir si Ana es hombre o mujer");
+    expect(aplicar(e, { t: "sexo", id: "ana", sexo: "m" }, LUIS)).toBe(e);
+    expect(aplicar(e, { t: "sexo", id: "ana", sexo: "x" as never }, ANA)).toBe(e);
+    const dueno = aplicar(e, { t: "sexo", id: "ana", sexo: "m" }, ANA);
+    expect(dueno.jugadores[0].sexo).toBe("m");
+    expect(porQueNoEmpieza(dueno)).toBeNull();
+    expect(aplicar(e, { t: "sexo", id: "ana", sexo: "m" }, ANF).jugadores[0].sexo).toBe("m");
+    // ya jugando no se cambia
+    const jugando = aplicar(dueno, { t: "empezar" }, ANF);
+    expect(aplicar(jugando, { t: "sexo", id: "ana", sexo: "h" }, ANA)).toBe(jugando);
+  });
+
+  it("las cartas íntimas de la sala nunca juntan a dos hombres", () => {
+    let e = aplicar(salaLista(), { t: "empezar" }, ANF, azar);
+    const sexo = (id: string) => e.jugadores.find((j) => j.id === id)!.sexo;
+    for (let i = 0; i < 200; i++) {
+      const t = e.partida!.actual!;
+      const ids = [t.jugadorId, ...Object.values(t.involucrados)];
+      if (esIntima(t.carta)) for (const a of ids) for (const b of ids) if (a !== b) expect(sexo(a) === "h" && sexo(b) === "h", t.carta.id).toBe(false);
+      e = aplicar(conCarta(e, primera("verdad")), { t: "resolver", ids: [] }, ANF);
+      e = aplicar(e, { t: "rechazo" }, ANF); // saca otra carta para el siguiente
+    }
+  });
+
+  it("la revancha y volver a la sala de espera recuerdan las cartas que ya salieron", () => {
+    let e = aplicar(salaLista(), { t: "empezar" }, ANF, azar);
+    const vistas = new Set<string>();
+    const turno = () => {
+      const t = e.partida!.actual!;
+      vistas.add(t.carta.id);
+      if (e.ronda) for (const j of e.jugadores) e = aplicar(e, { t: "responder", id: j.id, valor: e.ronda?.modo === "mas_probable" ? e.jugadores.find((x) => x.id !== j.id)!.id : false }, j.dispositivo);
+      if (e.resultado) e = aplicar(e, { t: "siguiente" }, ANF);
+      else if (t.carta.modo === "regla") e = aplicar(e, { t: "activarRegla" }, ANF);
+      else e = aplicar(e, { t: "resolver", ids: t.carta.modo === "duelo" ? [t.jugadorId] : [] }, ANF);
+    };
+    for (let i = 0; i < 30; i++) turno();
+    expect(publico(e).historial).toEqual([]);
+    e = aplicar(e, { t: "volverAlLobby" }, ANF);
+    expect(e.historial!.length).toBeGreaterThanOrEqual(30);
+    e = aplicar(e, { t: "empezar" }, ANF, azar);
+    expect(vistas.has(e.partida!.actual!.carta.id)).toBe(false);
+    const antes = new Set(vistas);
+    for (let i = 0; i < 30; i++) { expect(antes.has(e.partida!.actual!.carta.id)).toBe(false); turno(); }
+    e = aplicar(aplicar(e, { t: "terminar" }, ANF), { t: "revancha" }, ANF, azar);
+    expect(vistas.has(e.partida!.actual!.carta.id)).toBe(false);
   });
 });

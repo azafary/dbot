@@ -35,7 +35,9 @@ La configuración de la compilación está en `vercel.json`. El modo sala usa el
 Supabase (solo su canal en tiempo real; la URL y la llave publicable están en `app/src/sala/config.ts`).
 
 ## Estado
-- [x] Banco de 368 cartas + 20 penitencias (50 de parejas, 138 retos: 129 con otros jugadores)
+- [x] Banco de 788 cartas + 20 penitencias (558 retos: 522 con otros jugadores; 50 de parejas)
+- [x] Hombre o mujer por jugador: las cartas de besos, contacto y sexo solo juntan a hombre con mujer o a mujer con mujer
+- [x] Menos repeticiones: tipos de carta balanceados y memoria entre partidas (16 jugadores, varias partidas sin repetir)
 - [x] Modo un celular ("pásalo"): Fiesta y Parejas, asientos (derecha/izquierda/frente), límites secretos, comodines, penitencias, confesionario
 - [x] Modo sala: cada uno con su celular (Supabase Realtime), jugadores sin celular, votos secretos cifrados
 - [x] Preguntas propias: hasta 3 por jugador, anónimas, en sala (cifradas) y en el modo de un celular

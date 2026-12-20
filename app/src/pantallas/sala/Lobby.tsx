@@ -7,8 +7,8 @@ import { porQueNoEmpieza } from "../../sala/logica";
 import type { Sala } from "../../sala/sala";
 import type { EstadoSala, JugadorSala } from "../../sala/tipos";
 import { borradores, EditorPreguntas, soloLlenas, textoListo, type Borrador } from "../EditorPreguntas";
-import type { Etiqueta } from "../../tipos";
-import { Hoja, Tapa } from "../../ui";
+import type { Etiqueta, Sexo } from "../../tipos";
+import { ElegirSexo, Hoja, NOMBRE_SEXO, POR_QUE_SEXO, Tapa } from "../../ui";
 import { SinAnfitrion } from "./SalaPantalla";
 
 export function enlaceSala(codigo: string): string {
@@ -82,6 +82,9 @@ export function Lobby({ sala, e, onSalir }: { sala: Sala; e: EstadoSala; onSalir
               <b>{j.nombre}{j.invitado && <span className="etiqueta">sin cel</span>}</b>
               <button className="quitar" onClick={() => void sala.hacer({ t: "quitar", id: j.id })}>Quitar</button>
             </div>
+            <div className={j.sexo ? "" : "falta-sexo"}>
+              <ElegirSexo sexo={j.sexo ?? null} nombre={j.nombre} onCambio={(sexo) => void sala.hacer({ t: "sexo", id: j.id, sexo })} />
+            </div>
             <label className="switch">
               <input type="checkbox" checked={!j.toma} onChange={(ev) => void sala.hacer({ t: "toma", id: j.id, toma: !ev.target.checked })} />
               <span>No toma alcohol o maneja</span>
@@ -97,9 +100,9 @@ export function Lobby({ sala, e, onSalir }: { sala: Sala; e: EstadoSala; onSalir
         {formulario ? (
           <AgregarJugador invitado={formulario.invitado} primero={mios.length === 0} nombres={e.jugadores.map((j) => j.nombre)}
             onCancelar={mios.length ? () => setForm(null) : undefined}
-            onAgregar={(nombre, toma) => {
+            onAgregar={(nombre, toma, sexo) => {
               const id = nuevoId();
-              void sala.hacer({ t: "agregar", id, nombre, toma, invitado: formulario.invitado });
+              void sala.hacer({ t: "agregar", id, nombre, toma, sexo, invitado: formulario.invitado });
               setForm(null);
               setLimitesDe(id);
             }} />
@@ -109,7 +112,7 @@ export function Lobby({ sala, e, onSalir }: { sala: Sala; e: EstadoSala; onSalir
 
         <h2 className="sec">Jugadores, en orden de asiento</h2>
         {totalPreguntas > 0 && <p className="nota">✍️ El grupo escribió {totalPreguntas} {totalPreguntas === 1 ? "pregunta propia" : "preguntas propias"} para esta partida. Nadie sabe quién escribió cuál.</p>}
-        {e.tipo === "fiesta" && <p className="nota">Siéntense en círculo en este orden: el siguiente de la lista es el de tu derecha.{anfitrion ? " Tú puedes cambiar el orden." : ""}</p>}
+        {e.tipo === "fiesta" && <p className="nota">Siéntense en círculo en este orden: el siguiente de la lista es el de tu derecha. Si pueden, alternen hombre y mujer.{anfitrion ? " Tú puedes cambiar el orden." : ""}</p>}
         <ol className="lista">
           {e.jugadores.map((j, i) => (
             <FilaJugador key={j.id} j={j} i={i} e={e} yo={yo} anfitrion={anfitrion} sala={sala} enCelDe={nombreDispositivo(j.dispositivo)} />
@@ -151,9 +154,12 @@ function FilaJugador({ j, i, e, yo, anfitrion, sala, enCelDe }: {
   return (
     <li className="jug">
       <div className="jug-fila">
-        <b><span className="puesto">{i + 1}</span>{j.nombre}</b>
-        <span className="estado-jug">{j.listo ? "✓ listo" : "poniendo límites…"}</span>
+        <b><span className="puesto">{i + 1}</span>{j.nombre}{j.sexo && <span className="etiqueta">{NOMBRE_SEXO[j.sexo]}</span>}</b>
+        <span className="estado-jug">{!j.sexo ? "falta hombre o mujer" : j.listo ? "✓ listo" : "poniendo límites…"}</span>
       </div>
+      {!j.sexo && anfitrion && !mio && (
+        <div className="falta-sexo"><ElegirSexo sexo={null} nombre={j.nombre} onCambio={(sexo) => void sala.hacer({ t: "sexo", id: j.id, sexo })} /></div>
+      )}
       {j.invitado && <p className="nota sin-margen">Sin cel: juega en el celular de {enCelDe}</p>}
       <div className="jug-botones">
         {anfitrion && i > 0 && <button className="quitar" onClick={() => void sala.hacer({ t: "subir", id: j.id })} aria-label={`Subir a ${j.nombre}`}>Subir</button>}
@@ -178,23 +184,27 @@ function FilaJugador({ j, i, e, yo, anfitrion, sala, enCelDe }: {
 
 function AgregarJugador({ invitado, primero, nombres, onAgregar, onCancelar }: {
   invitado: boolean; primero: boolean; nombres: string[];
-  onAgregar: (nombre: string, toma: boolean) => void; onCancelar?: () => void;
+  onAgregar: (nombre: string, toma: boolean, sexo: Sexo) => void; onCancelar?: () => void;
 }) {
   const [nombre, setNombre] = useState("");
   const [noToma, setNoToma] = useState(false);
+  const [sexo, setSexo] = useState<Sexo | null>(null);
   const repetido = nombres.some((n) => n.toLowerCase() === nombre.trim().toLowerCase());
+  const listo = !!nombre.trim() && !repetido && !!sexo;
   return (
-    <form className="jug" onSubmit={(ev) => { ev.preventDefault(); if (nombre.trim() && !repetido) onAgregar(nombre, !noToma); }}>
+    <form className="jug" onSubmit={(ev) => { ev.preventDefault(); if (listo) onAgregar(nombre, !noToma, sexo!); }}>
       <label htmlFor="nombre-sala"><b>{primero ? "¿Cómo te llamas?" : invitado ? "Nombre de quien no tiene celular" : "Nombre"}</b></label>
       {invitado && <p className="nota sin-margen">Va a jugar desde este celular: cuando le toque votar en secreto, se lo pasan.</p>}
       <input id="nombre-sala" value={nombre} onChange={(ev) => setNombre(ev.target.value)} maxLength={16} autoComplete="off" placeholder="Nombre" />
       {repetido && <p className="nota sin-margen">Ya hay alguien con ese nombre.</p>}
+      <ElegirSexo sexo={sexo} nombre={nombre.trim() || "esta persona"} onCambio={setSexo} />
+      <p className="nota sin-margen">{POR_QUE_SEXO}</p>
       <label className="switch">
         <input type="checkbox" checked={noToma} onChange={(ev) => setNoToma(ev.target.checked)} />
         <span>No toma alcohol o maneja</span>
       </label>
       <div className="dos">
-        <button className="btn chico" disabled={!nombre.trim() || repetido}>{primero ? "Entrar" : "Agregar"}</button>
+        <button className="btn chico" disabled={!listo}>{!sexo && nombre.trim() ? "¿Hombre o mujer?" : primero ? "Entrar" : "Agregar"}</button>
         {onCancelar && <button type="button" className="btn chico sec" onClick={onCancelar}>Cancelar</button>}
       </div>
     </form>

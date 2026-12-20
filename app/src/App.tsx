@@ -25,7 +25,12 @@ function quitarSalaDelLink() {
 export default function App() {
   const [e, set] = useEstado();
   const ir = (pantalla: Pantalla) => set((x) => ({ ...x, pantalla }));
-  const empezar = () => set((x) => ({ ...x, pantalla: "juego", partida: nuevaPartida(x.jugadores, x.ajustes, aCartas(x.preguntas, x.jugadores)) }));
+  // Lo que ya salió (en esta partida o en las anteriores) no se repite hasta que se acaben las demás cartas.
+  const historial = (x: typeof e) => x.partida?.usadas ?? x.historial ?? [];
+  const empezar = () => set((x) => ({
+    ...x, pantalla: "juego", historial: historial(x),
+    partida: nuevaPartida(x.jugadores, x.ajustes, aCartas(x.preguntas, x.jugadores), historial(x)),
+  }));
 
   const pantalla = (e.pantalla === "juego" || e.pantalla === "final") && !e.partida ? "inicio" : e.pantalla;
 
@@ -54,6 +59,6 @@ export default function App() {
         </Suspense>
       );
     case "final":
-      return <Final partida={e.partida!} onRevancha={empezar} onInicio={() => set((x) => ({ ...x, partida: null, pantalla: "inicio" }))} />;
+      return <Final partida={e.partida!} onRevancha={empezar} onInicio={() => set((x) => ({ ...x, historial: historial(x), partida: null, pantalla: "inicio" }))} />;
   }
 }

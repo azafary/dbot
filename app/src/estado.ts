@@ -15,6 +15,8 @@ export interface Estado {
   preguntas: Record<string, PreguntaPropia[]>;
   /** Fecha en que este celular verificó la edad con una cédula o pasaporte (nada más se guarda). */
   verificadoEn?: string | null;
+  /** Cartas que ya salieron en partidas anteriores de este celular, para no repetirlas pronto. */
+  historial?: string[];
 }
 
 const CLAVE = "teteo-v2";

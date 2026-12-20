@@ -37,9 +37,14 @@ export interface Penitencia {
   etiquetas: Etiqueta[];
 }
 
+/** Para las cartas de besos y contacto: solo juntan hombre con mujer o mujer con mujer. */
+export type Sexo = "h" | "m";
+
 export interface Jugador {
   id: string;
   nombre: string;
+  /** null = todavía no lo ha dicho (no se puede empezar así). */
+  sexo: Sexo | null;
   /** false = no toma alcohol: cumple penitencias en vez de tragos */
   toma: boolean;
   parejaId: string | null;
@@ -85,6 +90,7 @@ export interface Partida {
   /** índice del jugador de turno */
   turno: number;
   ronda: number;
+  /** Cartas que ya salieron (también de partidas anteriores del mismo grupo, para no repetir). */
   usadas: string[];
   reglas: ReglaActiva[];
   actual: Turno | null;

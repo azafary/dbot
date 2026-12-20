@@ -2,7 +2,7 @@
 // y una acción (ya descifrada) y devuelven el estado nuevo. Reutiliza el motor del juego.
 import { CARTAS, ETIQUETAS, PENITENCIAS } from "../datos";
 import {
-  cobrar, MODOS_DE_GRUPO, nuevaPartida, penitenciaPara, sacarCarta, siguienteTurno, textoTragos, todosEmparejados,
+  cobrar, faltaSexo, MAX_HISTORIAL, MODOS_DE_GRUPO, nuevaPartida, penitenciaPara, sacarCarta, siguienteTurno, textoTragos, todosEmparejados,
 } from "../engine";
 import type { Azar } from "../engine";
 import { aCartas, esPropia, prepararPreguntas } from "../preguntas";
@@ -48,6 +48,7 @@ export function publico(e: EstadoSala): EstadoSala {
   const actual = e.partida?.actual;
   return {
     ...e,
+    historial: [],
     jugadores: e.jugadores.map(sin),
     preguntas: Object.fromEntries(Object.entries(e.preguntas ?? {}).map(([k, v]) => [k, v.map(() => OCULTA)])),
     partida: e.partida && {
@@ -75,6 +76,8 @@ export function controlaTurno(e: EstadoSala, dispositivo: string): boolean {
 
 export function porQueNoEmpieza(e: EstadoSala): string | null {
   if (e.jugadores.length < 2) return "Faltan jugadores";
+  const sinSexo = faltaSexo(e.jugadores);
+  if (sinSexo.length) return `Falta decir si ${sinSexo.map((j) => j.nombre).join(", ")} es hombre o mujer`;
   const sinLimites = e.jugadores.filter((j) => !j.listo);
   if (sinLimites.length) return `Falta que ${sinLimites.map((j) => j.nombre).join(", ")} ponga sus límites`;
   if (e.tipo === "parejas" && !todosEmparejados(e.jugadores)) return "Cada persona necesita su pareja";
@@ -102,6 +105,11 @@ function avisosDePenitencia(antes: Jugador[], despues: Jugador[], id: string, az
     .map((j) => ({ nombre: j.nombre, texto: penitenciaPara(j, PENITENCIAS, azar).texto }));
   return lista.length ? [{ id, t: "penitencias", lista }] : [];
 }
+
+/** Cartas que ya salieron en esta sala: las de la partida actual o, si no hay, las de la anterior. */
+const historialDe = (e: EstadoSala): string[] => (e.partida?.usadas ?? e.historial ?? []).slice(-MAX_HISTORIAL);
+const partidaNueva = (e: EstadoSala): Partida =>
+  nuevaPartida(e.jugadores, { tipo: e.tipo, comodines: 2, aguaCada: 5 }, [], historialDe(e));
 
 const conAvisos = (e: EstadoSala, nuevos: Aviso[]): EstadoSala => (nuevos.length ? { ...e, avisos: [...e.avisos, ...nuevos].slice(-6) } : e);
 
@@ -186,11 +194,16 @@ function reducir(e: EstadoSala, a: Accion, de: string, azar: Azar): EstadoSala {
       if (e.fase !== "lobby" || !nombre || !a.id || jug(a.id) || e.jugadores.length >= MAX_JUGADORES) return e;
       if (e.jugadores.some((j) => j.nombre.toLowerCase() === nombre.toLowerCase())) return e;
       const nuevo: JugadorSala = {
-        id: a.id, nombre, toma: a.toma, parejaId: null, limites: [], tragos: 0, penitencias: 0, comodines: 0,
+        id: a.id, nombre, sexo: a.sexo === "h" || a.sexo === "m" ? a.sexo : null,
+        toma: a.toma, parejaId: null, limites: [], tragos: 0, penitencias: 0, comodines: 0,
         dispositivo: de, invitado: a.invitado, listo: false,
       };
       return { ...e, jugadores: [...e.jugadores, nuevo] };
     }
+    case "sexo":
+      // Se escoge en la sala de espera; el anfitrión también lo puede corregir.
+      if (e.fase !== "lobby" || !jug(a.id) || !(anfitrion || esDueno(a.id)) || (a.sexo !== "h" && a.sexo !== "m")) return e;
+      return jug(a.id)!.sexo === a.sexo ? e : cambiarJugador(a.id, { sexo: a.sexo });
     case "quitar": {
       if (e.fase !== "lobby" || !(anfitrion || esDueno(a.id))) return e;
       const { [a.id]: _fuera, ...preguntas } = e.preguntas ?? {};
@@ -233,8 +246,7 @@ function reducir(e: EstadoSala, a: Accion, de: string, azar: Azar): EstadoSala {
     }
     case "empezar": {
       if (!anfitrion || e.fase !== "lobby" || porQueNoEmpieza(e)) return e;
-      const partida = nuevaPartida(e.jugadores, { tipo: e.tipo, comodines: 2, aguaCada: 5 });
-      return conCarta({ ...e, fase: "juego", partida, avisos: [] }, azar);
+      return conCarta({ ...e, fase: "juego", partida: partidaNueva(e), avisos: [] }, azar);
     }
 
     // ----- juego -----
@@ -283,10 +295,10 @@ function reducir(e: EstadoSala, a: Accion, de: string, azar: Azar): EstadoSala {
       return anfitrion && e.fase === "juego" ? { ...e, fase: "final" } : e;
     case "volverAlLobby":
       // Para que entre gente nueva: se vuelve a la sala de espera y luego se empieza otra vez.
-      return anfitrion && e.fase !== "lobby" ? { ...e, fase: "lobby", partida: null, ronda: null, resultado: null } : e;
+      return anfitrion && e.fase !== "lobby" ? { ...e, fase: "lobby", historial: historialDe(e), partida: null, ronda: null, resultado: null } : e;
     case "revancha": {
       if (!anfitrion || e.fase !== "final") return e;
-      return conCarta({ ...e, fase: "juego", partida: nuevaPartida(e.jugadores, { tipo: e.tipo, comodines: 2, aguaCada: 5 }), avisos: [] }, azar);
+      return conCarta({ ...e, fase: "juego", partida: partidaNueva(e), avisos: [] }, azar);
     }
   }
 }

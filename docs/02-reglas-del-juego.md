@@ -15,6 +15,9 @@
    juego sabe quién está a la **derecha** (el siguiente), a la **izquierda** (el anterior) y al
    **frente** de cada quien. El orden se puede corregir con «Subir». Cada jugador pone:
    - su **nombre**;
+   - si es **hombre o mujer** (obligatorio). Las cartas de besos, contacto y sexo solo juntan a
+     **hombre con mujer** o a **mujer con mujer**, nunca a dos hombres (ver 2.1). Si pueden,
+     siéntense alternando hombre y mujer: así salen más retos con los de al lado;
    - si **toma alcohol o no**. Quien no toma (o maneja) cumple una **penitencia** en vez de tomar;
    - en Parejas, **quién es su pareja**.
 4. **Límites secretos**: cada jugador marca en privado lo que **no** quiere que le toque:
@@ -33,6 +36,29 @@
 - En **Parejas**, según la carta, toma uno o toman los dos.
 - Las **reglas** (📜) duran las rondas que indica la carta; el juego las muestra arriba mientras están activas.
 - Cada 5 rondas el juego recuerda, discretamente, tomar agua. 💧
+
+### 2.1 Hombre y mujer en las cartas íntimas
+Una carta es **íntima** si tiene la etiqueta `beso` o `contacto`, o si es una verdad o un reto con
+`sexo` o `cuerpo` que nombra a otra persona. En esas cartas:
+- entre quien tiene el turno y cada persona que la carta nombra (`{otro}`, `{derecha}`…), y entre
+  esas personas, **nunca puede haber dos hombres**. Hombre con mujer, mujer con hombre y mujer con
+  mujer, sí;
+- `{otro}` solo escoge a alguien que cumpla eso; si la carta pide a `{derecha}` y ahí hay otro
+  hombre, esa carta no sale en ese turno;
+- las cartas «con cada persona de la sala» no le salen a un hombre si hay otro hombre;
+- los retos de «escoge a alguien…» no salen si en la sala no hay nadie con quien pueda juntarse;
+- en el modo **Parejas** no aplica: cada quien juega con su pareja.
+Los duelos, las votaciones y los retos sin contacto (cantar, imitar, el celular) sí juntan a
+cualquiera.
+
+### 2.2 Para que no se repitan
+- El juego primero escoge el **tipo** de carta y después una carta de ese tipo: los retos salen
+  alrededor de la mitad de las veces, las verdades una de cada cinco y el resto se reparte entre
+  yo nunca, votaciones, duelos, confesionario y reglas. El tipo que acaba de salir pesa menos en el
+  turno siguiente.
+- Una carta no se repite hasta que se acaban las demás, **también entre partidas**: la revancha,
+  una partida nueva en el mismo celular o volver a la sala de espera recuerdan lo que ya salió.
+  Con 16 jugadores se pueden jugar varias partidas de 6 rondas sin ver una carta repetida.
 
 ### Cómo toma cada modo
 | Modo | Quién toma |
@@ -55,7 +81,7 @@ tapa entre jugador y jugador para que nadie vea lo que votó el otro.
 1. El anfitrión toca **En sala → Crear una sala** (Fiesta o Parejas): sale un **código de 5 letras**,
    un **QR** y un link para compartir.
 2. Los demás entran con el código, escaneando el QR o abriendo el link. **No hay que instalar nada.**
-   Cada uno pone su nombre y sus **límites secretos en su propio celular**.
+   Cada uno pone su nombre, si es hombre o mujer y sus **límites secretos en su propio celular**.
 3. El anfitrión ordena los asientos (botón «Subir») y toca **Empezar** cuando todo el mundo tiene ✓.
 4. La carta sale en todos los celulares a la vez. Manda el celular de **quien tiene el turno**
    (o el del anfitrión): ese marca si respondió, si cumplió o quién toma.

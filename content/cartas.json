@@ -1128,6 +1128,536 @@
       "rondas": null
     },
     {
+      "id": "RET-1-31",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dile a {otro} tres cosas que te gustan de esa persona sin repetir ninguna que ya se haya dicho esta noche.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-32",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Hazle ojitos a {frente} hasta que se ría. Si en 20 segundos no se ríe, tomas.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-33",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale a {izquierda} el mejor consejo de ligue que tengas en 15 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-34",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Tírale tu mejor labia a {otro} como si se acabaran de conocer en el colmado.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-35",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Cambia tu vaso por el de {derecha} hasta tu próximo turno.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-36",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Brinda con {frente} con los brazos entrelazados y tómense un trago así.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-37",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale un beso en la frente a {otro} y dile: «tú vales oro».",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-38",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que {derecha} te ponga un nombre de artista urbano. Así te llaman hasta el final.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-39",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale una serenata de 10 segundos a {izquierda} usando el celular de micrófono.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-40",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Haz que {frente} se sonroje con un solo piropo. El grupo decide si lo lograste.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-41",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que {otro} te dé una vuelta de bachata como si fueras su pareja de baile.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-42",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Sóplale el cuello suavecito a {derecha} durante 5 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-43",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dedícale una canción a {izquierda}, ponla en el celular y explica por qué esa.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-44",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Declárale tu amor a {otro} usando solo títulos de bachatas.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-45",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Agarra la mano de {frente} y léele la suerte en la palma, con mucha picardía.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-46",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Hazte un selfie pegadito con {otro} con la cara más coqueta que tengas.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-47",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dile a {izquierda} a qué artista famoso se parece cuando coquetea.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-48",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "En tu próximo trago, {otro} te sostiene el vaso y te da de beber.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-49",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Hazle a {frente} una entrevista de 30 segundos como si fuera su primera cita contigo.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-50",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Imita la cara que pone {derecha} cuando le escriben a medianoche.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-51",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale a {otro} un abrazo como si no se vieran hace años.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-52",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Cuéntale un chiste malo a {izquierda}. Si se ríe, toma; si no, tomas tú.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-53",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Haz de cupido: escoge a dos personas de la sala que pegarían y explica por qué.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-54",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dile a {frente} qué fue lo primero que pensaste cuando le conociste.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-55",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale un beso en el hombro a {derecha}.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-56",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Péinale el pelo con los dedos a {izquierda} mientras le dices piropos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-57",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Escríbele un piropo a {otro} en una servilleta o en el celular. {otro} lo lee en voz alta.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-58",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Choca el vaso con cada persona de la sala y di algo bueno de cada una. Si te trabas, tomas.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-59",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Tú y {derecha} hagan un comercial de 20 segundos vendiendo a {izquierda} como el mejor partido de la sala.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-60",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Préstale a {frente} tu gorra, tu chaqueta o tu prenda favorita hasta el final del juego.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-61",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale un masajito en las manos a {otro} durante 20 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-62",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Recuesta la cabeza en el hombro de {izquierda} hasta tu próximo turno.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-63",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Pídele un baile a {derecha} como en los tiempos de antes, con reverencia. Si acepta, bailen 15 segundos.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-64",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Mira fijo a {otro} y dile: «tú me debes un beso». Si alguno se ríe, toma.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-65",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que {frente} te pinte algo en la cara con lo que haya a mano.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-66",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Ponle un apodo cariñoso a {izquierda} y úsalo cada vez que le hables hasta el final.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-67",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Imita a {derecha} pidiendo una fría en el colmado a las 3 de la mañana.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-68",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Adivina el signo zodiacal de {otro}. Si aciertas, repartes 2 tragos; si fallas, tomas tú.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-69",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Deja que {otro} vea tus emojis más usados y explique en voz alta qué dicen de ti.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-70",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Hagan un TikTok imaginario: tú y {derecha}, 15 segundos de baile coordinado.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-71",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dale un beso en la mano a {izquierda} como en una telenovela de las de antes.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-72",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Siéntate al lado de {otro} con el brazo por encima hasta tu próximo turno.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-73",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Haz una pasarela para la sala y deja que {frente} te ponga nota del 1 al 10.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-74",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Tómate tu próximo trago sin manos, del vaso que te sostenga {izquierda}.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-75",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Pon de tono de llamada la canción que escoja {derecha}, hasta mañana.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-76",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Imita a {otro} tratando de ligar en una discoteca.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-77",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Ponte al revés la prenda que {izquierda} escoja hasta tu próximo turno.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-78",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Brinda con {otro} por «lo que pasa en el teteo, se queda en el teteo» y tómense un trago mirándose.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-1-79",
+      "modo": "reto",
+      "nivel": 1,
+      "texto": "Dile a {derecha} algo bien coqueto en inglés de colmado.",
+      "tragos": 1,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
       "id": "RET-2-01",
       "modo": "reto",
       "nivel": 2,
@@ -1520,6 +2050,978 @@
       "requiere": null,
       "etiquetas": [
         "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-34",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Baila 15 segundos alrededor de {otro} como si fuera un tubo, sin tocarle.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-35",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Guaya con {derecha} durante 20 segundos al ritmo de un dembow.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-36",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso a {otro} en el cachete, bien cerquita de la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-37",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Pásale un hielo por los labios a {izquierda}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-38",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Siéntate en las piernas de {frente} y dale de beber de tu vaso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-39",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un masaje en la cabeza a {otro} durante 30 segundos con los ojos cerrados.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-40",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dile al oído a {izquierda} lo que pensaste la primera vez que le viste.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-41",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {otro} te escoja la mezcla de tu próximo trago y tómatelo sin hacer muecas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-42",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Bailen la pegadita: tú y {frente}, frente con frente, durante 20 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-43",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso de esquimal a {otro}, nariz con nariz, durante 5 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-44",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Hazle cosquillas a {izquierda} hasta que diga «me rindo».",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-45",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {derecha} te dé de comer algo con la mano, sin que uses las tuyas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-46",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale a {frente} un masaje en el cuello mientras te cuenta un secreto.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-47",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Escoge a alguien de la sala para que sea tu jevi hasta tu próximo turno: juntos y de la mano.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-48",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Ponte detrás de {otro} y enséñale a bachatear bien pegadito.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-49",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Mírale los labios a {izquierda} y dile qué harías con ellos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-50",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {frente} te ponga un hielo en la nuca y aguanta 10 segundos sin moverte.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-51",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso en la oreja a {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-52",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dile a {otro} un piropo con doble sentido. Si el grupo no se ríe, tomas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-53",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Muéstrale al grupo tu foto más bonita y deja que {izquierda} le ponga un título.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-54",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale de beber a {frente} de tu vaso mientras le sostienes la nuca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-55",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Mándale a {otro} un emoji que diga lo que piensas de esa persona. {otro} lo explica en voz alta.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-56",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {derecha} te escriba un nombre con pintalabios o marcador en el brazo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-57",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Ponle la mano en la rodilla a {izquierda} y no la quites hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-58",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso en la nariz a {otro} y otro en la frente.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-59",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Échale a {frente} la mirada más bellaca que tengas durante 10 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-60",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Saca a bailar a {otro} y den una vuelta de salsa con caída incluida.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-61",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Haz el sonido que harías si {derecha} te besara el cuello.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-62",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Abraza por detrás a {frente} y bailen así 15 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-63",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dile a {otro} qué parte de su cara te parece más bonita y tócala con un dedo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-64",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Cambia los zapatos con {izquierda} hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-65",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Muérdele la mano suavecito a {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-66",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {otro} escoja una canción y báilala sensual durante 15 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-67",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Coquetea con {frente} solo con la mirada durante 15 segundos. El primero que hable, toma.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-68",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Agarra un hielo con la boca y pásalo por la mano de {izquierda}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-69",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Recuéstate en el pecho de {otro} hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-70",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dile a {izquierda} el lugar más loco donde te gustaría que te besaran.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-71",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale tu celular a {otro}: te pone de fondo de pantalla la foto que quiera hasta mañana.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-72",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso en la muñeca a {derecha} y adivina qué perfume tiene.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-73",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Tú y {izquierda} se toman el próximo trago a la vez, del mismo vaso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-74",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Abrázate con {otro} y quédense así mientras la sala cuenta hasta 30.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-75",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso en el cachete a la persona de la sala que crees que besa mejor.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-76",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {otro} te sirva un trago y te lo dé en la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-77",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Bailen tú y {izquierda} con un hielo entre las frentes, sin que se caiga.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-78",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un mordisquito en el hombro a {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-79",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dile a {frente} tu frase de ligue de emergencia, la que nunca falla.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-80",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Ponle a {otro} un apodo bellaco. La sala lo usa hasta el final.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-81",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {izquierda} te sople el cuello y aguanta 10 segundos sin reírte.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-82",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Pon un brazo por encima de {derecha} y otro de {izquierda} hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-83",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Hazle a {otro} un baile de 15 segundos mirándole a los ojos, con la canción que escoja la sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-84",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un beso en el cachete a {frente} sin usar las manos y con los ojos cerrados.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-85",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Imita un gemido de película de terror y después uno de película de amor.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-86",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {izquierda} se siente en tus piernas hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-87",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale un abrazo de oso a {otro} y, si puedes, levántale del piso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-88",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Tú y {otro} hagan la pose más romántica para una foto. La sala decide si la suben al estado.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-89",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Brinda por tu ex y tómate un trago doble.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ex"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-90",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {derecha} te eche perfume donde quiera: en el cuello, en las manos o en la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-91",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Tú y {izquierda} se dan de beber al mismo tiempo, cada uno del vaso del otro.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-92",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Agárrale la cintura a {otro} y bailen el próximo coro que suene.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-93",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dile a {frente} lo más atrevido que harías esta noche si nadie se enterara.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-94",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Siéntate espalda con espalda con {otro} y, a la vez, señalen quién de la sala es más bellaco.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-95",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {izquierda} te pase un hielo por el brazo, desde la mano hasta el hombro.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-96",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Échale a {frente} tu mejor mirada de «vámonos de aquí» y aguanta 10 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-97",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {otro} te ponga nota del 1 al 10 como besador sin haberte besado. Defiéndete.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-98",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Declárale tu amor a {derecha} en un dembow improvisado.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-99",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Agárrate de las manos con {otro} y mírense fijo. El primero que se ría, toma.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-100",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Escríbele tu número con el dedo en la mano a {otro}. Si lo adivina, te debe un trago.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-101",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {derecha} te huela el cuello y adivine qué perfume usas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-102",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Siéntate en el piso y deja que {frente} te dé un masaje de hombros, con sus piernas a tus lados.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-103",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale a probar tu trago a {otro} y después tómate de donde puso la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-104",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Ponle la mano en el corazón a {frente} y dile algo que le acelere el pulso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-105",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Agárrate de la cintura de {izquierda} y hagan un trencito por toda la sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-106",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Hazle un baile sensual a una silla durante 20 segundos. La sala decide si lo cumpliste.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-107",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Escribe en un papel a quién de la sala besarías y dáselo doblado a {otro} para que lo guarde hasta el final.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-108",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Lee en voz alta, con voz bien sensual, el último mensaje que te mandó {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-109",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Desbloquea tu celular y deja que {derecha} lea en voz alta tu última nota guardada.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-110",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Haz 15 segundos de perreo contra la pared. La sala te pone nota.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-111",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {izquierda} escoja una foto tuya de la galería para enseñársela a la sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-112",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Dale a {frente} la mano y no se la sueltes en toda la ronda, ni para tomar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-113",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Deja que {otro} te dé tres besitos en la mano y adivina con los ojos cerrados cuál fue el último.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-2-114",
+      "modo": "reto",
+      "nivel": 2,
+      "texto": "Cuéntale a {izquierda} al oído cuál es tu tipo, y dile si se le parece o no.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "celos"
       ],
       "rondas": null
     },
@@ -1980,6 +3482,1845 @@
       "modo": "reto",
       "nivel": 3,
       "texto": "Lámele la sal de la mano a {derecha} antes de tu próximo trago.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-38",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un beso de 3 segundos en el cuello y otro en la oreja.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-39",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate una prenda y dásela a {derecha} para que la guarde hasta el final.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-40",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {izquierda} te pase un hielo por la espalda, por dentro de la camisa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-41",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un piquito a {otro} con un hielo en la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-42",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate de frente en las piernas de {frente} y aguanta 20 segundos mirándole sin reírte.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-43",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale tres nalgadas a {derecha}: una suave, una media y una que se oiga.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-44",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {otro} al oído cómo te gusta que te besen.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-45",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale la mano a {izquierda} despacito, dedo por dedo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-46",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Chúpale un dedo a {frente} como si fuera un helado.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-47",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle a {otro} un baile sensual de 30 segundos y termina sentándote en sus piernas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-48",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en el cuello a {derecha} mientras {izquierda} cuenta hasta 5.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-49",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Muérdele el cuello suavecito a {otro} y después sóplale.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-50",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agárrale las nalgas a {frente} con las dos manos durante 3 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-51",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítale a {izquierda} el cinturón o una pulsera usando una sola mano.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-52",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pasa un hielo con la boca por el cuello de {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-53",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en la boca a {derecha}, pero primero {derecha} te tiene que decir un piropo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-54",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle a {otro} un chupón en el brazo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-55",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {frente} la posición que te gustaría probar con esa persona. Solo el nombre, en voz alta.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-56",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Véndate los ojos y deja que {otro} te bese en algún lugar de la cara. Adivina dónde fue.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-57",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso de 5 segundos a {derecha} sin usar las manos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-58",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Échale un chin de trago en la mano a {otro} y lámelo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-59",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale la clavícula a {frente}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-60",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pon a {otro} contra la pared y dile al oído qué harían si estuvieran solos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-61",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {izquierda} un masaje en los muslos, por encima de la ropa, durante 20 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-62",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Desabróchale un botón de la camisa a {otro} con los dientes.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-63",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {frente} te bese la nuca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-64",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Haz un gemido bajito al oído de {derecha}, que solo esa persona lo oiga.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-65",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale el hombro a {otro} y ve subiendo hasta la oreja.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-66",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Con los ojos vendados, dale un beso a {izquierda}: la sala te guía con la voz.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-67",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Perréale a {otro} durante 20 segundos con las manos en las rodillas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-68",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale tres besitos en el cuello a {derecha}, cada uno más lento que el anterior.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-69",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate una prenda al ritmo de la canción que escoja la sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-70",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate a horcajadas en las piernas de {otro} durante 15 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-71",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {izquierda} cuál es tu punto débil, ese que si te lo tocan, te rindes.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-72",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {frente} un beso en la barriga, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-73",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agárrale el pelo suavecito a {otro} desde la nuca y mírale a los ojos 5 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-74",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Véndate los ojos: {derecha} te da de comer algo y de postre, un beso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-75",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {otro} el piropo más bellaco que te sepas, mirándole los labios.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-76",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso a {izquierda} en un lugar donde nunca le hayan besado, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-77",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pon rojo a {otro} en 20 segundos con lo que le digas al oído. Si no lo logras, tomas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-78",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate encima de {frente} y quítale el vaso de la mano con la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-79",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pasa un hielo por la espalda de {otro}, desde la nuca hasta la cintura.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-80",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {izquierda} un piquito de 3 segundos y otro de 6.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-81",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {frente} con qué parte de su cuerpo has fantaseado. Si con ninguna, inventa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo",
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-82",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazte un selfie con {otro} dándose un piquito. Ustedes deciden si se queda o se borra.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-83",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {derecha} un masaje en los pies y termina con un beso en el tobillo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-84",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agárrale la cintura por detrás a {izquierda} y muévanse con la música durante 20 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-85",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un beso en el cuello y otro donde diga la sala, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-86",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate una prenda y que {frente} decida si te la vuelves a poner o no.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-87",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {derecha} y {izquierda} te den una nalgada al mismo tiempo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-88",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale las dos mejillas a {otro} y termina con un piquito en la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-89",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile al oído a {izquierda} lo más sucio que te has imaginado con alguien de esta sala, sin decir con quién.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-90",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Muérdele la barbilla suavecito a {frente}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-91",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Échale aliento caliente en el cuello a {otro} durante 5 segundos, sin tocarle.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-92",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponle la mano en el pecho a {derecha} y adivina qué tan rápido le late el corazón.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-93",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle un baile sensual a {izquierda} y quítate algo al final (un accesorio vale).",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-94",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso a {otro} mientras {otro2} les toma una foto. Ustedes deciden si se borra.",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-95",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {frente} te escriba una letra en el cuello con la lengua. Adivina cuál fue.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-96",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {derecha} un beso en la boca con sabor a tu trago.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-97",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate en las piernas de {otro} y muévele la cintura al ritmo de la música.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-98",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale el lóbulo de la oreja a {izquierda} y cuéntale un secreto.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-99",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Mírale el cuerpo a {frente} de arriba abajo, lento, y di en voz alta: «qué peligro».",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-100",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agarra la mano de {otro} y llévala 3 segundos a donde tú quieras, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-101",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso a {derecha} y después dile del 1 al 10 cómo te dejó.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-102",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate los zapatos y deja que {izquierda} te dé un masaje. Si te ríes, le das un beso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-103",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un beso de película, con inclinación y todo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-104",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {derecha} te muerda suavecito el labio de abajo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-105",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate en el piso entre las piernas de {izquierda} hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-106",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {otro} te dé una nalgada por cada trago que hayas tomado hoy (máximo 5).",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-107",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale el cuello a {frente} mientras le quitas el vaso de la mano.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-108",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pásate la lengua por los labios mirando a {otro} y dile: «tú sabes lo que quiero».",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-109",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle cosquillas con la boca en el cuello a {frente}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-110",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un piquito a {derecha} y a {izquierda} al mismo tiempo, como puedas.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-111",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponte de rodillas frente a {otro} y dile la frase más atrevida que se te ocurra.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-112",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale la frente, la nariz y la boca a {izquierda}, en ese orden.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-113",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponle la mano en el muslo a {frente}, bien arriba, hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-114",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {derecha} un masaje en la espalda por dentro de la camisa durante 20 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-115",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate la camisa o la blusa durante una ronda, o quítale una prenda a {otro}. Tú escoges.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-116",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agárrale la cara a {izquierda} y bésale cerquita de la boca, sin llegar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-117",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {otro} qué te pondrías para seducirle esta noche.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-118",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un abrazo bien pegado y dile al oído: «esto es solo el principio».",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-119",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Cierra los ojos y deja que {otro} te pase un hielo por donde quiera, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-120",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {derecha} un beso de 5 segundos y después un trago de tu vaso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-121",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {izquierda} te quite una prenda con una sola mano y sin mirar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-122",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {otro} una palabra que te prenda. {otro} te la tiene que decir al oído.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-123",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponle un chin de trago en el cuello a {frente} y quítaselo con un beso.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-124",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agárrale la nuca a {derecha} y dale un beso lento en la mejilla.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-125",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pasa tu vaso frío por el cuello y la espalda de {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-126",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale la palma de la mano a {izquierda} sin dejar de mirarle a los ojos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-127",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Cuéntale a {frente}, con detalles, el mejor beso que te han dado.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-128",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate de lado en las piernas de {otro}, con los brazos en su cuello, hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-129",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {derecha} un beso al revés: uno de pie detrás y el otro con la cabeza hacia atrás.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-130",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {izquierda} te desabroche algo (un botón, una correa, lo que haya) y te lo vuelva a abrochar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-131",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en la boca a {otro} y uno en el cuello a {otro2}. Ellos escogen quién recibe cuál.",
+      "tragos": 2,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-132",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Tú y {otro} describan el cuerpo del otro en 20 segundos, con picardía y sin ofender.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-133",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a la persona de la sala que tú escojas el beso más lento que puedas en el cachete.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-134",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale una nalgada a {izquierda} y pídele perdón al oído, bien bellaco.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-135",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {otro} se siente en tus piernas y te dé de beber.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-136",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {frente} el lugar más arriesgado donde lo has hecho.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-137",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponte detrás de {derecha} y bésale la nuca 3 veces.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-138",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pasa los labios por el brazo de {otro}, de la muñeca al hombro, sin besar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-139",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle a {izquierda} un striptease de un accesorio (reloj, arete o pulsera), bien sensual.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-140",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso a {frente} con los ojos cerrados y adivina a qué sabe su trago.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-141",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {otro} te pinte un corazón con pintalabios donde quiera.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-142",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Abraza a {derecha} por detrás y bésale el hombro mientras bailan 15 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-143",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Tú escoges: un piquito con {izquierda} o un trago de lo que te sirva la sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-144",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile al oído a {otro} lo que le harías con un hielo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-145",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en el cuello a {otro} y deja que te lo devuelva.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-146",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponle la mano en la espalda baja a {derecha} y bailen así hasta que se acabe la canción.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-147",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate una prenda sin usar las manos. Si alguien te ayuda, tiene que ser {izquierda}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-148",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Lámele la sal del cuello a {otro} y tómate un trago.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-149",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale tres besos a {frente}: uno donde tú quieras, otro donde quiera {frente} y otro donde diga la sala.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-150",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Échate perfume en el cuello y deja que {derecha} lo huela de cerquita durante 5 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-151",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {izquierda}, mirándole a los ojos, qué es lo primero que le quitarías.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-152",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un piquito a {otro} cada vez que tome, hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-153",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {izquierda} te bese donde quiera, de los hombros para arriba.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-154",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale una mordida suave a {otro} en el muslo, por encima de la ropa.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-155",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Adivina el color de la ropa interior de {derecha}. Si fallas, tomas; si aciertas, toma {derecha}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-156",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Cierra los ojos y deja que {izquierda} te dé un beso en cada párpado.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-157",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate pegado a {otro} con tu pierna encima de la suya hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-158",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Mírale la boca a {frente} durante 5 segundos y después dale un piquito.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-159",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Pasa un dedo por los labios de {otro} mientras le dices un piropo bajito.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-160",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un beso en la boca a {derecha} y uno en el cachete a {izquierda}. Tú escoges el orden.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-161",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Agarra tu vaso con la mano abierta y deja que {otro} te lo quite con la boca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-162",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle un baile pegado a {frente} con sus manos en tu cintura.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-163",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Escoge a alguien de la sala y dense un piquito con los ojos cerrados.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-164",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {izquierda} tres cosas que harías con esa persona en un jacuzzi.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-165",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale la espalda a {otro} por encima de la camisa, de arriba abajo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-166",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate algo de ropa y lánzaselo a {frente}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-167",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Quítate una prenda y deja que la sala la esconda hasta el final del juego.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-168",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "La sala te hace una pregunta de sexo. Si no respondes, te quitas una prenda.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-169",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Imita cómo crees que gime {otro}.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-170",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Graba un gemido de 3 segundos y mándaselo por WhatsApp a {otro}. {otro} lo pone en altavoz.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "redes"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-171",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle a {derecha} un baile en el que bajas hasta el piso frente a su cara, sin tocarle.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-172",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Siéntate en las piernas de {izquierda} y pídele algo al oído con tu voz más bellaca.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-173",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un beso donde tenga un lunar que se vea.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-174",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Haz un body shot en la mano de {frente}: sal, trago y limón.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-175",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {derecha} te dé un beso en el cuello mientras tú te tomas un trago.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-176",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Ponte de espaldas a {otro} y deja que te agarre la cintura mientras bailan 20 segundos.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-177",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale un piquito a {izquierda} y quítale el trago de la mano para tomarte un sorbo.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-178",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Bésale el cuello a {otro} sin avisar: que cierre los ojos y cuente hasta 5.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-179",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dile a {frente} qué es lo más sexy que te ha hecho alguien y pídele que lo intente mejorar.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-180",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Tú y {otro} se dan un piquito por cada persona de la sala que diga «que se besen».",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-181",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Deja que {izquierda} te ponga un hielo dentro de la camisa y aguanta sin sacarlo hasta tu próximo turno.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-182",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Hazle a {frente} la cara que pones en el mejor momento, sin decir de qué.",
+      "tragos": 2,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-3-183",
+      "modo": "reto",
+      "nivel": 3,
+      "texto": "Dale a {otro} un masaje en la espalda baja, por encima de la ropa, durante 20 segundos.",
       "tragos": 2,
       "requiere": null,
       "etiquetas": [
@@ -2474,6 +5815,1887 @@
       "requiere": "3+",
       "etiquetas": [
         "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-39",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua de 10 segundos a {otro}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-40",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Toma un trago y pásaselo a {derecha} con un beso.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-41",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponle un chin de trago en el ombligo a {otro} y bébetelo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-42",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un lap dance a {izquierda} con la canción que escoja la sala, hasta que termine el coro.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-43",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {frente}, con ropa, cómo te gusta rapar. Diez segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-44",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate una prenda de abajo si tienes algo debajo. Si no, quítate dos de arriba.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-45",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un chupón en el cuello a {otro}, de esos que se ven mañana.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-46",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Muérdele el labio a {derecha} y termina con un beso con lengua.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-47",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {izquierda} te haga un body shot en el ombligo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-48",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Vete con {otro} a un rincón oscuro durante 1 minuto. La sala vota si regresaron despeinados.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-49",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile al oído a {frente} cómo te le singarías, con detalles.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-50",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale el cuello a {otro} mientras le agarras las nalgas.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-51",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate a horcajadas sobre {derecha} y dale un beso con lengua.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-52",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate en las piernas de {izquierda} y frótate al ritmo de la música durante 30 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-53",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te bese el cuello y baje hasta donde le dejes.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-54",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate la camisa o la blusa y quédate así hasta tu próximo turno.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-55",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Pasa un hielo con la boca por el pecho de {frente}, por encima de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo",
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-56",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "La sala escoge: beso con lengua a {derecha} o a {izquierda}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-57",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {otro}, con ropa, la posición que escoja {otro2}, durante 15 segundos.",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-58",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazte un body shot en la clavícula de {otro}, con el limón en su boca.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo",
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-59",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {izquierda} cuál es tu juguete o tu posición favorita para rapar. Sin mentir.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-60",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítale una prenda a {derecha} con los dientes y bésale la piel que quedó al aire.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "beso",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-61",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {frente} te dé tres nalgadas bien dadas. Tú las cuentas en voz alta.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-62",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Lámele el cuello a {otro} de abajo hasta la oreja.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-63",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un lap dance a {derecha} con los ojos vendados, los tuyos y los de {derecha}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-64",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {izquierda} el beso más bellaco que sepas, de 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-65",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponte en cuatro patas y deja que {derecha} te dé una nalgada.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-66",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale el pecho a {otro} por encima de la ropa, bajando hasta el ombligo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-67",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te ponga la mano donde quiera durante 5 segundos, por encima de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-68",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Gime el nombre de {izquierda} como si te estuvieran singando, durante 5 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-69",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Échale un chin de trago en los labios a {otro} y bébetelo con un beso.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-70",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Muérdele una nalga a {derecha}, por encima de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-71",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Pon a {frente} contra la pared y bésale como si se fueran a casar mañana.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-72",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Cuéntale a {otro} al oído la vez que más rico te han rapado.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-73",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un striptease de 30 segundos a {izquierda}: tú decides hasta dónde, pero mínimo una prenda.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "cuerpo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-74",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {otro} mientras {otro2} cuenta hasta 15.",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-75",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Acuéstate boca arriba y deja que {derecha} se te acueste encima durante 15 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-76",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {frente} te quite la camisa sin usar las manos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-77",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula un orgasmo de 10 segundos mirando a {otro}. La sala te pone nota del 1 al 10.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-78",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Acuéstate encima de {izquierda} en el piso y bésale el cuello durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-79",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {derecha} un beso con lengua con un hielo en la boca.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-80",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {otro} un beso rapidito en la entrepierna, por encima de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-81",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {frente} qué juguete sexual te gustaría probar con esa persona.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-82",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle a {izquierda} un body shot en el cuello y después deja que te lo haga a ti.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-83",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Métele la mano en el bolsillo de atrás a {otro} y déjala ahí hasta tu próximo turno.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-84",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te escriba su nombre con la lengua en la barriga.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-85",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {otro} un beso de 10 segundos, acostados en el sofá o en el piso.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-86",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate dos prendas y deja que {izquierda} escoja cuáles.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-87",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate de espaldas en las piernas de {otro} y perréale 20 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-88",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale el muslo a {frente}, por encima de la ropa, y ve subiendo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-89",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {derecha} qué parte de su cuerpo te comerías primero.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "cuerpo",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-90",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {izquierda} te desabroche el pantalón y te lo vuelva a abrochar.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-91",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponle un hielo en la boca a {frente} y quítaselo con la tuya.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-92",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un masaje en las nalgas a {otro} durante 15 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-93",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate con las piernas abiertas y que {derecha} se siente en el medio, de espaldas a ti, hasta tu próximo turno.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-94",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {izquierda} cuántas veces seguidas aguantas rapando. La sala decide si es bulto.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-95",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale el cuello a {otro} mientras {otro2} le besa la mano.",
+      "tragos": 3,
+      "requiere": "3+",
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-96",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {derecha} te ponga la mano en el pecho y sienta cómo te late.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-97",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {izquierda} mientras le agarras la cintura.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-98",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate la prenda que escoja {frente}. Si es la ropa interior, puedes ir al baño.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-99",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Muérdele el cuello a {otro} hasta dejarle una marquita.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-100",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Mientras le besas la oreja, dile a {derecha} lo que le harías en una cama.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-101",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Pon a {izquierda} contra la pared y perréale de frente durante 20 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-102",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazte un body shot en la espalda baja de {otro}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-103",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {frente} si te le tirarías encima esta noche. Sí o no, sin excusas.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-104",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Desabróchale la camisa a {otro} botón por botón, con la boca.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-105",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate encima de {derecha} y quítate una prenda ahí mismo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-106",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te pase un hielo por la barriga, subiendo hasta el cuello.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-107",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésate con {izquierda} hasta que la sala diga «basta» (mínimo 5 segundos).",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-108",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un chupón a {frente} en el muslo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-109",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile al oído a {otro} lo más bellaco que harías con esa persona y dale una muestra de 3 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-110",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {derecha} un beso con lengua sin usar las manos, con las de {derecha} en tu espalda.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-111",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {izquierda} cuál es tu récord de veces en una sola noche.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-112",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponte detrás de {otro} y simulen el perrito durante 5 segundos, con ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-113",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Toma un trago, pásaselo a {frente} con un beso y que {frente} te lo devuelva igual.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-114",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle a {derecha} un lap dance y quítate una prenda en el medio.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-115",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale los labios a {otro} y después el cuello, sin parar, durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-116",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {derecha} al oído la palabra más sucia que te sepas y después dale un beso.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-117",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponle la mano en la pierna a {frente} y sube despacito hasta donde te deje.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-118",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle cosquillas con la lengua en la oreja a {derecha}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-119",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate en las piernas de {izquierda}, quítale el vaso, toma un trago y bésale.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-120",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Cuéntale a {otro} lo más loco que has hecho en la cama. {otro} le pone nota.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-121",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bailen reguetón en el piso: tú abajo y {derecha} arriba, durante 15 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-122",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Gime al oído de {izquierda} mientras le muerdes el cuello suavecito.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-123",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Pásale a {otro} un hielo de tu boca a la suya y de vuelta, tres veces.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-124",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Échate un chin de trago en el cuello y deja que {frente} y {otro} se lo beban a la vez.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-125",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {derecha} un masaje en el pecho por debajo de la camisa durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-126",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {izquierda}, con ropa, que están rapando en una guagua llena. Diez segundos y con cara seria.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-127",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale la barriga a {otro} justo encima del pantalón.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-128",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate a horcajadas en {frente} y deja que te dé una nalgada.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-129",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {derecha} con los ojos vendados. La sala te guía con la voz.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-130",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate la camisa y deja que {izquierda} te dibuje con el dedo lo que le gustaría hacerte.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-131",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponle los labios en el cuello a {otro} y quédate ahí respirando 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-132",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Lámele los labios a {frente} después de un trago.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-133",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te quite el sostén o la camiseta interior sin quitarte lo de arriba.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-134",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {izquierda} el beso que le darías antes de rapar.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-135",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un body shot a {otro} en el muslo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-136",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {derecha}, con ropa, la posición que te digan {izquierda} y {frente}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-137",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quédate en ropa interior de la cintura para arriba hasta el próximo turno de {otro}.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-138",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Mírale a {derecha} y dile «te raparía ahora mismo». Si se ríe, toma; si no, tomas tú.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-139",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {izquierda} te suba la camisa y te bese la barriga.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-140",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle a {otro} el baile más sucio que te sepas durante 20 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-141",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Muérdele el pecho a {frente}, suavecito y por encima de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-142",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Cambia la ropa interior con {derecha}, en el baño. Si no se atreven, toman los dos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-143",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {izquierda} con quién de la sala harías un trío y por qué.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-144",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te dé una nalgada por debajo de la ropa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-145",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponte de espaldas a {frente} y deja que te agarre la cintura y te mueva al ritmo durante 20 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-146",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Échale un chin de trago en el pecho a {otro} y bébetelo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-147",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Cuéntale a {izquierda} cuál es tu fetiche más raro. Si no tienes, inventa uno creíble.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-148",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {otro} con una mano en su nuca y la otra donde quieras.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-149",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate una prenda por cada persona que haya tomado en esta ronda (máximo 3).",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-150",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Que {frente} se siente en tus piernas y perréale desde abajo durante 15 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-151",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Lámele la oreja a {otro} y dile: «esto es lo que te espera».",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-152",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Que {derecha} escoja: te quita una prenda con los dientes o te da un beso con lengua.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "ropa",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-153",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Simula con {izquierda}, con ropa y en 10 segundos, cómo sería su primera vez juntos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-154",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale la espalda baja a {frente}, por debajo de la camisa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-155",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile al oído a {derecha} qué palabra de seguridad usarías con esa persona.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-156",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {izquierda} te desabroche el sostén o la correa con una mano. Si no puede, toma.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-157",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Pídele a {frente} que te bese como besaría a alguien que se quiere singar.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-158",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {otro} el masaje más sensual que puedas, por debajo de la camisa, durante 30 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-159",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Quítate la camisa y deja que {derecha} te haga un body shot en el pecho.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-160",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Tú y {izquierda} cambien una prenda, pero cada uno se la quita al otro.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-161",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Pónganse tú y {otro} en misionero, con ropa, mientras la sala cuenta hasta 10.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-162",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {frente} un beso con lengua tan bueno que la sala aplauda. Si no aplauden, tomas.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-163",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Muérdele el labio a {otro} mientras le agarras el pelo.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-164",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {derecha} en qué lugar de esta casa te le tirarías encima.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "celos"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-165",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {izquierda} te amarre las manos flojito con una prenda y te bese el cuello.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "beso",
+        "sexo",
+        "ropa"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-166",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponte de rodillas frente a {otro} y quítale los zapatos con la boca.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-167",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Haz el sonido que haces cuando te están rapando rico, durante 5 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-168",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {frente} te bese desde la oreja hasta el hombro, bien despacio.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-169",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale un beso con lengua a {otro} y después a quien {otro} escoja.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-170",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Siéntate en el piso, que {derecha} se ponga detrás de ti y te bese el cuello durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-171",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile a {izquierda} qué es lo que más te gusta que te hagan con la boca.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-172",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Enséñale a {otro} cómo besas el cuello: en el suyo, durante 10 segundos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-173",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Lámele el dedo a {frente} después de mojarlo en tu trago, mirándole a los ojos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-174",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {derecha} te ponga un hielo en el ombligo y se lo coma.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo",
+        "beso"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-175",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Hazle un perreo a {otro} quitándote una prenda en la mitad.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "ropa",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-176",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Cuéntale a {izquierda} con quién fue tu mejor rapada, sin nombres pero con detalles.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-177",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Que {frente} te escoja: un chupón donde no se vea o un body shot en tu cuello.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-178",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dale a {otro} un beso con lengua de 5 segundos sentándote en sus piernas.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-179",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Dile al oído a {derecha} cómo te gusta que te desvistan. Después {derecha} lo cuenta… o toma.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-180",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Bésale el cuello a {izquierda} mientras le acaricias la espalda por debajo de la camisa.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "beso",
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-181",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Deja que {otro} te dé una nalgada y un mordisco, en ese orden.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "contacto",
+        "sexo"
+      ],
+      "rondas": null
+    },
+    {
+      "id": "RET-4-182",
+      "modo": "reto",
+      "nivel": 4,
+      "texto": "Ponte encima de {frente} en el sofá y simula 5 segundos lo que harías si estuvieran solos.",
+      "tragos": 3,
+      "requiere": null,
+      "etiquetas": [
+        "sexo",
+        "contacto"
       ],
       "rondas": null
     },

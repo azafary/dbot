@@ -92,5 +92,11 @@ El jugador no escoge nivel: todo sale mezclado. El nivel de cada carta solo deci
 Requisitos (`requiere`): `3+` (mínimo 3 jugadores), `pareja` (modo Parejas) y `todos`
 (la carta involucra a toda la sala: no sale si alguien tiene ese límite).
 
+**Hombre y mujer.** Si la carta junta a personas con besos, contacto o sexo, márcala con `beso`,
+`contacto`, `sexo` o `cuerpo`: el juego solo junta ahí a hombre con mujer o a mujer con mujer. Por
+eso las etiquetas tienen que estar bien puestas. Prefiere `{otro}` para lo íntimo (siempre encuentra
+a alguien que pueda) y no escribas cartas «de todos» íntimas en las que los demás se tocan entre sí.
+Escribe sin género («esa persona», «bésale») para que sirva con cualquiera.
+
 **Los retos que involucran a otros jugadores son los más divertidos**: cuando se pueda, nombra a
 alguien de la sala (`{derecha}`, `{frente}`, `{otro}`…) en vez de un reto para uno solo.

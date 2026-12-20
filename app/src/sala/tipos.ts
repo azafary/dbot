@@ -1,4 +1,4 @@
-import type { Etiqueta, Jugador, Partida, PreguntaPropia, TipoJuego } from "../tipos";
+import type { Etiqueta, Jugador, Partida, PreguntaPropia, Sexo, TipoJuego } from "../tipos";
 
 export type { PreguntaPropia };
 import type { Sobre } from "./cifrado";
@@ -51,6 +51,8 @@ export interface EstadoSala {
   avisos: Aviso[];
   /** jugadorId → sus preguntas. En el estado público solo se sabe cuántas hay, no qué dicen. */
   preguntas: Record<string, PreguntaPropia[]>;
+  /** Cartas que ya salieron en partidas anteriores de esta sala (solo lo sabe el anfitrión). */
+  historial?: string[];
   version: number;
 }
 
@@ -58,7 +60,8 @@ export interface EstadoSala {
 export type Accion =
   | { t: "hola" }
   | { t: "tipo"; tipo: TipoJuego }
-  | { t: "agregar"; id: string; nombre: string; toma: boolean; invitado: boolean }
+  | { t: "agregar"; id: string; nombre: string; toma: boolean; invitado: boolean; sexo?: Sexo }
+  | { t: "sexo"; id: string; sexo: Sexo }
   | { t: "quitar"; id: string }
   | { t: "subir"; id: string }
   | { t: "toma"; id: string; toma: boolean }

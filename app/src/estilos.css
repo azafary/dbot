@@ -273,3 +273,11 @@ h2.sec { font: 400 22px/1.1 var(--titulo); margin: 22px 0 10px; }
 .pantalla.centro > :first-child { margin-top: auto; }
 .pantalla.centro > :last-child { margin-bottom: auto; }
 .pantalla.portada { padding-top: max(28px, env(safe-area-inset-top, 0px)); padding-bottom: 24px; }
+
+/* ---------- hombre o mujer ---------- */
+.sexo { gap: 6px; }
+.sexo .chip.mini { min-height: 38px; padding: 0 14px; }
+.falta-sexo .chip.mini { border-color: var(--l2); }
+.agregar-sexo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 8px; }
+.agregar-sexo .btn { min-height: 48px; font-size: 16px; }
+.etiqueta.cambiable { border: 0; color: inherit; min-height: 30px; padding: 2px 8px; font-size: 13px; }

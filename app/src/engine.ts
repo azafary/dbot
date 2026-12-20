@@ -1,5 +1,5 @@
 // Motor del juego: funciones puras, sin React. Todo lo que decide qué carta sale y a quién.
-import type { Ajustes, Carta, Etiqueta, Jugador, Modo, Partida, Penitencia, Turno, Variable } from "./tipos";
+import type { Ajustes, Carta, Etiqueta, Jugador, Modo, Partida, Penitencia, Sexo, Turno, Variable } from "./tipos";
 
 export type Azar = () => number;
 
@@ -10,9 +10,27 @@ const POSICIONES = ["derecha", "izquierda", "frente"] as const;
 
 export const AJUSTES_INICIALES: Ajustes = { tipo: "fiesta", comodines: 2, aguaCada: 5 };
 
-export function nuevoJugador(nombre: string, id: string): Jugador {
-  return { id, nombre: nombre.trim(), toma: true, parejaId: null, limites: [], tragos: 0, penitencias: 0, comodines: 0 };
+export function nuevoJugador(nombre: string, id: string, sexo: Sexo | null = null): Jugador {
+  return { id, nombre: nombre.trim(), sexo, toma: true, parejaId: null, limites: [], tragos: 0, penitencias: 0, comodines: 0 };
 }
+
+/**
+ * ¿La carta junta a las personas que nombra con besos, contacto o en plan sexual?
+ * Entonces solo se juntan hombre con mujer o mujer con mujer, nunca dos hombres.
+ * (Las del modo Parejas no cuentan: ahí cada quien juega con su pareja.)
+ */
+export function esIntima(c: Carta): boolean {
+  if (c.modo === "pareja") return false;
+  if (c.etiquetas.some((e) => e === "beso" || e === "contacto")) return true;
+  return (c.modo === "verdad" || c.modo === "reto") && c.etiquetas.some((e) => e === "sexo" || e === "cuerpo");
+}
+
+/** Hombre con mujer, mujer con hombre o mujer con mujer. Si no se sabe, se cuenta como hombre (lo más prudente). */
+export function puedenJuntarse(a: Jugador, b: Jugador): boolean {
+  return a.sexo === "m" || b.sexo === "m";
+}
+
+export const faltaSexo = (jugadores: Jugador[]) => jugadores.filter((j) => j.sexo !== "h" && j.sexo !== "m");
 
 /** ¿Las etiquetas de la carta chocan con los límites de este jugador? */
 export function choca(etiquetas: Etiqueta[], j: Jugador): boolean {
@@ -55,6 +73,7 @@ export function asientos(i: number, n: number): Record<(typeof POSICIONES)[numbe
 }
 
 const usa = (c: Carta, v: Variable) => c.texto.includes(`{${v}}`);
+const NOMBRA_A_ALGUIEN = /\{(otro|otro2|pareja|derecha|izquierda|frente)\}/;
 
 /** Modos que se pueden jugar con estos jugadores. */
 export function modoPosible(modo: Modo, jugadores: Jugador[]): boolean {
@@ -71,28 +90,36 @@ export function asignar(carta: Carta, j: Jugador, jugadores: Jugador[], azar?: A
   const sillas = asientos(i, jugadores.length);
   const r: Partial<Record<Variable, string>> = {};
   const usados = new Set([j.id]);
+  // En las cartas íntimas, cada persona nueva tiene que poder juntarse con todas las que ya están en la carta.
+  const intima = esIntima(carta);
+  const juntos: Jugador[] = [j];
+  const cabe = (x: Jugador) => !intima || juntos.every((y) => puedenJuntarse(x, y));
 
   for (const pos of POSICIONES) {
     if (!usa(carta, pos)) continue;
     const k = sillas[pos];
     if (k === null) return null;
     const x = jugadores[k];
-    if (usados.has(x.id) || choca(carta.etiquetas, x)) return null;
+    if (usados.has(x.id) || choca(carta.etiquetas, x) || !cabe(x)) return null;
     usados.add(x.id);
+    juntos.push(x);
     r[pos] = x.id;
   }
   if (carta.requiere === "pareja" || usa(carta, "pareja")) {
+    // Su pareja declarada siempre vale con él o ella.
     const p = parejaEnSala(j, jugadores);
-    if (!p || choca(carta.etiquetas, p)) return null;
+    if (!p || choca(carta.etiquetas, p) || (intima && !juntos.slice(1).every((y) => puedenJuntarse(p, y)))) return null;
     usados.add(p.id);
+    juntos.push(p);
     r.pareja = p.id;
   }
   for (const v of ["otro", "otro2"] as const) {
     if (!usa(carta, v)) continue;
-    const libres = jugadores.filter((x) => !usados.has(x.id) && !choca(carta.etiquetas, x));
+    const libres = jugadores.filter((x) => !usados.has(x.id) && !choca(carta.etiquetas, x) && cabe(x));
     if (libres.length === 0) return null;
     const x = azar ? libres[Math.floor(azar() * libres.length)] : libres[0];
     usados.add(x.id);
+    juntos.push(x);
     r[v] = x.id;
   }
   return r;
@@ -112,6 +139,11 @@ export function cartaValida(carta: Carta, j: Jugador, p: Partida): boolean {
     // Carta de todo el grupo: nadie de la sala puede tener ese límite (así nadie revela sus límites).
     if (jugadores.some((x) => choca(carta.etiquetas, x))) return false;
   } else if (choca(carta.etiquetas, j)) return false;
+  // "Con cada persona de la sala": si es íntima, quien tiene el turno tiene que poder juntarse con todos.
+  if (carta.requiere === "todos" && esIntima(carta) && jugadores.some((x) => x.id !== j.id && !puedenJuntarse(j, x))) return false;
+  // "Escoge a alguien y bésale": si en la sala no hay nadie con quien pueda juntarse, no sale.
+  if (esIntima(carta) && !MODOS_DE_GRUPO.includes(carta.modo) && !NOMBRA_A_ALGUIEN.test(carta.texto)
+    && !jugadores.some((x) => x.id !== j.id && puedenJuntarse(j, x))) return false;
 
   return asignar(carta, j, jugadores) !== null;
 }
@@ -120,18 +152,31 @@ export function cartaValida(carta: Carta, j: Jugador, p: Partida): boolean {
 export const PROB_PRIORIDAD = 0.35;
 
 /**
- * Escoge al azar la próxima carta para el jugador de turno. No repite hasta que se acaban las válidas.
+ * Qué tan seguido sale cada tipo de carta. Primero se escoge el tipo y después una carta de ese tipo,
+ * así los retos (que son la mayoría) no tapan a los demás y cada partida se siente variada.
+ */
+export const PESO_MODO: Record<Modo, number> = {
+  reto: 0.5, verdad: 0.18, yo_nunca: 0.11, mas_probable: 0.08, duelo: 0.05, confesionario: 0.04, regla: 0.04, pareja: 1,
+};
+/** El tipo que acaba de salir pesa menos en el siguiente turno, para que no salgan seguidos. */
+const REPETIR_MODO = 0.6;
+
+/**
+ * Escoge al azar la próxima carta para el jugador de turno. No repite hasta que se acaban las válidas
+ * (también recuerda las de partidas anteriores si se pasan en `p.usadas`).
  * Si se da `prioridad`, esas cartas salen más seguido mientras queden sin usar.
  */
 export function sacarCarta(
   p: Partida, cartas: Carta[], azar: Azar = Math.random, excluir: string[] = [], prioridad?: (c: Carta) => boolean,
 ): { turno: Turno | null; usadas: string[] } {
   const j = p.jugadores[p.turno];
-  const validas = cartas.filter((c) => !excluir.includes(c.id) && cartaValida(c, j, p));
+  const fuera = new Set(excluir);
+  const validas = cartas.filter((c) => !fuera.has(c.id) && cartaValida(c, j, p));
   if (validas.length === 0) return { turno: null, usadas: p.usadas };
 
   let usadas = p.usadas;
-  let frescas = validas.filter((c) => !usadas.includes(c.id));
+  const yaSalieron = new Set(usadas);
+  let frescas = validas.filter((c) => !yaSalieron.has(c.id));
   if (frescas.length === 0) {
     // Se acabaron: se vuelven a barajar las válidas.
     const ids = new Set(validas.map((c) => c.id));
@@ -139,9 +184,28 @@ export function sacarCarta(
     frescas = validas;
   }
   const prioritarias = prioridad ? frescas.filter(prioridad) : [];
-  const grupo = prioritarias.length && azar() < PROB_PRIORIDAD ? prioritarias : frescas;
+  const grupo = prioritarias.length && azar() < PROB_PRIORIDAD ? prioritarias : delModo(frescas, modoAnterior(p, cartas), azar);
   const carta = grupo[Math.floor(azar() * grupo.length)];
   return { turno: armarTurno(carta, j, p.jugadores, azar), usadas: [...usadas, carta.id] };
+}
+
+function modoAnterior(p: Partida, cartas: Carta[]): Modo | undefined {
+  const id = p.usadas[p.usadas.length - 1];
+  return id ? cartas.find((c) => c.id === id)?.modo : undefined;
+}
+
+/** Escoge un tipo de carta según PESO_MODO (entre los que quedan) y devuelve las cartas de ese tipo. */
+function delModo(frescas: Carta[], anterior: Modo | undefined, azar: Azar): Carta[] {
+  const porModo = new Map<Modo, Carta[]>();
+  for (const c of frescas) porModo.set(c.modo, [...(porModo.get(c.modo) ?? []), c]);
+  const pesos = [...porModo.keys()].map((m) => [m, PESO_MODO[m] * (m === anterior && porModo.size > 1 ? REPETIR_MODO : 1)] as const);
+  const total = pesos.reduce((t, [, w]) => t + w, 0);
+  let x = azar() * total;
+  for (const [m, w] of pesos) {
+    x -= w;
+    if (x < 0) return porModo.get(m)!;
+  }
+  return porModo.get(pesos[pesos.length - 1][0])!;
 }
 
 export function armarTurno(carta: Carta, j: Jugador, jugadores: Jugador[], azar: Azar = Math.random): Turno {
@@ -156,14 +220,22 @@ export function armarTurno(carta: Carta, j: Jugador, jugadores: Jugador[], azar:
   return { carta, jugadorId: j.id, involucrados, texto, participantes };
 }
 
-export function nuevaPartida(jugadores: Jugador[], ajustes: Ajustes, propias: Carta[] = []): Partida {
+/** Cuántas cartas usadas se recuerdan de una partida a la siguiente. */
+export const MAX_HISTORIAL = 1200;
+
+/**
+ * Partida nueva. `historial` son las cartas que ya salieron en partidas anteriores de este grupo:
+ * no se repiten hasta que se acaben las demás.
+ */
+export function nuevaPartida(jugadores: Jugador[], ajustes: Ajustes, propias: Carta[] = [], historial: string[] = []): Partida {
   return {
     propias,
     jugadores: jugadores.map((j) => ({ ...j, tragos: 0, penitencias: 0, comodines: ajustes.comodines })),
     ajustes,
     turno: 0,
     ronda: 1,
-    usadas: [],
+    // Las preguntas propias de otras partidas no cuentan (sus ids no tienen guion).
+    usadas: historial.filter((id) => id.includes("-")).slice(-MAX_HISTORIAL),
     reglas: [],
     actual: null,
     cartasJugadas: 0,

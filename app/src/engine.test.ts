@@ -1,19 +1,20 @@
 import { describe, expect, it } from "vitest";
 import { CARTAS, PENITENCIAS } from "./datos";
 import {
-  AJUSTES_INICIALES, armarTurno, asientos, asignar, cartaValida, cobrar, emparejar, nuevaPartida,
-  nuevoJugador, penitenciaPara, sacarCarta, siguienteTurno, todosEmparejados,
+  AJUSTES_INICIALES, armarTurno, asientos, asignar, cartaValida, cobrar, emparejar, esIntima, nuevaPartida,
+  nuevoJugador, penitenciaPara, puedenJuntarse, sacarCarta, siguienteTurno, todosEmparejados,
 } from "./engine";
 import { aCartas, esPropia, prepararPreguntas } from "./preguntas";
-import type { Ajustes, Carta, Jugador, Partida } from "./tipos";
+import type { Ajustes, Carta, Jugador, Partida, Turno } from "./tipos";
 
 // Azar con semilla para que las pruebas sean repetibles.
 function semilla(s = 42) {
   return () => ((s = (s * 1664525 + 1013904223) % 2 ** 32) / 2 ** 32);
 }
 
-function grupo(nombres: string[]): Jugador[] {
-  return nombres.map((n, i) => nuevoJugador(n, `j${i}`));
+/** Por defecto todas mujeres, para que la regla de hombre y mujer no afecte las pruebas que no son de eso. */
+function grupo(nombres: string[], sexos?: string): Jugador[] {
+  return nombres.map((n, i) => nuevoJugador(n, `j${i}`, sexos?.[i] === "h" ? "h" : "m"));
 }
 
 function partida(jugadores: Jugador[], ajustes: Partial<Ajustes> = {}): Partida {
@@ -182,7 +183,7 @@ describe("límites", () => {
   });
 
   it("las penitencias respetan los límites", () => {
-    const j = { ...nuevoJugador("Ana", "j0"), limites: ["ropa", "contacto", "redes"] as Jugador["limites"] };
+    const j = { ...nuevoJugador("Ana", "j0", "m"), limites: ["ropa", "contacto", "redes"] as Jugador["limites"] };
     const azar = semilla(1);
     for (let i = 0; i < 100; i++) expect(penitenciaPara(j, PENITENCIAS, azar).etiquetas).toEqual([]);
   });
@@ -265,5 +266,126 @@ describe("preguntas propias en el modo de un celular", () => {
 
   it("si quien la escribió ya no juega, sus preguntas no salen", () => {
     expect(aCartas({ fulano: prepararPreguntas([{ modo: "verdad", texto: "¿Algo?", etiquetas: [] }]) }, [{ id: "j0" }])).toEqual([]);
+  });
+});
+
+/** Juega `turnos` turnos seguidos (resolviendo sin cobrar) y devuelve cada turno. */
+function jugar(p: Partida, turnos: number, azar = semilla(7)): { turnos: Turno[]; partida: Partida } {
+  const lista: Turno[] = [];
+  for (let i = 0; i < turnos; i++) {
+    const r = sacarCarta(p, [...CARTAS, ...(p.propias ?? [])], azar, [], esPropia);
+    lista.push(r.turno!);
+    p = siguienteTurno({ ...p, actual: r.turno, usadas: r.usadas }).partida;
+  }
+  return { turnos: lista, partida: p };
+}
+
+describe("hombre y mujer en las cartas íntimas", () => {
+  const sexo = (js: Jugador[], id: string) => js.find((j) => j.id === id)!.sexo;
+  /** Las personas que la carta junta: quien juega y las que nombra. */
+  const juntos = (t: Turno) => [t.jugadorId, ...Object.entries(t.involucrados).filter(([v]) => v !== "pareja").map(([, id]) => id)];
+
+  it("besos, contacto y sexo nunca juntan a dos hombres (16 jugadores, 8 y 8)", () => {
+    const js = grupo(Array.from({ length: 16 }, (_, i) => `P${i}`), "hhmhmmhmhhmmhmhm");
+    const { turnos } = jugar(partida(js), 16 * 30);
+    let intimas = 0, hm = 0, mm = 0;
+    for (const t of turnos) {
+      if (!esIntima(t.carta)) continue;
+      intimas++;
+      const ids = t.carta.requiere === "todos" ? js.map((j) => j.id) : juntos(t);
+      const yo = js.find((j) => j.id === t.jugadorId)!;
+      for (const id of ids) {
+        if (id === yo.id) continue;
+        const otro = js.find((j) => j.id === id)!;
+        expect(puedenJuntarse(yo, otro), `${t.carta.id}: ${t.texto}`).toBe(true);
+        if (yo.sexo !== otro.sexo) hm++; else mm++;
+      }
+      if (t.carta.requiere !== "todos") {
+        for (const a of ids) for (const b of ids) if (a !== b) expect(sexo(js, a) === "h" && sexo(js, b) === "h", t.carta.id).toBe(false);
+      }
+    }
+    expect(intimas).toBeGreaterThan(40);
+    expect(hm).toBeGreaterThan(10); // hombre con mujer sí sale
+    expect(mm).toBeGreaterThan(5); // mujer con mujer también
+  });
+
+  it("si a tu derecha hay otro hombre, no sale «besa a {derecha}» en ese turno", () => {
+    const beso = carta({ texto: "Dale un beso a {derecha}", etiquetas: ["beso"] });
+    const p = (sexos: string) => partida(grupo(["A", "B", "C"], sexos));
+    expect(cartaValida(beso, p("hhm").jugadores[0], p("hhm"))).toBe(false);
+    expect(cartaValida(beso, p("hmh").jugadores[0], p("hmh"))).toBe(true);
+    expect(cartaValida(beso, p("mmh").jugadores[0], p("mmh"))).toBe(true);
+    expect(cartaValida(beso, p("mhh").jugadores[0], p("mhh"))).toBe(true);
+  });
+
+  it("{otro} solo escoge a alguien que pueda juntarse con quien juega", () => {
+    const js = grupo(["Juan", "Pedro", "Luis", "Ana"], "hhhm");
+    const reto = carta({ texto: "Bésale el cuello a {otro}", etiquetas: ["beso"] });
+    for (let i = 0; i < 30; i++) expect(asignar(reto, js[0], js, semilla(i))!.otro).toBe("j3");
+    // y entre {otro} y {otro2} tampoco puede haber dos hombres
+    const trio = carta({ texto: "{otro} y {otro2} se dan un pico", etiquetas: ["beso"], requiere: "3+" });
+    expect(asignar(trio, js[0], js)).toBeNull();
+    expect(asignar(trio, js[3], grupo(["Juan", "Pedro", "Mía", "Ana"], "hhmm"))).not.toBeNull();
+  });
+
+  it("las cartas «con cada persona» íntimas no le salen a un hombre si hay otro hombre", () => {
+    const todos = carta({ texto: "Dale un beso en el cachete a cada persona", etiquetas: ["beso"], requiere: "todos" });
+    const js = grupo(["Juan", "Ana", "Luis", "Mía"], "hmhm");
+    const p = partida(js);
+    expect(cartaValida(todos, js[0], p)).toBe(false);
+    expect(cartaValida(todos, js[1], p)).toBe(true);
+  });
+
+  it("lo que no es íntimo sí junta a dos hombres (duelos, votaciones)", () => {
+    const duelo = carta({ modo: "duelo", texto: "{jugador} vs {otro}: piedra, papel o tijera" });
+    const js = grupo(["Juan", "Pedro"], "hh");
+    expect(cartaValida(duelo, js[0], partida(js))).toBe(true);
+    expect(esIntima(carta({ modo: "duelo", etiquetas: ["sexo"] }))).toBe(false);
+    expect(esIntima(carta({ modo: "reto", etiquetas: ["sexo"] }))).toBe(true);
+    expect(esIntima(carta({ modo: "pareja", etiquetas: ["beso"] }))).toBe(false);
+  });
+
+  it("en un grupo de puros hombres no salen retos íntimos de «escoge a alguien»", () => {
+    const js = grupo(["A", "B", "C", "D", "E"], "hhhhh");
+    const { turnos } = jugar(partida(js), 150);
+    expect(turnos.filter((t) => esIntima(t.carta) && !["regla", "yo_nunca", "mas_probable", "confesionario"].includes(t.carta.modo))).toEqual([]);
+    expect(turnos.filter((t) => t.carta.modo === "reto").length).toBeGreaterThan(30);
+  });
+
+  it("si no se sabe el sexo, se cuenta como hombre", () => {
+    const a = nuevoJugador("A", "a"), b = nuevoJugador("B", "b"), m = nuevoJugador("M", "m", "m");
+    expect(puedenJuntarse(a, b)).toBe(false);
+    expect(puedenJuntarse(a, m)).toBe(true);
+  });
+});
+
+describe("variedad: menos repeticiones", () => {
+  it("con 16 jugadores, en 6 rondas no se repite ninguna carta", () => {
+    const js = grupo(Array.from({ length: 16 }, (_, i) => `P${i}`), "hmhmhmhmhmhmhmhm");
+    const { turnos } = jugar(partida(js), 16 * 6);
+    const ids = turnos.map((t) => t.carta.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("los retos son el tipo que más sale, pero salen todos los tipos", () => {
+    const js = grupo(Array.from({ length: 8 }, (_, i) => `P${i}`), "hmhmhmhm");
+    const { turnos } = jugar(partida(js), 200, semilla(99));
+    const cuenta = (m: string) => turnos.filter((t) => t.carta.modo === m).length / turnos.length;
+    expect(cuenta("reto")).toBeGreaterThan(0.33);
+    expect(cuenta("reto")).toBeLessThan(0.55);
+    for (const m of ["verdad", "yo_nunca", "mas_probable", "duelo", "confesionario", "regla"]) expect(cuenta(m), m).toBeGreaterThan(0.01);
+  });
+
+  it("una partida nueva recuerda lo que salió en la anterior", () => {
+    const js = grupo(Array.from({ length: 16 }, (_, i) => `P${i}`), "hmhmhmhmhmhmhmhm");
+    const una = jugar(partida(js), 16 * 6, semilla(1));
+    const otra = jugar(nuevaPartida(js, AJUSTES_INICIALES, [], una.partida.usadas), 16 * 6, semilla(2));
+    const antes = new Set(una.turnos.map((t) => t.carta.id));
+    expect(otra.turnos.filter((t) => antes.has(t.carta.id))).toEqual([]);
+  });
+
+  it("el historial no guarda las preguntas propias de otras partidas", () => {
+    const p = nuevaPartida(grupo(["A", "B"]), AJUSTES_INICIALES, [], ["RET-1-01", "Pabc123", "VER-2-03"]);
+    expect(p.usadas).toEqual(["RET-1-01", "VER-2-03"]);
   });
 });

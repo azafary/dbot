@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import type { Sexo } from "./tipos";
 
 export function Logo({ grande = false }: { grande?: boolean }) {
   return <div className={grande ? "logo grande" : "logo"} aria-label="Teteo">TETEO</div>;
@@ -49,3 +50,19 @@ export function Selector({ opciones, elegidos, onCambio, multiple = true }: {
     </div>
   );
 }
+
+export const NOMBRE_SEXO = { h: "Hombre", m: "Mujer" } as const;
+
+/** Hombre o mujer: solo se usa para que los retos de besos y contacto junten a hombre con mujer o a mujer con mujer. */
+export function ElegirSexo({ sexo, nombre, onCambio }: { sexo: Sexo | null; nombre: string; onCambio: (s: Sexo) => void }) {
+  return (
+    <div className="chips sexo" role="group" aria-label={`¿${nombre} es hombre o mujer?`}>
+      {(["h", "m"] as const).map((s) => (
+        <button key={s} type="button" className="chip mini" aria-pressed={sexo === s} onClick={() => onCambio(s)}>{NOMBRE_SEXO[s]}</button>
+      ))}
+    </div>
+  );
+}
+
+/** Texto que explica para qué se pregunta el sexo. */
+export const POR_QUE_SEXO = "Hombre o mujer: los retos de besos y contacto solo juntan a hombre con mujer o a mujer con mujer.";
